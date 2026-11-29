@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Solarreben und Chefsessel unter Druck",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Solarmodule über Riesling-Reben: Schatten gegen Hitze im Rheingau",
+      "Razzia gegen Dresdner Ultras: Wann ist eine Fangruppe eine kriminelle Vereinigung?",
+      "Nvidia und die Rückkehr von Jensen Huang: Was ein Aufsichtsrat leisten soll",
+      "Black Friday: Wie Rabatte unser Belohnungssystem und unser Wunsch-Ich ansprechen"
+    ],
+    "thinking": "Der Ankereffekt: Die erste Zahl zieht unser Urteil an",
+    "urls": [
+      "https://de.euronews.com/2026/11/29/rheingau-experiment-solarpanels-schutzen-riesling-und-sollen-europas-wein-retten",
+      "https://www.sportschau.de/fussball/bundesliga2/nach-spiel-razzia-gegen-ultras-von-dynamo-dresden,razzia-dresden-ultras-100.html",
+      "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386",
+      "https://wissenschaft.de/artikel/black-friday-die-psychologie-hinter-der-schnaeppchenjagd"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "Alexandrias Königsgrab und Italiens Abendstrom",
     "domains": [

@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-29",
+  "title": "Solarreben und Chefsessel unter Druck",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Solarmodule über Riesling-Reben: Schatten gegen Hitze im Rheingau",
+      "summary": "Warme Sommer galten Winzern in kühlen Regionen lange als Segen. Inzwischen reifen die Trauben im Rheingau jedoch so schnell, dass sie Zucker sammeln und Säure verlieren, bevor sich die Aromen entwickeln. Die Weine werden alkoholreicher und wirken weniger komplex. Forscher der Geisenheim University haben deshalb 2022 über Riesling-Reihen 552 halbtransparente Solarmodule installiert, die der Sonne folgen und hoch genug hängen, dass Maschinen darunter fahren können. Nach drei Jahren zeigt sich: Die beschatteten Trauben reiften langsamer, behielten ihre Säure und litten weniger unter Sonnenbrand und Graufäule. Der Preis ist hoch. Im bewölkten Jahr 2024 trugen die überdachten Reben 44 Prozent weniger Trauben, und die Versuchsanlage kostete 350.000 Euro. Strom zu verkaufen könnte schwache Ernten teilweise ausgleichen. Geprüft wird nun ein günstigeres System an den Pfosten, das weniger schützt und weniger Strom liefert. Dass sich Weinberge in Europa schwer verlagern lassen, liegt auch an geschützten Herkunftsbezeichnungen mit strengen Vorgaben.",
+      "whyItMatters": "Der Fall zeigt, wie Anpassung an den Klimawandel Zielkonflikte hat: Schutz für die Reben kostet Ertrag und Geld, und Traditionsregeln erschweren Ausweichlösungen.",
+      "thinkQuestion": "Wann wäre es klüger, eine unvollkommene Anpassung sofort umzusetzen, statt auf eine perfekte Lösung zu warten, und woran würdest du das erkennen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/11/29/rheingau-experiment-solarpanels-schutzen-riesling-und-sollen-europas-wein-retten"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Razzia gegen Dresdner Ultras: Wann ist eine Fangruppe eine kriminelle Vereinigung?",
+      "summary": "Nach dem Zweitligaspiel zwischen Dynamo Dresden und St. Pauli gingen Staatsanwaltschaft und Polizei gegen die Gruppierung „Ultras Dynamo“ vor. Rund 1.000 auswärtige Einsatzkräfte unterstützten die Dresdner Polizei, 30 Objekte wurden durchsucht, drei Männer mit mutmaßlicher Führungsrolle festgenommen. Gegen insgesamt 87 Verdächtige wird seit April 2024 wegen Bildung oder Mitgliedschaft in einer kriminellen Vereinigung ermittelt. Die Ermittler sprechen von einer streng hierarchischen Gruppe, die Straftaten wie Landfriedensbruch, Körperverletzung und Raub geplant haben soll, teils unabhängig von Spielen. Rechtlich entscheidend ist der Nachweis fester Strukturen mit gemeinsamem Erkennungsmerkmal, deshalb ließ die Polizei am Stadion etwa 450 mutmaßliche Mitglieder und Unterstützer kontrollieren. Ein ARD-Rechtsexperte verweist auf eine neuere Entscheidung des Bundesgerichtshofs: Eine Ultragruppe kann eine kriminelle Vereinigung sein, wenn sie feste Strukturen hat und auch Straftaten zum Zweck hat. Dann kann schon die Mitgliedschaft strafbar sein. Ob es zu Verurteilungen kommt, ist offen. Auch das Fanprojekt wurde durchsucht, dessen Leiter Vertrauensverlust bei Jugendlichen befürchtet.",
+      "whyItMatters": "Der Fall zeigt, wo die rechtliche Grenze zwischen Fankultur und organisierter Kriminalität verlaufen kann und wie weit Mitgliedschaft allein strafbar sein könnte.",
+      "thinkQuestion": "Wie lässt sich die Gewalt Einzelner bekämpfen, ohne eine ganze Fankultur unter Verdacht zu stellen, und wer müsste dafür welche Beweise liefern?",
+      "source": {
+        "name": "sportschau",
+        "url": "https://www.sportschau.de/fussball/bundesliga2/nach-spiel-razzia-gegen-ultras-von-dynamo-dresden,razzia-dresden-ultras-100.html"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "Nvidia und die Rückkehr von Jensen Huang: Was ein Aufsichtsrat leisten soll",
+      "summary": "Nvidia-Gründer Jensen Huang trat zurück, nachdem ein Skandal um Affären und mutmaßliche Wirtschaftsspionage bekannt wurde. Der Verwaltungsrat nannte sein Verhalten unvereinbar mit dem Verhaltenskodex und erklärte, ihn nicht wieder einsetzen zu wollen. Wenig später holte er ihn nach einer Intervention von US-Präsident Trump einstimmig zurück, obwohl eine unabhängige Untersuchung noch lief. Der Fall wirft eine Grundfrage der Unternehmensführung auf. Aktionäre können Manager in Großkonzernen nicht selbst kontrollieren, also wählen sie ein Kontrollgremium. Es soll das Prinzipal-Agent-Problem lösen: Manager können eigene Interessen über die der Eigentümer stellen. Dazu braucht es unabhängige Mitglieder. Der Autor sieht drei Schwächen: Das Gremium entscheidet selbst, wer als unabhängig gilt, es bekommt Informationen vor allem von der Führung, und ohne unabhängigen Vorsitzenden fällt Widerspruch schwer. Nvidia ernannte seinen ersten Vorsitzenden erst am Tag von Huangs Rücktritt. Als Gegenmittel nennt er Nachfolgeplanung, einen unabhängigen Vorsitz vor der Krise und öffentliche Begründungen.",
+      "whyItMatters": "Wer Aktien oder Rentenfonds besitzt, verlässt sich darauf, dass Kontrollgremien Chefs im Zweifel ersetzen können.",
+      "thinkQuestion": "Wenn eine Führungsperson als unersetzlich gilt, schützt man dann das Unternehmen oder nur die Person, und wie ließe sich das prüfen?",
+      "source": {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Black Friday: Wie Rabatte unser Belohnungssystem und unser Wunsch-Ich ansprechen",
+      "summary": "Schon die Aussicht auf ein Schnäppchen kann nach Einschätzung des Forschers Jan Michael Rasimus das Belohnungssystem des Gehirns aktivieren. Botenstoffe wie Dopamin steigern das Verlangen, Hirnareale für rationales Handeln sind dann weniger aktiv. Verkaufstricks verstärken das: Rabattaufkleber und Signalwörter wie „Sale“ wirken oft stärker als der Nachlass selbst. Durchgestrichene Ankerpreise suggerieren große Ersparnis, Verknappung und Zeitdruck wecken die Angst, etwas zu verpassen, und Hinweise auf viele Käufer erzeugen Gruppendruck. Hinzu kommen „Aspirational Purchases“, also Käufe für das Wunsch-Ich: Laufschuhe oder Sprachkurs versprechen ein neues Leben. Der Kauf fühlt sich dann schon wie ein erster Schritt an, obwohl sich am Verhalten noch nichts geändert hat. Als Gegenmittel empfiehlt Rasimus eine Wunschliste vorab, Preisvergleiche, zehn Minuten Bedenkzeit vor dem Klick, ein festes Budget und das Gespräch über geplante Käufe. Hilfreich ist auch die Frage, ob man das Produkt ohne Rabatt kaufen und wirklich regelmäßig nutzen würde.",
+      "whyItMatters": "Wer die Mechanismen hinter Impulskäufen kennt, kann Angebote nüchterner prüfen und spart Geld für Dinge, die er wirklich nutzt.",
+      "thinkQuestion": "Welchen Kauf der letzten Monate hast du eher für dein Wunsch-Ich als für dein heutiges Ich getätigt, und was hat sich danach tatsächlich verändert?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/black-friday-die-psychologie-hinter-der-schnaeppchenjagd"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Ankereffekt: Die erste Zahl zieht unser Urteil an",
+    "explanation": "Wenn wir eine Zahl schätzen oder einen Preis beurteilen, orientieren wir uns unbewusst an einem Wert, den wir zuvor gesehen haben, dem Anker. Das gilt sogar, wenn der Anker willkürlich oder irrelevant ist. Spätere Einschätzungen bleiben dann zu nah an dieser Zahl, auch wenn wir sie bewusst korrigieren. Händler nutzen das, indem sie einen hohen Ausgangspreis neben den Angebotspreis stellen. Der Rabatt wirkt groß, obwohl der Ausgangspreis vielleicht nie verlangt wurde.",
+    "example": "Im Möbelhaus steht ein Sofa für 1.200 Euro, daneben die Zahl 1.800 durchgestrichen. Du findest es ein Schnäppchen, ohne zu wissen, was ein vergleichbares Sofa anderswo kostet.",
+    "selfCheck": "Habe ich mir meine Preisvorstellung selbst gebildet, bevor ich die Zahl des Anbieters gesehen habe, oder urteile ich nur im Abstand zu dieser Zahl?"
+  },
+  "quiz": [
+    {
+      "question": "Warum ließen die Forscher im Rheingau Solarmodule über Riesling-Reben installieren?",
+      "options": [
+        "Um die Reben vor Frost zu schützen",
+        "Um die Reifung zu verlangsamen und Säure sowie Schutz vor Sonnenbrand zu erhalten",
+        "Um die Zuckerbildung in den Trauben zu steigern",
+        "Um auf Bewässerung verzichten zu können"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Beschattung verlangsamte die Reifung, erhielt die Säure und schützte vor Sonnenbrand und Graufäule."
+    },
+    {
+      "question": "Was muss laut Rechtsexperte nach einer Entscheidung des Bundesgerichtshofs gegeben sein, damit eine Ultragruppe eine kriminelle Vereinigung sein kann?",
+      "options": [
+        "Mindestens 100 Mitglieder",
+        "Eine Vereinsregistrierung",
+        "Eine feste Struktur und auch der Zweck, Straftaten zu begehen",
+        "Straftaten ausschließlich im Stadion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Entscheidend sind feste Strukturen und der Zweck, Straftaten zu begehen; dann kann schon die Mitgliedschaft strafbar sein."
+    },
+    {
+      "question": "Welches Problem soll ein unabhängiger Aufsichtsrat laut dem Artikel lösen?",
+      "options": [
+        "Das Prinzipal-Agent-Problem zwischen Eigentümern und Managern",
+        "Das Problem steigender Rohstoffpreise",
+        "Das Problem fehlender Aktienkurse",
+        "Das Problem staatlicher Regulierung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Manager können eigene Interessen vor die der Eigentümer stellen, und das Gremium soll dies kontrollieren."
+    },
+    {
+      "question": "Was sind „Aspirational Purchases“?",
+      "options": [
+        "Käufe nur zum Weiterverkauf",
+        "Käufe wegen reiner Preisvorteile",
+        "Käufe aus Gruppenzwang",
+        "Käufe für das Wunsch-Ich, also für die Vorstellung, wer man damit sein könnte"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solche Käufe versprechen einen neuen Lebensstil, und schon der Kauf fühlt sich wie ein erster Schritt an."
+    }
+  ]
+}
