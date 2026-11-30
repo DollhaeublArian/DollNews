@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "title": "Starmind-Satelliten und Quantensonden im Schwarzen Loch",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Starmind: Eine Million Satelliten für KI-Rechenzentren im Orbit",
+      "summary": "Der Erdorbit füllt sich: Schon heute kreisen gut 16.000 Satelliten in niedriger Höhe. Sie stören die Astronomie durch Lichtverschmutzung, erhöhen das Kollisionsrisiko und tragen zu Weltraumschrott bei. SpaceX plant nun ein Netz orbitaler KI-Rechenzentren namens „Starmind“. Es soll mit Solarenergie laufen und von der Kälte des Alls gekühlt werden, als ressourcenschonende Alternative zu Rechenzentren am Boden. Bis 2040 sollen rund eine Million Satelliten in 550 bis 1000 Kilometern Höhe fliegen. Jeder wöge etwa vier Tonnen und hätte Solarsegel mit 75 Metern Spannweite. Die US-Behörde FCC hat das Vorhaben genehmigt und die meisten Auflagen und Bedenken als spekulativ oder nicht in ihrer Zuständigkeit gestrichen. Kritiker warnen vor einem aufgehellten Nachthimmel, vor Störungen bei Infrarot- und Radioteleskopen und vor Metallpartikeln aus verglühenden Satelliten in der oberen Atmosphäre. Deren Folgen für Ozonschicht und Klima seien ungeklärt. Ein Physiker bezweifelt zudem den Zeitplan: Nötig wären ab 2035 rund zehn Starship-Starts pro Tag, weit mehr als heute möglich ist.",
+      "whyItMatters": "Der Orbit ist ein gemeinsames Gut, über dessen Nutzung gerade ohne breite Beteiligung entschieden wird. Der Fall zeigt, wie technische Fragen schnell zu Fragen von Macht und Zuständigkeit werden.",
+      "thinkQuestion": "Wer sollte entscheiden dürfen, wie viel vom gemeinsamen Nachthimmel und Orbit ein einzelnes Unternehmen nutzt, und nach welchen Kriterien?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/ki-im-weltraum-starmind-projekt-loest-weltweite-kritik-aus"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Eine Muschel, die im Rachen von Tiefsee-Seeigeln lebt",
+      "summary": "Die meisten Muscheln sitzen fest auf dem Untergrund und filtern Partikel aus dem Wasser, manche graben sich in Holz oder Sediment ein. Biologen um Paul Valentich-Scott haben vor der Südküste Australiens in 4000 bis 5000 Metern Tiefe eine Art gefunden, die ganz anders lebt. Vaticinaria gulicola, bis zu 19 Millimeter breit, dünnschalig und hellgelblich, sitzt in der Speiseröhre des Tiefsee-Seeigels Carnarechinus clypeatus. Sie wurde dort nicht zufällig verschluckt, sie lebt dort. Schon in den 1970er Jahren hatte ein russischer Forscher ähnliche Funde gemacht und vermutet, die Seeigel hätten die Muscheln gefressen. Ein Leben im Inneren eines Wirts, Endokommensalismus genannt, ist bei Muscheln äußerst selten. Ungewöhnlich ist auch, dass die Art keine der typischen Anpassungen zeigt: Sie ist nicht klein, kann ihre Schalen schließen, und ihr Fuß ist nicht vergrößert. Offen bleibt, wovon sie sich ernährt, vermutet wird Sediment, das der Seeigel aufnimmt, und wie sie sich vermehrt und ihre Wirte findet. Der Seeigel selbst wurde noch nie unbeschädigt geborgen.",
+      "whyItMatters": "Selbst über Tiere, die wir seit Jahrzehnten kennen, wissen wir im Detail wenig, wenn sie in der Tiefsee leben. Der Fund zeigt, dass auch scheinbar gut verstandene Lebensweisen Überraschungen bergen.",
+      "thinkQuestion": "Ein Forscher hielt die Muscheln in den 1970ern für gefressene Beute. Welche Annahmen lagen dieser naheliegenden Deutung zugrunde, und wie hätte man sie früher prüfen können?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/neu-entdeckte-muschelart-lebt-im-rachen-von-seeigeln"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Warum Quantensonden die Singularität eines Schwarzen Lochs nie erreichen könnten",
+      "summary": "Nach Einsteins Allgemeiner Relativitätstheorie endet die Bahn eines klassischen Testteilchens in einem nichtrotierenden Schwarzen Loch nach endlicher Zeit an einer Singularität, wo die Krümmung der Raumzeit unendlich wird. Ob es solche unendlichen Dichten wirklich gibt, ist unklar. Womöglich zeigt die Singularität nur, dass die klassische Theorie an ihre Grenze stößt. Ein Team aus Indien hat nun berechnet, wie sich eine Quantensonde dort verhält, modelliert als massives skalares Quantenfeld. Weil Quantenobjekte Welleneigenschaften haben, folgen sie keiner einzelnen Bahn. Die Forscher beschreiben ihre Bewegung deshalb in einer effektiven Geometrie, in der die Krümmungsmaße endlich bleiben. Zeitartige Bahnen würden die klassische Singularität dort erst nach unendlich langer Eigenzeit erreichen. Für diese Sonde wird das Zentrum also zu einer Grenze, der sie sich nähert, ohne anzukommen. Die klassische Singularität verschwindet dadurch nicht. Das Ergebnis hängt vom Quantenzustand der Sonde ab, vernachlässigt ihre Rückwirkung auf die Raumzeit und ist bislang nur für nichtrotierende Löcher gezeigt.",
+      "whyItMatters": "Singularitäten sind die Stellen, an denen unsere besten Theorien versagen. Jeder Ansatz, der zeigt, wie Quanteneffekte sie entschärfen könnten, weist auf die noch fehlende Theorie dahinter.",
+      "thinkQuestion": "Das Ergebnis gilt nur unter bestimmten Modellannahmen. Wie viel Gewicht sollte man einer rein theoretischen Rechnung geben, solange sie sich nicht beobachten lässt?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/physik/quantensonden-koennten-das-zentrum-eines-schwarzen-lochs-nie-erreichen/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "en",
+      "headline": "Immunprotein C3 als möglicher Hebel gegen Alterungsentzündung",
+      "summary": "Cutting calories extends lifespan in mice, rhesus monkeys and fruit flies, but severe restriction has costs: mice eating 40% less become more vulnerable to infections, grow less and reproduce less. Yale researchers looked for a way to keep some of the benefit without the harm. They analysed blood plasma from 42 people in the two-year CALERIE trial, who cut their intake by 11% to 14%, and found that levels of the immune protein C3 fell markedly. C3 helps the immune system fight bacteria, but excessive activity is linked to chronic inflammation, a hallmark of ageing. In mice, C3 rose with age and came from macrophages in visceral fat, which surprised the team because the protein is mainly made in the liver. In the trial, the drop did not correlate with weight loss, and blocking C3 with a drug reduced age-related inflammation in mice. The study did not show that blocking C3 extends lifespan or slows ageing in humans, and the challenge will be reducing damaging inflammation without weakening the defence against infection.",
+      "whyItMatters": "It shows that part of what makes calorie restriction beneficial may be a specific, targetable mechanism rather than weight loss itself. It also illustrates that the same protective systems can become harmful late in life.",
+      "thinkQuestion": "If a drug could copy one benefit of eating less, would that be the same as the benefit of eating less, and what might we be missing by looking at a single protein?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Planungsfehlschluss: Zeitpläne fallen zu optimistisch aus",
+    "explanation": "Menschen und Organisationen schätzen den Aufwand für eigene Vorhaben systematisch zu knapp ein. Sie malen sich den glatten Idealverlauf aus und rechnen zu wenig mit Pannen, Verzögerungen und Abhängigkeiten. Die Verzerrung wurde von Daniel Kahneman und Amos Tversky beschrieben und tritt auch bei Fachleuten auf. Ein Gegenmittel ist der Blick von außen: Wie lange brauchten ähnliche Vorhaben tatsächlich? Dieser Vergleich ist verlässlicher als das Bauchgefühl über das eigene Projekt.",
+    "example": "Du planst, die Steuererklärung an einem Nachmittag zu erledigen, und sitzt am Ende drei Abende daran, weil Belege fehlen und Formulare unklar sind. Beim letzten Mal war es ähnlich.",
+    "selfCheck": "Wenn ich eine eigene Frist nenne: Wie lange haben vergleichbare Aufgaben bei mir oder anderen wirklich gedauert, und habe ich diesen Wert benutzt oder nur den Idealfall?"
+  },
+  "quiz": [
+    {
+      "question": "Womit begründet ein Physiker seine Zweifel am Starmind-Zeitplan?",
+      "options": [
+        "Die Satelliten wären zu schwer für jede Rakete",
+        "Ab 2035 wären rund zehn Starship-Starts pro Tag nötig",
+        "Die Funkfrequenzen sind bereits vollständig vergeben",
+        "Die Genehmigung der FCC läuft nach fünf Jahren aus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Um die Fristen einzuhalten, wären rund zehn Starts pro Tag nötig, weit mehr als heute möglich ist."
+    },
+    {
+      "question": "Was ist an der neu entdeckten Muschel Vaticinaria gulicola besonders?",
+      "options": [
+        "Sie lebt in der Speiseröhre eines Tiefsee-Seeigels",
+        "Sie gräbt sich wie der Schiffsbohrwurm in Holz ein",
+        "Sie ernährt sich nachweislich von Seeigel-Gewebe",
+        "Sie ist mit wenigen Millimetern extrem klein"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Muschel lebt im Inneren ihres Wirts, was bei Muscheln äußerst selten ist."
+    },
+    {
+      "question": "Was zeigt die Rechnung zu Quantensonden im Schwarzen Loch?",
+      "options": [
+        "Die Singularität existiert nachweislich nicht",
+        "Die Sonde verglüht schon am Ereignishorizont",
+        "Die Sonde erreicht das Zentrum erst nach unendlich langer Eigenzeit",
+        "Die Sonde wird schneller als das Licht"
+      ],
+      "correctIndex": 2,
+      "explanation": "In der effektiven Geometrie nähert sich die Sonde der Singularität, ohne sie in endlicher Eigenzeit zu erreichen; die Singularität selbst verschwindet dadurch nicht."
+    },
+    {
+      "question": "Was fand das Yale-Team über den Abfall des Proteins C3 bei Kalorienreduktion?",
+      "options": [
+        "Er hing eng mit dem Gewichtsverlust zusammen",
+        "Er trat nur bei Mäusen, nicht bei Menschen auf",
+        "Er ließ sich nicht mit einem Medikament nachahmen",
+        "Er stand in keinem Zusammenhang mit Gewichtsverlust"
+      ],
+      "correctIndex": 3,
+      "explanation": "Die Senkung von C3 zeigte keine Korrelation mit dem Gewichtsverlust der Teilnehmenden."
+    }
+  ]
+}
