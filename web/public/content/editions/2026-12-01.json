@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "title": "Holz im All und der Living Planet Index",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "Arbosat: Verdichtetes Holz wird auf der ISS als Ersatz für Aluminium in Satelliten getestet",
+      "summary": "Rund 17.000 aktive Satelliten kreisen um die Erde, und es könnten in einigen Jahrzehnten Schätzungen zufolge 100.000 werden. Etwa ein Drittel ihrer Masse ist Aluminium. Verglüht ein ausgedienter Satellit beim Wiedereintritt, reagiert das Metall mit Sauerstoff zu Aluminiumoxidpartikeln, die den Abbau von Ozon begünstigen können. Wie gravierend das für die Ozonschicht tatsächlich ist, ist noch ungeklärt. Im Projekt Arbosat der ETH Zürich soll deshalb Holz die tragende Struktur übernehmen. Ein Schweizer Unternehmen hat heimisches Holz mit Wärme, Feuchtigkeit und Druck ohne chemische Zusätze verdichtet. Laut Herstellerangaben hat es etwa die halbe Dichte von Aluminium bei vergleichbarer Steifigkeit je Masse, ein Bauteil könnte so 30 bis 40 Prozent leichter ausfallen. Vier Proben sind auf dem Weg zur ISS und sollen dort ein halbes Jahr lang Vakuum, Strahlung, Temperaturschwankungen und reaktivem Sauerstoff ausgesetzt werden. Danach wird geprüft, ob Masse, Steifigkeit und Festigkeit gelitten haben. Ob sich der Werkstoff für größere Satelliten eignet, muss sich erst zeigen.",
+      "whyItMatters": "Der Test zeigt, dass auch die Entsorgung von Raumfahrttechnik Umweltfolgen hat, über die wir erst anfangen nachzudenken, und dass ein uralter Werkstoff überraschend neue Rollen übernehmen kann.",
+      "thinkQuestion": "Die Folgen von Aluminiumoxid für die Ozonschicht sind noch ungeklärt. Sollte man einen Werkstoff schon ersetzen, bevor der Schaden bewiesen ist, und wer sollte das entscheiden?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/technik/verdichtetes-holz-soll-aluminium-in-satelliten-ersetzen/"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "en",
+      "headline": "What the 73% decline in the Living Planet Index does and doesn't mean",
+      "summary": "The 2026 Living Planet Index reports that studied wildlife populations fell by an average of 73% between 1970 and 2022. The figure covers mammals, birds, reptiles, amphibians and fish, but not yet invertebrates or plants. It is often misreported as 73% of wildlife lost or 73% of species extinct, and both readings are wrong. The index tracks 35,803 populations. For each, researchers calculate a rate of change, then take a weighted geometric mean across all of them. The average hides a split picture: exactly half of the populations declined, 43% increased and 7% were stable. The jump from 69% in 2022 to 73% in 2024 and again 73% now is also not a sudden change in nature. As the database added about 1,000 populations and 300 species, with much more data from Africa, the whole trend line shifted. The article argues that knowing which populations are doing well and which badly helps direct protection to those in serious trouble and helps explain why they differ.",
+      "whyItMatters": "A headline number can be accurate and still be misread. Knowing what an index actually measures keeps you from drawing the wrong conclusions about biodiversity.",
+      "thinkQuestion": "If half of the studied populations are declining but the average falls by 73%, what does that tell you about how the losses are distributed, and which question would you ask next?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/2026-lpi-update"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Günstige Weihnachtsmärkte: Wie ein Ranking Glühwein, Eislaufen und Reise zusammenrechnet",
+      "summary": "Ein Ranking von easyJet vergleicht, wo ein Weihnachtsmarktbesuch in Europa am wenigsten kostet. Berücksichtigt werden die Preise für Glühwein und Eislaufen sowie die Kosten einer Pauschalreise. Platz eins geht an den Markt auf dem Budapester Vörösmarty-Platz: Eislaufen ist dort gratis, ein Glas Glühwein kostet 1.500 Forint, rund 4,05 Euro, und jede Woche steht ein anderes Gericht im Mittelpunkt. Auf Platz zwei folgt der Prager Markt am Altstädter Ring mit freiem Eislaufen und Glühwein ab 80 Kronen, rund 3,27 Euro. Dort gibt es täglich tschechische Kulturaufführungen und Kunsthandwerk. Platz drei belegt der Münchner Christkindlmarkt auf dem Marienplatz, wo Eislaufen ab 8 Euro und Glühwein 4 Euro kostet. Er bietet Stubenmusik und Krippenbedarf, und am 13. Dezember findet der Krampuslauf statt, den es seit 500 Jahren gibt. Auf Platz vier steht Genf, trotz des Rufs der Schweiz als teuer, Berlin liegt auf Rang fünf. Die Preise zeigen auch, wie unterschiedlich Traditionen und Kosten in Europa sind.",
+      "whyItMatters": "Weihnachtsmärkte zeigen, wie ein Brauch in jeder Stadt eigene Formen mit regionalen Speisen, Musik und Handwerk annimmt, und ein Ranking macht den Preisunterschied sichtbar.",
+      "thinkQuestion": "Das Ranking hängt davon ab, welche Posten es zählt, nämlich Glühwein, Eislaufen und Reise. Wie würde sich die Reihenfolge ändern, wenn man Atmosphäre oder Einkommen vor Ort mit einbezöge?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/01/budapest-vor-prag-und-munchen-das-sind-europas-gunstigste-weihnachtsmarkte"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "de",
+      "headline": "Berliner Rohrpost: Vom Börsendraht zum Netz für alle, 1876 bis 1976",
+      "summary": "Am 18. November 1865 ging in Berlin die erste Rohrpostlinie in Betrieb. Siemens & Halske baute sie im Auftrag der preußischen Telegraphendirektion, sie verband das Haupttelegraphenamt mit dem Telegraphenamt an der Börse. Der Anlass war wirtschaftlich: Börsennotierungen sollten schnell befördert werden. Am 1. Dezember 1876 wurde das auf 15 Rohrpostämter erweiterte Netz mit 25,9 Kilometern für die Öffentlichkeit geöffnet, Briefe und Karten bis 20 Gramm waren zugelassen. Der Ausbau folgte erst den Interessen von Banken und Zeitungen, dann kamen Villenviertel des Westens dazu, während Arbeiterbezirke wie Wedding oder Neukölln kaum angeschlossen wurden. 1940 erreichte das Netz fast 400 Kilometer und rund acht Millionen Sendungen jährlich. Nach dem Krieg und der Teilung Berlins wurden die Rohrpostverbindungen zwischen den Sektoren im Januar 1949 gekappt. Im Westen wurde die Rohrpost 1963 für die Öffentlichkeit eingestellt, weil Telefon und Telex sie verdrängten, der Ostteil betrieb sie noch länger. Die Quelle nennt für das Ende im Osten unterschiedliche Jahre, 1976 und 1977.",
+      "whyItMatters": "Die Rohrpost zeigt, dass Infrastruktur nie neutral ist: Sie folgt Geld und Macht, und politische Teilungen zerschneiden sogar Rohre.",
+      "thinkQuestion": "Die Rohrpost bediente zuerst Börse und Banken und erreichte Arbeiterviertel kaum. Welche heutige Infrastruktur entsteht nach ähnlichen Logiken, und wer bleibt außen vor?",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Rohrpost_in_Berlin"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„73 Prozent der Tiere sind verschwunden“",
+    "explanation": "Schlagzeilen über den Living Planet Index sagen oft, 73 Prozent der Wildtiere seien verloren oder 73 Prozent der Arten ausgestorben. Der Index misst aber den durchschnittlichen Rückgang über viele beobachtete Bestände, nicht den Anteil verschwundener Tiere oder Arten. Ein Durchschnitt kann stark von einzelnen dramatischen Rückgängen gezogen werden, während andere Bestände wachsen. Wer eine Zahl liest, sollte deshalb fragen, was genau gemessen wurde, in welcher Einheit und für welche Gruppe. Erst dann lässt sich entscheiden, ob der Satz in der Überschrift überhaupt gedeckt ist.",
+    "example": "Zwei Läden melden, ihr Umsatz sei im Schnitt um die Hälfte gefallen. Bei einem ist er auf null gesunken, beim anderen unverändert geblieben. Der Durchschnitt klingt nach zwei halb leeren Läden, die Wirklichkeit ist eine andere.",
+    "selfCheck": "Wenn ich eine eindrucksvolle Prozentzahl lese: Weiß ich, ob sie einen Durchschnitt, einen Anteil oder eine Gesamtmenge beschreibt, oder habe ich es nur angenommen?"
+  },
+  "quiz": [
+    {
+      "question": "Wofür soll das verdichtete Holz im Projekt Arbosat getestet werden?",
+      "options": [
+        "Als Ersatz für Aluminium in der tragenden Struktur von Satelliten",
+        "Als Brennstoff für kleine Raketen",
+        "Als Schutzschild gegen Weltraumschrott",
+        "Als Material für Solarzellen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Holz soll Aluminium ersetzen, damit beim Verglühen kein Aluminiumoxid entsteht."
+    },
+    {
+      "question": "Wie viele der untersuchten Wildtierbestände im Living Planet Index sind laut Text zurückgegangen?",
+      "options": [
+        "73 Prozent",
+        "Genau die Hälfte",
+        "Etwa ein Fünftel",
+        "Fast alle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genau 50 Prozent der Bestände nahmen ab, 43 Prozent nahmen zu und 7 Prozent blieben stabil."
+    },
+    {
+      "question": "Welcher Weihnachtsmarkt liegt im easyJet-Ranking der günstigsten Märkte auf Platz eins?",
+      "options": [
+        "Prag, Altstädter Ring",
+        "München, Marienplatz",
+        "Budapest, Vörösmarty-Platz",
+        "Genf, Noël au Quai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Budapest führt mit kostenlosem Eislaufen und Glühwein für rund 4,05 Euro."
+    },
+    {
+      "question": "Für welchen Zweck wurde die Berliner Rohrpost ursprünglich gebaut?",
+      "options": [
+        "Zur Beförderung von Paketen für Privatleute",
+        "Zum Transport von Börsennotierungen und Telegrammen",
+        "Zur Versorgung von Krankenhäusern",
+        "Zur Zustellung von Zeitungen an Arbeiterviertel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die erste Linie verband das Haupttelegraphenamt mit der Börse, um Börsennotierungen schnell zu übermitteln."
+    }
+  ]
+}

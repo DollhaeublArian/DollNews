@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Holz im All und der Living Planet Index",
+    "domains": [
+      "Technik",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Arbosat: Verdichtetes Holz wird auf der ISS als Ersatz für Aluminium in Satelliten getestet",
+      "What the 73% decline in the Living Planet Index does and doesn't mean",
+      "Günstige Weihnachtsmärkte: Wie ein Ranking Glühwein, Eislaufen und Reise zusammenrechnet",
+      "Berliner Rohrpost: Vom Börsendraht zum Netz für alle, 1876 bis 1976"
+    ],
+    "thinking": "„73 Prozent der Tiere sind verschwunden“",
+    "urls": [
+      "https://www.scinexx.de/news/technik/verdichtetes-holz-soll-aluminium-in-satelliten-ersetzen/",
+      "https://ourworldindata.org/2026-lpi-update",
+      "https://de.euronews.com/2026/12/01/budapest-vor-prag-und-munchen-das-sind-europas-gunstigste-weihnachtsmarkte",
+      "https://de.wikipedia.org/wiki/Rohrpost_in_Berlin"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "Starmind-Satelliten und Quantensonden im Schwarzen Loch",
     "domains": [
