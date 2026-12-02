@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Eier, Chatbots und Marmeladengläser",
+    "domains": [
+      "Kunst, Musik & Literatur",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Magali Reus in der Kunsthalle Wien: Aluminium, das wie Karton aussieht",
+      "Einbürgerung im Sport: Streit um die austro-russische Tennisspielerin Potapova",
+      "Eier und Küken: Warum die Eierproduktion mehr Tiere tötet als Rind, Schwein und Lamm zusammen",
+      "DebunkBot: Wie ein KI-Chatbot Verschwörungsglauben nach einem Ereignis abschwächt"
+    ],
+    "thinking": "„Für Eier muss doch kein Tier sterben“",
+    "urls": [
+      "https://www.derstandard.at/story/3000000351988/marmeladenglaeser-der-taeuschung-die-welt-neu-entdecken-in-der-kunsthalle?ref=rss",
+      "https://www.derstandard.at/story/3000000352012/babler-kritisiert-potapova-doch-sie-soll-schon-am-samstag-wieder-in-russland-antreten?ref=rss",
+      "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
+      "https://wissenschaft.de/artikel/debunkbot-wie-ki-gegen-neue-verschwoerungsmythen-helfen-kann"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "Holz im All und der Living Planet Index",
     "domains": [

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02",
+  "title": "Eier, Chatbots und Marmeladengläser",
+  "articles": [
+    {
+      "domain": "Kunst, Musik & Literatur",
+      "lang": "de",
+      "headline": "Magali Reus in der Kunsthalle Wien: Aluminium, das wie Karton aussieht",
+      "summary": "Die Kunsthalle Wien zeigt Arbeiten der Künstlerinnen Magali Reus und Tiffany Sia, die beide die Wirklichkeit hinterfragen. Ein Beispiel aus der Ausstellung: Eine Schachtel hängt zerrissen an der Wand und wirkt so echt, dass man sie anstupsen möchte. Tatsächlich besteht sie aus lasergeschnittenem Aluminium, nicht aus Karton. Auch der Stoff im Inneren ist nur halb echt: Reus hat ihn selbst nachgewebt, und zwar nach Mustern alter Haushaltstextilien wie monogrammierter Tücher und Geschirrhandtücher aus dem Besitz ihrer Mutter und Großmutter. Sie ahmte nicht nur die Muster nach, sondern bildete auch Risse, lose Fäden und Abnutzungsspuren ab. Darin stecken laut der Besprechung Akte der Fürsorge und Pflege. Ein Marmeladenglas aus ihrer Serie „Clementine“ wirkt klein, ist aber einen halben Meter groß. Die Rezension urteilt, dass die beiden Künstlerinnen ästhetisch unterschiedlich fesselnd gelingen. Der Text liefert nur diesen Ausschnitt der Schau.",
+      "whyItMatters": "Das Beispiel zeigt, wie Kunst unseren Blick auf Material und Echtheit schärfen kann: Was wir für selbstverständlich halten, ist oft eine Täuschung der Wahrnehmung.",
+      "thinkQuestion": "Verändert es den Wert eines Objekts für dich, wenn du erfährst, dass es nicht aus dem Material besteht, das es vorgibt zu sein – und woran liegt das?",
+      "source": {
+        "name": "Der Standard Kultur",
+        "url": "https://www.derstandard.at/story/3000000351988/marmeladenglaeser-der-taeuschung-die-welt-neu-entdecken-in-der-kunsthalle?ref=rss"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Einbürgerung im Sport: Streit um die austro-russische Tennisspielerin Potapova",
+      "summary": "Die Tennisspielerin Anastasia Potapova ließ sich in Österreich einbürgern, zahlt ihre Steuern laut dem Bericht aber in Dubai. Nach ihrem Auftritt in St. Petersburg übt Vizekanzler Andreas Babler Kritik: Er fordert „mehr Kriterien“ bei Einbürgerungen im Sport und nennt als wünschenswert auch das Bekenntnis, hier Steuern zu leisten. Der Tennisverband ÖTV erwägt Konsequenzen. Präsident Richard Grasl sagte, man könnte von Nominierungen Potapovas absehen und sie auch nicht für die Olympischen Spiele 2028 vorschlagen. Zweifel am Ernst der Lage weckt eine Meldung des Kurier, wonach Potapova schon am kommenden Samstag erneut in Russland antreten soll, beim „WOW-Cup“ in Moskau gegen Anna Kalinskaja. Dort sollen auch Daniil Medwedew und Andrej Rublew aufschlagen. Der Fall wirft die Grundfrage auf, welche Bindung ein Staat von Sportlern verlangen darf, die für ihn antreten und von seiner Förderung profitieren. Weitere Details nennt der Quelltext nicht.",
+      "whyItMatters": "Der Fall zeigt, dass Staatsbürgerschaft im Spitzensport mehr ist als ein Papier: Es geht um Loyalität, Steuern und Repräsentation.",
+      "thinkQuestion": "Welche Kriterien würdest du für Einbürgerungen von Sportlern festlegen, und wie würdest du verhindern, dass sie für andere Berufsgruppen ungerechter wären?",
+      "source": {
+        "name": "Der Standard Sport",
+        "url": "https://www.derstandard.at/story/3000000352012/babler-kritisiert-potapova-doch-sie-soll-schon-am-samstag-wieder-in-russland-antreten?ref=rss"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "Eier und Küken: Warum die Eierproduktion mehr Tiere tötet als Rind, Schwein und Lamm zusammen",
+      "summary": "Our World in Data schätzt, dass 2024 weltweit rund 14 Milliarden Hühner für die Eierproduktion getötet wurden. Alle Rinder, Schweine, Schafe und übrigen Landtiere außer Hühnern kommen auf etwa 9 Milliarden. Etwa die Hälfte der getöteten Hühner sind Legehennen, die meist vor dem zweiten Lebensjahr geschlachtet werden, sobald die Legeleistung sinkt. Die andere Hälfte sind männliche Küken. Sie legen keine Eier und wachsen zu langsam für die Fleischmast, deshalb werden sie meist am ersten Lebenstag getötet. Ursache ist die Spezialisierung: Seit den späten 1940er Jahren werden Hühner entweder auf Fleisch oder auf Eier gezüchtet. Eine Alternative ist die Geschlechtsbestimmung im Ei, die laut Text weniger als einen Cent pro Ei kostet und 2026 bei etwa 40 Prozent der EU-Legehennen genutzt wurde. Die Schätzung ist unsicher: Für China liegt der weltweite Wert je nach Quelle zwischen 12 und 15 Milliarden.",
+      "whyItMatters": "Das Beispiel zeigt, wie Kosten und Spezialisierung in der Landwirtschaft Folgen haben, die Verbrauchern kaum bewusst sind, und wie neue Technik sie senken kann.",
+      "thinkQuestion": "Ist Aufklärung, ein Verbot oder ein technisches Verfahren der wirksamere Weg, eine verbreitet abgelehnte Praxis zu beenden? Wo liegen jeweils die Grenzen?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "DebunkBot: Wie ein KI-Chatbot Verschwörungsglauben nach einem Ereignis abschwächt",
+      "summary": "Verschwörungsglaube entsteht oft, wenn es für aktuelle Ereignisse keine einfache Erklärung gibt. Ein Team um David Rand und Thomas Costello testete, ob ein speziell trainierter Chatbot, der „DebunkBot“, schon kurz nach solchen Ereignissen helfen kann. Untersucht wurden das Attentat auf Donald Trump im Juli 2024 und die Ermordung von Charlie Kirk im September 2025. Teilnehmende, die erste Verschwörungserzählungen glaubten, wurden zufällig drei Gruppen zugeteilt: Gespräch mit dem Bot über ihre Überzeugung, ein Faktenblatt oder ein neutrales Gespräch. Der Bot nannte die verfügbaren Belege, wies aber auch auf offene Wissenslücken hin und warnte vor voreiligen Schlüssen. Rund 15 Prozent ließen sich von ihrem Glauben abbringen, fünf- bis siebenmal mehr als beim Faktenblatt. Zwei Monate später glaubten diese Personen bei einem weiteren Ereignis seltener an Verschwörungen. Ein Haken: Betroffene müssen sich überhaupt auf das Gespräch einlassen.",
+      "whyItMatters": "Die Studie legt nahe, dass ehrliches Benennen von Unwissen überzeugender sein kann als bloße Faktenlisten, und das lässt sich im Alltag übertragen.",
+      "thinkQuestion": "Warum könnte es überzeugender wirken, offene Fragen zuzugeben, statt alles zu widerlegen, und würdest du dich selbst auf ein solches Gespräch einlassen?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/debunkbot-wie-ki-gegen-neue-verschwoerungsmythen-helfen-kann"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Für Eier muss doch kein Tier sterben“",
+    "explanation": "Viele nehmen an, Hennen legten Eier ganz natürlich, also töte man dafür keine Tiere. Das Beispiel der Eierproduktion zeigt, wie trügerisch das ist: Die moderne Zucht hat Hühner auf Eier oder Fleisch spezialisiert, und die Hälfte der Küken sind Hähne, die keinen Nutzen bringen. Die Annahme stammt aus einem plausiblen Gedankenschluss („Eier sind kein Fleisch“), nicht aus Daten. Eine Behauptung zu prüfen heißt, den gesamten Prozess dahinter anzusehen und nach Zahlen zu fragen, statt vom Bild im Kopf auszugehen.",
+    "example": "Jemand behauptet, ein Produkt sei „natürlich“ und „schonend“, weil die Verpackung eine Wiese zeigt. Erst ein Blick auf Herstellung und Lieferkette zeigt, ob das stimmt.",
+    "selfCheck": "Bei welcher Gewohnheit nehme ich an, sie sei harmlos, ohne je nachgeschaut zu haben, wie die Sache tatsächlich funktioniert?"
+  },
+  "quiz": [
+    {
+      "question": "Woraus besteht die zerrissene „Karton“-Schachtel von Magali Reus tatsächlich?",
+      "options": [
+        "Aus lasergeschnittenem Aluminium",
+        "Aus gepresstem Papier",
+        "Aus bemaltem Holz",
+        "Aus Kunstharz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Schachtel wirkt wie Karton, ist aber laut der Besprechung lasergeschnittenes Aluminium."
+    },
+    {
+      "question": "Was kritisiert Vizekanzler Babler im Fall Potapova unter anderem?",
+      "options": [
+        "Dass sie keine Turniere spielt",
+        "Dass sie ihre Steuern in Dubai zahlt, obwohl sie eingebürgert wurde",
+        "Dass sie zu viel Preisgeld verlangt",
+        "Dass sie den Verband gewechselt hat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Der Bericht nennt als Kritikpunkt, dass sie sich einbürgern ließ, aber in Dubai Steuern zahlt."
+    },
+    {
+      "question": "Warum werden männliche Küken in der Legehennen-Zucht meist am ersten Lebenstag getötet?",
+      "options": [
+        "Weil sie Krankheiten übertragen",
+        "Weil sie weder Eier legen noch schnell genug für die Fleischmast wachsen",
+        "Weil sie zu laut sind",
+        "Weil Gesetze es verlangen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Hähne legen keine Eier und wachsen zu langsam, um mit Masthühnern zu konkurrieren."
+    },
+    {
+      "question": "Was machte den DebunkBot laut der Studie wirksam?",
+      "options": [
+        "Er nannte verfügbare Belege und benannte offene Wissenslücken",
+        "Er verbot den Teilnehmenden, weiter zu recherchieren",
+        "Er beschimpfte Verschwörungsgläubige",
+        "Er wiederholte nur ein Faktenblatt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Er legte vorhandene Fakten dar, wies auf Ungeklärtes hin und warnte vor voreiligen Schlüssen."
+    }
+  ]
+}
