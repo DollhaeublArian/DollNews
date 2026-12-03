@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "title": "Jobwandel durch KI und ein Zombie-Stern",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "WEF-Bericht: Arbeitgeber erwarten bis 2032 netto 89 Millionen Jobs mehr – bei viel Umschichtung",
+      "summary": "Das Weltwirtschaftsforum hat im „Future of Jobs Report 2027“ Arbeitgeber gefragt, was sie bis 2032 erwarten. Befragt wurden Führungskräfte von mehr als 1.500 Unternehmen aus 55 Volkswirtschaften. Sie rechnen damit, dass 217 Millionen Stellen entstehen und 128 Millionen wegfallen, netto also 89 Millionen mehr, etwa sechs Prozent der erfassten Jobs. Künstliche Intelligenz ist der Trend, der am meisten Stellen schafft und vernichtet: Sie soll rund 19 Millionen Jobs hervorbringen und etwa 18 Millionen ersetzen, unterm Strich nur etwa 400.000 Stellen. Hinter einer kleinen Nettozahl steckt also viel Bewegung. Zuwächse erwarten die Befragten vor allem in arbeitsintensiven, persönlichen Tätigkeiten wie Landwirtschaft, Bau und Pflege; verlieren sollen Kassierer, Lagerverwalter und Verwaltungsassistenten. Für Beschäftigte in schrumpfenden Berufen führt der nächste naheliegende Schritt oft wieder in einen schrumpfenden Beruf. Wichtig zur Einordnung: Der Bericht versteht die Zahlen als Erwartungen der Arbeitgeber, nicht als Prognosen, und kleinere Firmen sowie informelle Arbeit fehlen.",
+      "whyItMatters": "Eine ruhige Gesamtzahl kann große Umbrüche für einzelne Berufsgruppen verbergen, und genau dort entscheidet sich, wer von Veränderung profitiert.",
+      "thinkQuestion": "Wenn insgesamt mehr Jobs entstehen als wegfallen: Für wen ist das eine gute Nachricht, und für wen nicht? Welche Zahl bräuchten Sie noch, um das zu beurteilen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/03/wef-prognostiziert-bis-2032-trotz-ki-wandel-89-millionen-zusatzliche-jobs"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Eiszeitgenome aus Südwestfrankreich: Vernetzt statt abgeschottet",
+      "summary": "Lange galt der Südwesten Europas als Zufluchtsort, an dem Menschen die kältesten Phasen der letzten Eiszeit überdauerten. Ein Team um William E. Banks vom französischen CNRS hat nun sechs Genome von Jägern und Sammlern aus Südwestfrankreich ausgewertet, die vor etwa 23.000 bis 13.000 Jahren lebten, und mit 216 bereits veröffentlichten Genomen verglichen. Das Ergebnis erschien in Nature. Eine Frau, die vor rund 22.700 Jahren lebte, trug gleich drei Abstammungskomponenten: eine lokale franko-iberische, eine balko-italische und eine alt-nordeurasische mit Ursprung in Sibirien. Ein Genomabschnitt verband sie mit einem rund 6.900 Kilometer entfernten Fund aus Mal’ta. Später folgten weitere Zuwanderungswellen, die zeitlich mit Erwärmungsphasen zusammenfielen. Das zeigt einen Zusammenhang, belegt aber nicht, dass allein das Klima die Wanderungen auslöste. Die Bezeichnungen der Komponenten beschreiben genetische Anteile, keine klar abgegrenzten Völker. Südwestfrankreich war demnach kein dauerhaft von derselben Bevölkerung besiedeltes Refugium.",
+      "whyItMatters": "Das Bild isolierter Eiszeitgruppen wird durch Erbgut korrigiert: Menschen waren selbst in der Kälte mobiler und besser vernetzt als gedacht.",
+      "thinkQuestion": "Welche anderen Annahmen über „abgeschottete“ frühe Gesellschaften könnten sich ebenfalls als Folge dünner Datenlage herausstellen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/archaeologie/europas-eiszeitmenschen-waren-genetisch-viel-staerker-vernetzt-als-bisher-angenommen/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "en",
+      "headline": "Pa 30: The 1181 supernova remnant with a surviving “zombie star”",
+      "summary": "In 1181, observers independently recorded a stellar explosion in Japanese, Chinese and Arabic records. Its remains are known today as Pa 30, a dandelion-shaped cloud that a citizen scientist first found in 2013. Using the Gemini North telescope, an international team has now produced the most detailed view yet. The seemingly smooth streaks turn out to be chains of gas knots, like pearls on a string. Each knot is more than ten times wider than Neptune's orbit, and the knots are strikingly uniform in size. At the centre sits a surviving “zombie star”. Pa 30 came from a rare Type Iax supernova, which, unlike most explosions, can leave a remnant behind; one proposed explanation is a collision of two white dwarfs. The star sits almost exactly in the middle, which suggests it received hardly any recoil and that the explosion may have been highly symmetric. Pa 30 is the only known remnant of its kind in the Milky Way, about 7,500 light-years away, but the researchers expect more to turn up as sky surveys improve.",
+      "whyItMatters": "A thousand-year-old record, matched to a modern telescope image, shows how an explosion can leave its star behind and how much detail proximity makes visible.",
+      "thinkQuestion": "Only one remnant of this kind is known in our galaxy. How would you judge whether that means such explosions are truly rare or merely hard to spot?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "Warum das Herz sich nicht heilt: Der Herzschlag selbst verhindert die Zellteilung",
+      "summary": "Wunden verheilen, die Leber erneuert sich, das Herz kaum. Nach einem Herzinfarkt, einer Infektion oder anderen Erkrankungen entstehen kaum neue Herzmuskelzellen; stattdessen bildet sich steifes Narbengewebe, und die Pumpleistung sinkt. Ein Team um Nancy Shehata vom spanischen Herz-Kreislauf-Forschungszentrum CNIC in Madrid hat untersucht, welche Rolle dabei der ständige Herzschlag spielt. In Zellkulturen, unter anderem aus menschlichen Stammzellen gezüchteten Herzmuskelzellen, blockierten sie die Kontraktionen vorübergehend. Daraufhin lösten sich die Sarkomere auf, die kontrahierenden Strukturen der Zellen, der Stoffwechsel stellte sich um, und die Zellen begannen sich wieder zu teilen. Die Wirkung war vollständig reversibel: Ohne Hemmung bauten sich die Sarkomere neu auf. Die Forschenden sehen einen Zielkonflikt: Der Mechanismus, der das Zusammenziehen ermöglicht, verhindert die Teilung. Im lebenden Herzen kann keine Zelle pausieren. Ob sich daraus Therapien ableiten lassen, ist offen; die Ergebnisse stammen aus Zellkulturen.",
+      "whyItMatters": "Die fehlende Selbstheilung des Herzens ist offenbar kein starres Merkmal, sondern Folge eines Kompromisses zwischen Dauerbetrieb und Erneuerung.",
+      "thinkQuestion": "Wo gibt es in Technik, Organisationen oder im eigenen Alltag ähnliche Zielkonflikte zwischen Dauerbetrieb und Reparatur?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/warum-sich-unser-herzmuskel-nicht-selbst-regeneriert"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Lump-of-Labour-Fehlschluss: Arbeit ist keine feste Menge",
+    "explanation": "Dieser Denkfehler unterstellt, es gebe eine feste Menge Arbeit, die sich nur auf mehr oder weniger Köpfe verteilt. Übernimmt dann eine Maschine eine Aufgabe, so die Annahme, bleibt zwangsläufig weniger für Menschen übrig. Tatsächlich verändert sich die Menge der Arbeit ständig: Neue Tätigkeiten entstehen, andere verschwinden. Der Fehlschluss steckt oft in der Rechnung nur mit der Verlustseite. Er heißt aber nicht, dass Umbrüche für den Einzelnen harmlos wären: Wer seine Tätigkeit verliert, findet nicht automatisch passende neue Arbeit.",
+    "example": "Ein Kollege sagt: „Seit das Büro eine Software für Rechnungen hat, braucht es weniger Leute – also gibt es insgesamt weniger zu tun.“ Er übersieht, dass dieselbe Firma dank der Zeitersparnis vielleicht neue Kunden betreut und dafür andere Aufgaben anfallen.",
+    "selfCheck": "Wenn ich höre, dass eine Technik Arbeitsplätze „vernichtet“: Frage ich auch, welche Tätigkeiten dadurch neu entstehen, und für wen der Übergang schwer ist?"
+  },
+  "quiz": [
+    {
+      "question": "Welchen Nettozuwachs an Jobs erwarten die vom WEF befragten Arbeitgeber bis 2032 insgesamt?",
+      "options": [
+        "128 Millionen weniger Jobs",
+        "217 Millionen mehr Jobs",
+        "89 Millionen mehr Jobs",
+        "Etwa 400.000 mehr Jobs"
+      ],
+      "correctIndex": 2,
+      "explanation": "217 Millionen neu entstehende minus 128 Millionen wegfallende Stellen ergeben netto 89 Millionen; die 400.000 betreffen nur die KI."
+    },
+    {
+      "question": "Was zeigte das Erbgut der Frau, die vor rund 22.700 Jahren in Südwestfrankreich lebte?",
+      "options": [
+        "Drei Abstammungskomponenten, darunter eine mit Ursprung in Sibirien",
+        "Ausschließlich lokale franko-iberische Abstammung",
+        "Keinerlei Verbindung zu entfernten Populationen",
+        "Ausschließlich Neandertaler-Erbgut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sie vereinte franko-iberische, balko-italische und alt-nordeurasische Anteile und war so über weite Strecken vernetzt."
+    },
+    {
+      "question": "Was befindet sich im Zentrum des Überrests Pa 30 der Supernova von 1181?",
+      "options": [
+        "Ein Schwarzes Loch",
+        "Ein Neutronenstern",
+        "Eine leere Gaswolke ohne Stern",
+        "Ein überlebender „Zombie-Stern“"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bei dieser seltenen Typ-Iax-Supernova wurde der Stern nicht vollständig zerstört und sitzt fast genau in der Mitte der Wolke."
+    },
+    {
+      "question": "Was geschah, als Forschende die Kontraktionen von Herzmuskelzellen in Kulturen vorübergehend blockierten?",
+      "options": [
+        "Die Zellen starben ab",
+        "Die Zellen begannen sich wieder zu teilen",
+        "Die Zellen wurden dauerhaft zu Narbengewebe",
+        "Es veränderte sich nichts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Sarkomere lösten sich auf, der Stoffwechsel stellte sich um und die Zellen teilten sich, und zwar reversibel."
+    }
+  ]
+}

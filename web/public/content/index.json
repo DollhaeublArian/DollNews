@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Jobwandel durch KI und ein Zombie-Stern",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "WEF-Bericht: Arbeitgeber erwarten bis 2032 netto 89 Millionen Jobs mehr – bei viel Umschichtung",
+      "Eiszeitgenome aus Südwestfrankreich: Vernetzt statt abgeschottet",
+      "Pa 30: The 1181 supernova remnant with a surviving “zombie star”",
+      "Warum das Herz sich nicht heilt: Der Herzschlag selbst verhindert die Zellteilung"
+    ],
+    "thinking": "Der Lump-of-Labour-Fehlschluss: Arbeit ist keine feste Menge",
+    "urls": [
+      "https://de.euronews.com/2026/12/03/wef-prognostiziert-bis-2032-trotz-ki-wandel-89-millionen-zusatzliche-jobs",
+      "https://www.scinexx.de/news/archaeologie/europas-eiszeitmenschen-waren-genetisch-viel-staerker-vernetzt-als-bisher-angenommen/",
+      "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "https://wissenschaft.de/artikel/warum-sich-unser-herzmuskel-nicht-selbst-regeneriert"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "Eier, Chatbots und Marmeladengläser",
     "domains": [
