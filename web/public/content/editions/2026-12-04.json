@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "title": "Wale, Tiefsee und verschränkte Raumzeit",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Quantengravitation: Wie eine Masse in zwei Orten zwei Raumzeiten erzeugen könnte",
+      "summary": "Nach Einsteins Allgemeiner Relativitätstheorie ist Gravitation eine Krümmung der Raumzeit, die Quantenphysik beschreibt die übrigen Kräfte dagegen mit Quantenfeldern. Beide Theorien zusammenzuführen gehört zu den großen offenen Fragen der Physik. Ein Ansatz sind Materiewelleninterferometer, in denen sich ein Teilchen auf zwei Wegen zugleich ausbreitet; bei Nanopartikeln aus Tausenden Atomen ist das bereits gelungen. Forscher der Universität Groningen haben nun theoretisch durchgerechnet, was das für das Schwerefeld bedeuten würde, falls Gravitation quantisiert ist und es masselose Gravitonen gibt. Befindet sich eine Masse in einer Überlagerung zweier Positionen, entsteht für jede Position ein eigener Quantenzustand des Gravitationsfeldes. Das Ergebnis: eine Überlagerung zweier Raumzeitgeometrien mit unterschiedlichen Zentren. Je größer die Masse oder je weiter die Positionen auseinanderliegen, desto weniger überlappen die Feldzustände und desto stärker sind Materie und Gravitation verschränkt. Wichtig: Das ist keine Messung und kein Nachweis von Gravitonen. Das Modell setzt schwache Felder voraus, vernachlässigt Dekohärenz und rechnet nur in niedrigster Ordnung.",
+      "whyItMatters": "Die Studie zeigt, wie Physiker eine der größten Lücken im Weltbild, die fehlende Quantentheorie der Schwerkraft, mit konkreten Gedankenexperimenten angehen, und wo die Grenzen solcher Rechnungen liegen.",
+      "thinkQuestion": "Eine Theorie kann mathematisch stimmig sein und doch nichts über die Natur beweisen. Woran würden Sie erkennen, ab wann ein Modell mehr ist als ein Gedankenspiel?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/physik/die-raumzeit-koennte-zwei-zustaende-zugleich-annehmen/"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "de",
+      "headline": "Eiszeit-Ozeane: Wie Meeresströmungen Kohlenstoff in der Tiefe lagerten",
+      "summary": "Zwischen der letzten Warmzeit vor rund 130.000 Jahren und dem Höhepunkt der letzten Eiszeit vor etwa 21.000 Jahren fiel der CO₂-Gehalt der Atmosphäre in mehreren Schüben. Schätzungen zufolge nahm die Tiefsee dabei zusätzlich 600 bis 1.000 Milliarden Tonnen Kohlenstoff auf. Unklar war, wo genau dieser Kohlenstoff lag. Ein Team der Hokkaido University untersuchte Sedimentbohrkerne aus dem Südpazifik. Anhand der Auflösungsspuren fossiler Kalkschalen winziger Einzeller rekonstruierte es die frühere Chemie des Tiefenwassers. Bei allen drei untersuchten CO₂-Rückgängen teilte sich das Wasser in zwei Schichten: kohlenstoffreich in etwa 1.000 bis 2.000 Metern Tiefe, kohlenstoffarm unterhalb von rund 3.000 Metern. Als Ursache kommen schwächere Strömungen und eine stärkere Schichtung im Südpolarmeer infrage. Kohlenstoffreiches Wasser gelangte zudem über die Drakestraße in den Atlantik. Für die mittlere Phase errechnete das Team einen Zuwachs von 66 Milliarden Tonnen, etwa 62 Prozent des atmosphärischen Verlusts. Die Bilanz ist unvollständig, da die Daten nur rund 60 Prozent der Becken abdecken.",
+      "whyItMatters": "Das Klima der Vergangenheit zeigt, dass es nicht nur darauf ankommt, wie viel Kohlenstoff der Ozean aufnimmt, sondern auch, wo er landet. Das ist wichtig, wenn heute über Kohlenstoffspeicherung im Meer diskutiert wird.",
+      "thinkQuestion": "Eiszeit-Daten stammen aus winzigen Spuren in Sedimenten und werden mit Modellen ergänzt. Wie sicher dürfen wir daraus Schlüsse für künftige Klimaeingriffe ziehen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/geowissen/ozeane-haben-in-der-letzten-eiszeit-den-co%e2%82%82-gehalt-der-atmosphaere-gesenkt/"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Rote Liste: Seiwal und Arabische Oryx erholen sich, Süßwassermuscheln geraten unter Druck",
+      "summary": "Die Internationale Union zur Bewahrung der Natur (IUCN) hat ihre Rote Liste der bedrohten Arten aktualisiert. Der Seiwal gilt nun als „gefährdet“ statt „stark gefährdet“: Die Zahl geschlechtsreifer Tiere stieg nach Schätzungen in 50 Jahren von rund 15.000 auf etwa 45.000. Im 20. Jahrhundert waren Hunderttausende getötet worden, weil neue Technik die Jagd auf schnelle Arten ermöglichte; internationale Walfangbeschränkungen halfen der Erholung. Der Bestand liegt aber weiterhin 50 bis 70 Prozent unter dem Niveau von 1956. Die Arabische Oryx, in den 1970ern in freier Wildbahn ausgerottet, wurde durch Zuchtprogramme als erstes großes Säugetier erfolgreich wieder ausgewildert und ist nun „potenziell gefährdet“; mehr als 1.200 erwachsene Tiere leben wild. Dürren und Überweidung bedrohen den Fortschritt. Zugleich zeigt die erste weltweite Untersuchung von Süßwassermollusken, dass 44 Prozent der Arten bedroht sein könnten. Vier Prozent der untersuchten Arten sind bereits ausgestorben, gegenüber 0,4 Prozent bei anderen Süßwassertieren.",
+      "whyItMatters": "Die Beispiele zeigen, dass gezielter Artenschutz funktionieren kann, aber langsam und nie vollständig, und dass unscheinbare Arten oft am stärksten gefährdet sind.",
+      "thinkQuestion": "Wir schützen häufig Tiere, die uns beeindrucken oder sympathisch sind. Nach welchen Kriterien sollte Naturschutz stattdessen seine Mittel verteilen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/04/iucn-stuft-seiwal-und-arabische-oryx-herab-naturschutz-zeigt-erfolg"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "en",
+      "headline": "Agatha Christies 11 verschwundene Tage 1926: Gedächtnisverlust, Inszenierung oder beides?",
+      "summary": "On December 3, 1926, Agatha Christie left her home in Berkshire by car. Police found the vehicle the next morning near Guildford, lights on, with her coat and driver's license inside, but no sign of her. Thousands of searchers took part, and the press covered the story intensely. On December 12 she was recognised at a hotel in Harrogate, registered under the surname of the woman her husband Archie was having an affair with. She claimed to have lost her memory. The year had brought her mother's death and her husband's request for a divorce. What happened remains contested: her authorised biographer accepts amnesia, while another author sees a staged act of revenge. Historians point to a fiercely competitive popular press and to the harsher scrutiny faced by a successful woman. Her symptoms resemble dissociative amnesia, which a Cambridge memory researcher says is real but extremely rare; brain studies suggest the prefrontal region can suppress the hippocampus, so people genuinely feel they cannot remember. The source stresses that her true state of mind cannot be known for certain.",
+      "whyItMatters": "The case shows how media competition and social expectations shape the judgement of a private crisis, and how later science can change how we read old accusations.",
+      "thinkQuestion": "Contemporaries called her story a hoax because amnesia sounded implausible. How should we weigh a claim that is rare but scientifically possible?",
+      "source": {
+        "name": "Smithsonian History",
+        "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Rückschaufehler: Hinterher war alles klar",
+    "explanation": "Wenn wir das Ergebnis eines Ereignisses kennen, erscheint es uns im Nachhinein vorhersehbar. Wir überschätzen, was man damals hätte wissen können, und unterschätzen die Unsicherheit der Beteiligten. Der Fehler entsteht, weil das Wissen um den Ausgang unsere Erinnerung an unsere frühere Einschätzung überschreibt. Er führt dazu, dass wir Menschen vorschnell für Entscheidungen verurteilen, die zu ihrer Zeit vernünftig waren. Wer Urteile fällt, sollte sich deshalb fragen, welche Informationen damals tatsächlich vorlagen.",
+    "example": "Nach einem verlorenen Spiel sagt man: „Die Aufstellung war von Anfang an falsch.“ Vor dem Anpfiff hielt fast jeder sie für richtig.",
+    "selfCheck": "Habe ich vorher aufgeschrieben, was ich erwarte, oder erinnere ich mich nur daran, es schon immer gewusst zu haben?"
+  },
+  "quiz": [
+    {
+      "question": "Was ergibt die Modellrechnung der Groninger Forscher für eine Masse in einer Überlagerung zweier Orte?",
+      "options": [
+        "Die Gravitonen lassen sich im Experiment nachweisen",
+        "Die Masse verliert ihre Gravitation",
+        "Zwei Raumzeitgeometrien mit unterschiedlichen Zentren",
+        "Die Raumzeit wird flach"
+      ],
+      "correctIndex": 2,
+      "explanation": "Für jede Position entsteht ein eigener Quantenzustand des Gravitationsfeldes, zusammen also zwei Raumzeitgeometrien."
+    },
+    {
+      "question": "Wie war das Tiefenwasser im Südpazifik während der CO₂-Rückgänge der Eiszeit verteilt?",
+      "options": [
+        "Kohlenstoffreich in 1.000 bis 2.000 Metern, kohlenstoffarm unter etwa 3.000 Metern",
+        "Gleichmäßig kohlenstoffreich in allen Tiefen",
+        "Kohlenstoffarm an der Oberfläche und reich am Boden in jeder Tiefe",
+        "Ganz ohne gelösten Kohlenstoff"
+      ],
+      "correctIndex": 0,
+      "explanation": "Veränderte Strömungen führten zu einer Zweiteilung mit einer kohlenstoffreichen oberen und einer kohlenstoffarmen unteren Wasserschicht."
+    },
+    {
+      "question": "Welche Tiergruppe hat laut der IUCN-Untersuchung den höchsten Anteil bedrohter Arten unter den Süßwassertieren?",
+      "options": [
+        "Fische",
+        "Krabben",
+        "Flusskrebse",
+        "Süßwassermollusken"
+      ],
+      "correctIndex": 3,
+      "explanation": "44 Prozent der Süßwassermollusken könnten bedroht sein, deutlich mehr als bei den anderen untersuchten Süßwassertieren."
+    },
+    {
+      "question": "Wie ist die Ursache für Christies Verschwinden 1926 nach heutigem Stand zu beurteilen?",
+      "options": [
+        "Sie ist durch Archie vollständig aufgeklärt",
+        "Sie bleibt umstritten, Gedächtnisverlust gilt als möglich",
+        "Sie wurde als Entführung bewiesen",
+        "Sie war nachweislich Werbung für ihren Roman"
+      ],
+      "correctIndex": 1,
+      "explanation": "Biografen vertreten verschiedene Theorien, und dissoziative Amnesie ist als seltenes, aber reales Phänomen belegt."
+    }
+  ]
+}
