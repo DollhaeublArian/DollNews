@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Blaues Licht, Dopamin und Klimahilfe",
+    "domains": [
+      "Technik",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Perowskit-Solarzelle: Wie ein Photon zwei Anregungen erzeugen soll",
+      "Fifpro fordert Mindeststandards für Fußballprofis: 14 freie Tage pro Jahr",
+      "How much development aid is really climate aid? The label is less clear than it looks",
+      "Dopamin: Wie ein Botenstoff Belohnung und Bewegung verbindet"
+    ],
+    "thinking": "„Dopamin ist das Glückshormon“",
+    "urls": [
+      "https://www.scinexx.de/news/energie/perowskit-solarzelle-kann-mehr-blaues-licht-in-strom-umwandeln/",
+      "https://www.derstandard.at/story/3000000352696/fussballer-gewerkschaft-fifpro-fordert-14-tage-freizeit-ohne-training?ref=rss",
+      "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
+      "https://wissenschaft.de/artikel/wie-dopamin-uns-in-bewegung-bringt"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "Wale, Tiefsee und verschränkte Raumzeit",
     "domains": [

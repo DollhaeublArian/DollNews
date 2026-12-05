@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-05",
+  "title": "Blaues Licht, Dopamin und Klimahilfe",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "Perowskit-Solarzelle: Wie ein Photon zwei Anregungen erzeugen soll",
+      "summary": "Ein Teil des Sonnenlichts geht in Solarzellen als Wärme verloren: Trifft ein besonders energiereiches, blaues Photon auf den Halbleiter, übersteigt seine Energie die Bandlücke, also die Schwelle, ab der Elektronen angeregt werden. Der Überschuss verpufft. Silizium-Einzelzellen nähern sich deshalb einer theoretischen Grenze von rund 29 Prozent Wirkungsgrad; Mehrfachzellen aus mehreren Schichten schaffen teils mehr als 35 Prozent, sind aber aufwendiger und teurer. Ein Team der Princeton University hat nun einen anderen Weg auf Perowskit-Kristalle übertragen: Eine Schicht aus dem organischen Halbleiter Tetracen spaltet die Anregung eines energiereichen Photons in zwei energieärmere Anregungen auf, die beide zur Stromerzeugung beitragen können. Eine nur 1,5 Nanometer dünne Zwischenschicht aus Zinkphthalocyanin vermittelt den Übergang. Bei 470 Nanometern stieg die interne Quantenausbeute relativ um rund 45 Prozent. Das gilt für eine einzelne Wellenlänge, nicht für den gesamten Wirkungsgrad. Es handelt sich um einen Machbarkeitsnachweis; der Weg zur Anwendung ist noch weit, und die Langzeitstabilität von Perowskiten bleibt eine Herausforderung.",
+      "whyItMatters": "Der Wirkungsgrad bestimmt, wie viel Strom aus derselben Sonnenenergie wird, und das Beispiel zeigt, wo die physikalischen Verluste stecken.",
+      "thinkQuestion": "Warum ist ein Zugewinn von 45 Prozent bei einer einzelnen Wellenlänge etwas ganz anderes als 45 Prozent mehr Wirkungsgrad, und wo begegnet dir dieser Unterschied noch?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/energie/perowskit-solarzelle-kann-mehr-blaues-licht-in-strom-umwandeln/"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Fifpro fordert Mindeststandards für Fußballprofis: 14 freie Tage pro Jahr",
+      "summary": "Die Spielergewerkschaft FIFPRO kritisiert die wachsende Belastung von Profifußballern durch immer mehr Spiele und ein hohes Verletzungsrisiko. Ihr Argument: Der Profifußball sei der einzige Hochrisikobereich, in dem es keine Mindeststandards für Arbeitszeit, Gesundheit und Sicherheit gebe. Unter anderem fordert die Gewerkschaft, dass Spieler einmal pro Jahr 14 aufeinanderfolgende Tage freibekommen, und zwar ohne Training und ohne Überwachung. Als Beispiel für extreme Belastung wird Arsenals Declan Rice genannt, der in der Saison 2025/26 nicht weniger als 74 Spiele bestritt. Verletzungen und teils verkürzte Karrieren seien der hohe Preis dieser Entwicklung. Der vorliegende Text liefert wenig mehr als diese Eckdaten; offen bleibt, wie eine solche Regel umgesetzt werden soll und wer sie durchsetzen könnte.",
+      "whyItMatters": "Der Fall zeigt, dass auch glamouröse Berufe Arbeitsschutzfragen aufwerfen, und dass Leistungssport und Gesundheit im Konflikt stehen können.",
+      "thinkQuestion": "Wer sollte Belastungsgrenzen im Profisport festlegen: Gewerkschaften, Verbände, Vereine oder der Gesetzgeber, und welche Interessen stehen jeweils dagegen?",
+      "source": {
+        "name": "Der Standard Sport",
+        "url": "https://www.derstandard.at/story/3000000352696/fussballer-gewerkschaft-fifpro-fordert-14-tage-freizeit-ohne-training?ref=rss"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "How much development aid is really climate aid? The label is less clear than it looks",
+      "summary": "Around one-fifth of development aid is headline-coded as climate-related, but the label is less straightforward than it sounds. The figure comes from the RioMarkers database, which covers only bilateral aid, about 90% of global development aid. In 2024 donors committed roughly $210 billion bilaterally. About 31% of that was non-allocable, such as hosting refugees, administration, budget support and debt relief. Of the remaining $145 billion for specific projects, around $50 billion, about a third, was climate-related, up from around 18% in 2010. Yet more than half of it targets climate only as a secondary objective, and the full project value is counted. If only projects with climate as the main objective were included, the share would fall from 34% to 13%. A South Korean hospital in Tanzania counts in full because of its low-carbon design. The author suspects both displacement of other aid and simple relabeling of existing projects, but the data cannot show how much of each is happening.",
+      "whyItMatters": "Headline statistics depend on definitions, and with shrinking aid budgets it matters whether climate money is new or merely relabeled.",
+      "thinkQuestion": "If a hospital built with low-carbon design counts fully as climate aid, what would a fairer way of counting look like, and who would gain or lose from it?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Dopamin: Wie ein Botenstoff Belohnung und Bewegung verbindet",
+      "summary": "Dopamin hat zwei Rufe: Es gilt als „Glückshormon“ des Belohnungssystems und ist zugleich für Bewegung unverzichtbar, wie Parkinson zeigt, wo Dopaminmangel Patienten fast erstarren lässt. Die Forschung behandelte beide Rollen lange getrennt. Ein Team um Allison Hamilos am Whitehead Institute ließ durstige Mäuse lernen, drei bis sieben Sekunden nach einem Signal an einem Röhrchen zu lecken, um Saft zu erhalten. Gleichzeitig wurde die Aktivität der Dopamin-Neuronen gemessen. Bei Saft schossen die Neuronen hoch, bei zu frühem Lecken sank das Signal, wie erwartet. Überraschend war: Die Signalstärke beeinflusste auch, wie schnell sich die Maus beim nächsten Versuch bewegte. Nach einem Erfolg versuchte sie es früher, nach einem Fehlversuch später. Eingriffe mit optogenetischen Methoden bestätigten das. Hamilos vergleicht Dopamin mit einem Einstellregler, der die Neigung zur Bewegung je nach Umgebung anpasst. Das könnte neue Parkinson-Therapien anregen, bislang ist es aber ein Befund aus Mausexperimenten.",
+      "whyItMatters": "Die Studie verbindet zwei Forschungstraditionen und zeigt, dass Motivation und Bewegung im Gehirn enger zusammenhängen, als das Schlagwort „Glückshormon“ nahelegt.",
+      "thinkQuestion": "Was bedeutet es für unseren Alltag, wenn Erfolge und Misserfolge buchstäblich unser Tempo beim nächsten Versuch verstellen, und wann wäre das hilfreich oder hinderlich?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/wie-dopamin-uns-in-bewegung-bringt"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Dopamin ist das Glückshormon“",
+    "explanation": "Der Satz ist verbreitet, aber verkürzt. Dopamin ist ein Botenstoff im Gehirn, der am Belohnungssystem beteiligt ist, aber ebenso an der Bewegungssteuerung, wie Parkinson zeigt. Seine Aktivität hängt eng mit Erwartung und Lernen zusammen: Sie steigt bei Belohnung und sinkt, wenn eine erhoffte Belohnung ausbleibt. Ein Gefühl von Glück lässt sich daraus nicht einfach ablesen. Einprägsame Etiketten sind bequem, verdecken aber oft, dass eine Substanz mehrere Aufgaben hat.",
+    "example": "Ein Artikel verspricht, ein bestimmtes Essen oder eine Social-Media-App „flute das Gehirn mit Glückshormon“, und du glaubst, damit sei die Wirkung erklärt.",
+    "selfCheck": "Wann habe ich zuletzt eine einzelne Substanz oder Ursache als Erklärung für ein ganzes Gefühl akzeptiert, ohne nachzufragen, welche weiteren Aufgaben sie hat?"
+  },
+  "quiz": [
+    {
+      "question": "Welchen Verlust soll die neue Perowskit-Zelle verringern?",
+      "options": [
+        "Reflexion von Licht an der Oberfläche",
+        "Wärmeverlust bei energiereichen blauen Photonen",
+        "Stromverlust in den Kabeln",
+        "Abnutzung durch Regen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Energie blauer Photonen übersteigt die Bandlücke, der Überschuss geht als Wärme verloren; die Schichten teilen die Anregung in zwei auf."
+    },
+    {
+      "question": "Was fordert die Spielergewerkschaft FIFPRO unter anderem?",
+      "options": [
+        "Eine Obergrenze von 30 Spielen pro Saison",
+        "Höhere Gehälter für alle Profis",
+        "Ein Verbot von Länderspielen",
+        "14 aufeinanderfolgende freie Tage pro Jahr ohne Training"
+      ],
+      "correctIndex": 3,
+      "explanation": "FIFPRO verlangt einmal jährlich 14 Tage am Stück ohne Training und Überwachung."
+    },
+    {
+      "question": "Warum wäre der Klimaanteil der Entwicklungshilfe deutlich kleiner, wenn man nur Projekte mit Klima als Hauptziel zählte?",
+      "options": [
+        "Mehr als die Hälfte der klimabezogenen Mittel fließt in Projekte mit Klima als Nebenziel",
+        "Multilaterale Hilfe würde abgezogen",
+        "Die Hilfe für Flüchtlinge wäre nicht erfasst",
+        "Anpassungsprojekte zählen nie als Klimahilfe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Solche Projekte zählen mit vollem Wert; ohne sie sänke der Anteil von 34 auf 13 Prozent."
+    },
+    {
+      "question": "Was überraschte die Forschenden bei den Mäusen im Dopamin-Experiment?",
+      "options": [
+        "Dopamin-Neuronen reagierten gar nicht auf Saft",
+        "Mäuse leckten nach Fehlern sofort früher",
+        "Die Dopamin-Signalstärke beeinflusste auch das Tempo des nächsten Versuchs",
+        "Die Mäuse lernten den Rhythmus nie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nach Erfolg versuchten es die Mäuse früher, nach Fehlern später, das Dopamin-Signal wirkt also auch auf die Bewegung."
+    }
+  ]
+}
