@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Schneefliegen und Dinkel-Mythen",
+    "domains": [
+      "Kunst, Musik & Literatur",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "Das Stöckchenspiel: Das einfachste Spiel der Welt und sein Platz im Hundertsechzig-Morgen-Wald",
+      "Snow flies stay active in the cold by borrowing antifreeze tricks from fish and hibernating mammals",
+      "Suprafestkörper: Ein Quantengas aus Dysprosium ordnet sich erstmals in zwei Dimensionen",
+      "Weizen, Dinkel, Vollkorn: Was bei Mehl und Brot wirklich zählt"
+    ],
+    "thinking": "„Alte Getreidesorten sind gesünder als moderne“",
+    "urls": [
+      "https://www.derstandard.at/story/3000000352046/ein-spiel-und-seine-geschichte-teil-9-wer-draussen-am-bach-der-schnellste-ist?ref=rss",
+      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "https://www.scinexx.de/news/physik/ultrakaltes-quantengas-bildet-zweidimensionalen-suprafestkoerper/",
+      "https://wissenschaft.de/artikel/ernaehrungsmythen-im-check-weizen-dinkel-vollkorn-und-co"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "Blaues Licht, Dopamin und Klimahilfe",
     "domains": [

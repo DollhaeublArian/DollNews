@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-06",
+  "title": "Schneefliegen und Dinkel-Mythen",
+  "articles": [
+    {
+      "domain": "Kunst, Musik & Literatur",
+      "lang": "de",
+      "headline": "Das Stöckchenspiel: Das einfachste Spiel der Welt und sein Platz im Hundertsechzig-Morgen-Wald",
+      "summary": "Wo es einen Bach, eine Brücke und ein Stöckchen gibt, wird es gespielt: das Stöckchenspiel. Man wirft ein Stöckchen auf der flussaufwärts gelegenen Seite einer Brücke ins Wasser, läuft schnell auf die andere Seite und wartet, ob und wann das Stöckchen wieder auftaucht. Danach kann man es noch lange auf seiner Reise den Bach hinunter beobachten. Das Spiel funktioniert als Wettkampf, bei dem es darum geht, welches Stöckchen das schnellste ist. Es geht aber auch gut allein: Dann liegt der Reiz im Verschwinden und Wiedererscheinen eines Dinges, über das das Kind die Macht hat. Berühmt wurde das Spiel durch Pooh, Rooh und Rabbit, die es in Alan Alexander Milnes Buch „The House at Pooh Corner“ am Fluss im Hundertsechzig-Morgen-Wald spielen, in den Zeichnungen von E. H. Shepard. Der Text ist Teil einer Serie über Spiele und ihre Geschichte. Er verbindet das Spiel laut Untertitel auch mit Sigmund Freuds Schrift „Jenseits des Lustprinzips“; wie, geht aus dem verfügbaren Textausschnitt nicht hervor.",
+      "whyItMatters": "Selbst das schlichteste Kinderspiel enthält eine Erfahrung, die Psychologen und Schriftsteller beschäftigt: die Freude daran, etwas verschwinden und wiederkehren zu lassen.",
+      "thinkQuestion": "Warum fasziniert uns etwas, das verschwindet und wiederkommt, so sehr, und wo begegnet Ihnen dieses Muster in Ihrem eigenen Alltag?",
+      "source": {
+        "name": "Der Standard Kultur",
+        "url": "https://www.derstandard.at/story/3000000352046/ein-spiel-und-seine-geschichte-teil-9-wer-draussen-am-bach-der-schnellste-ist?ref=rss"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "en",
+      "headline": "Snow flies stay active in the cold by borrowing antifreeze tricks from fish and hibernating mammals",
+      "summary": "Most insects survive winter by going dormant. Snow flies do the opposite: they run quickly across snow and, given a choice, prefer subzero temperatures. Researchers sequenced the snow fly genome to find out how. The main danger in freezing conditions is ice, whose sharp crystals can rip through cell membranes. Other insects cope by filling their blood with glycerol, by dehydrating, or by turning remaining water into a glass-like solid. Snow flies are not especially ice-tolerant; they freeze at around minus 8 degrees Celsius and will even self-amputate a frozen leg so that ice does not spread. Their trick is staying mobile in the cold. The genome revealed genes for proteins resembling the antifreeze proteins of Antarctic fish, plus genes similar to those that help hibernating mammals generate heat. A key stress receptor is also about 35 times less sensitive than in fruit flies, mice and humans. One researcher speculates that the flies' cells may even produce brief bursts of warmth.",
+      "whyItMatters": "Unrelated animals have repeatedly evolved similar antifreeze solutions, which shows how strongly one environmental pressure can shape very different life forms.",
+      "thinkQuestion": "If fish and insects independently arrived at similar antifreeze proteins, what does that suggest about whether evolution is more a matter of chance or of constraint?",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Suprafestkörper: Ein Quantengas aus Dysprosium ordnet sich erstmals in zwei Dimensionen",
+      "summary": "Ein Kristall besitzt eine regelmäßige Anordnung seiner Teilchen, eine Supraflüssigkeit fließt dagegen ohne innere Reibung, weil ihre Teilchen einen gemeinsamen quantenmechanischen Zustand bilden. Ein Suprafestkörper vereint beides. Ein Team der Universität Innsbruck um Francesca Ferlaino hat ein ultrakaltes Gas aus stark magnetischen Dysprosium-164-Atomen in einer optischen Falle untersucht. Veränderten die Forscher die seitliche Einengung der Falle, wechselte das Gas von einer Kette aus typischerweise fünf bis sechs Tropfen zu einer zweidimensionalen Zickzack-Anordnung mit im Mittel acht Tropfen. Eine regelmäßige Dichteverteilung allein beweist noch keinen Suprafestkörper. Deshalb ließen die Forscher das Gas frei und untersuchten Interferenzmuster der Materiewellen. Blieb eine periodische Modulation auch nach Mittelung vieler Messungen sichtbar, waren die Tropfen phasenkohärent. Das war in 51 Durchläufen der Fall, mit sechseckiger Symmetrie; ein phaseninkohärenter Vergleichszustand zeigte kein solches Muster. Wirbel zwischen den Tropfen sind vorhergesagt, wurden aber noch nicht nachgewiesen.",
+      "whyItMatters": "Die Arbeit zeigt, dass Quantenmaterie zwei scheinbar gegensätzliche Eigenschaften, Starrheit und reibungsloses Fließen, gleichzeitig besitzen kann.",
+      "thinkQuestion": "Welche Messung würden Sie verlangen, um zu glauben, dass ein Material zugleich fest und eine Supraflüssigkeit ist, und warum reicht ein schönes Muster allein nicht?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/physik/ultrakaltes-quantengas-bildet-zweidimensionalen-suprafestkoerper/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "Weizen, Dinkel, Vollkorn: Was bei Mehl und Brot wirklich zählt",
+      "summary": "Vor Weihnachten wird viel gebacken, und mit dem Backen kommen die Fragen: Welches Mehl, welches Getreide, welches Brot ist gesund? Drei Experten räumen mit verbreiteten Annahmen auf. Moderne Weizensorten entstehen laut dem Züchter Friedrich Longin meist durch klassische Kreuzung, nicht durch Gentechnik, und sie enthalten sogar weniger Gluten als alte Sorten. Dass Dinkel grundsätzlich bekömmlicher ist als Weizen, konnten umfangreiche Studien nicht belegen. Für Menschen mit Zöliakie sind beide ungeeignet. Wichtiger ist Vollkorn, denn Mineral- und Ballaststoffe stecken vor allem in Kornhülle und Keimling. Die Typenzahl auf der Mehlpackung gibt den Mineralstoffgehalt pro 100 Gramm an: Type 1050 hat rund 1.050 Milligramm, mehr als doppelt so viel wie Type 405. Vollkornmehl liegt meist über 1.600. Der Mediziner Axel Enninger warnt zugleich vor „Fibermaxing“: Entscheidend sei eine ausgewogene Ernährung, nicht möglichst viele Ballaststoffe in jedem Brot.",
+      "whyItMatters": "Wer weiß, was Mehltypen bedeuten und welche Gesundheitsversprechen nicht belegt sind, kann beim Einkauf nüchterner entscheiden.",
+      "thinkQuestion": "Welche Lebensmittel halten Sie für gesund, ohne je geprüft zu haben, woher diese Überzeugung stammt?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/ernaehrungsmythen-im-check-weizen-dinkel-vollkorn-und-co"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Alte Getreidesorten sind gesünder als moderne“",
+    "explanation": "Die Behauptung klingt plausibel: Was älter und ursprünglicher ist, müsse natürlicher und damit bekömmlicher sein. Im heutigen Beitrag zeigt sich ein anderes Bild: Dinkel ließ sich in umfangreichen Studien nicht als grundsätzlich bekömmlicher als Weizen belegen, und moderne Sorten enthalten sogar weniger Gluten als alte. Der Denkfehler dahinter ist das sogenannte Natürlichkeitsargument, das „alt“ und „natürlich“ mit „gut“ gleichsetzt. Ob etwas gesund ist, hängt aber von belegbaren Eigenschaften ab, nicht vom Alter einer Sorte. Wichtiger als die Sorte ist etwa der Vollkornanteil.",
+    "example": "Im Bioladen liegt ein Dinkelbrot mit dem Schild „Urgetreide“ neben dem Weizenbrot. Man greift zum Dinkel und fühlt sich gesünder, ohne je nachgesehen zu haben, wie viel Vollkorn jedes der beiden Brote enthält.",
+    "selfCheck": "Wenn ich etwas für gesund halte, weil es alt, traditionell oder „natürlich“ ist: Welchen konkreten Beleg hätte ich, wenn man mich danach fragte?"
+  },
+  "quiz": [
+    {
+      "question": "Wie läuft das Stöckchenspiel an der Brücke ab?",
+      "options": [
+        "Das Stöckchen wird flussabwärts geworfen und man wartet auf derselben Seite",
+        "Das Stöckchen wird flussaufwärts ins Wasser geworfen, man läuft auf die andere Seite und schaut, ob es wieder erscheint",
+        "Zwei Kinder werfen gleichzeitig Stöckchen und das schwerere gewinnt",
+        "Das Stöckchen wird über die Brücke in die Luft geworfen und gefangen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Man wirft das Stöckchen auf der flussaufwärts gerichteten Seite ins Wasser und beobachtet auf der anderen Seite, wann es wieder auftaucht."
+    },
+    {
+      "question": "Wodurch unterscheiden sich Schneefliegen von vielen anderen Insekten im Winter?",
+      "options": [
+        "Sie überwintern geschützt in Baumrinde im Ruhezustand",
+        "Sie verlieren etwa 70 Prozent ihres Wassers und erstarren zu Glas",
+        "Sie bleiben bei Frost aktiv und laufen schnell über den Schnee",
+        "Sie wandern im Herbst in wärmere Regionen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die meisten Insekten werden im Winter inaktiv, Schneefliegen dagegen bleiben bei Frost beweglich und bevorzugen sogar Minusgrade."
+    },
+    {
+      "question": "Welche beiden Eigenschaften vereint ein Suprafestkörper?",
+      "options": [
+        "Regelmäßige Struktur und reibungsloses Fließen",
+        "Hohe Temperatur und starke Magnetisierung",
+        "Durchsichtigkeit und elektrische Leitfähigkeit",
+        "Flüssigkeit und Gas gleichzeitig"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ein Suprafestkörper hat die regelmäßige Ordnung eines Kristalls und zugleich die reibungslose Fließfähigkeit einer Supraflüssigkeit."
+    },
+    {
+      "question": "Was gibt die Typenzahl auf einer Mehlpackung an?",
+      "options": [
+        "Den Glutengehalt in Prozent",
+        "Das Alter der Getreidesorte in Jahren",
+        "Den Mineralstoffgehalt pro 100 Gramm Mehl",
+        "Den Wassergehalt des Mehls"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die Zahl steht für den Mineralstoffgehalt pro 100 Gramm Mehl, Type 1050 hat also rund 1.050 Milligramm."
+    }
+  ]
+}
