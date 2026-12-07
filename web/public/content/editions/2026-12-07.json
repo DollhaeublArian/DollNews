@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "title": "Urzeitgebirge, Leuchtturm und Kaffeedrehscheiben",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Ungarn streitet über Fracking-Verbot für Schiefergas, das es dort womöglich gar nicht gibt",
+      "summary": "In Ungarn wird seit rund 70 Jahren Erdöl und Erdgas gefördert, doch nun ist eine heftige Debatte über Schiefergas entbrannt. Umweltminister László Gajdos bat seinen Kollegen aus dem Wirtschaftsressort, gemeinsam ein Moratorium für Erkundung und Förderung zu verhängen. Er warnt vor verunreinigtem Grundwasser, Luftverschmutzung, kleineren Erdbeben und hohem Wasserverbrauch. Umweltverbände wie Greenpeace begrüßen das, manche fordern sogar ein dauerhaftes Verbot. Die Industrie hält dagegen: Bislang sei in Ungarn kein Trinkwasservorkommen durch Kohlenwasserstoffe verunreinigt worden, zumal die förderbaren Vorkommen etwa 3.000 Meter tief liegen, mehrere Kilometer unter den Trinkwasserreserven. Der Energieexperte Attila Holoda kritisiert schon die Begriffe: Ungarn habe kein Schiefergas, sondern nur „unkonventionelle“ Vorkommen wie Erdgas in dichtem Sandstein (Tight Gas), dessen Förderung weniger Wasser brauche. Man stehe noch in der Erkundungsphase, die Größe der Vorkommen sei unbekannt. Räumt er ein: Schwere Maschinen können Erschütterungen und Risse in Hauswänden verursachen; Schäden würden aber von den Firmen bezahlt.",
+      "whyItMatters": "Der Streit zeigt, wie sehr eine Debatte von präzisen Begriffen und geologischen Fakten abhängt, bevor man über Risiken und Nutzen urteilen kann.",
+      "thinkQuestion": "Wie gut lässt sich eine Technologie bewerten, wenn Befürworter und Gegner schon die zentralen Begriffe unterschiedlich verwenden, und wessen Angaben prüfst du zuerst?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/07/ungarn-streit-schiefergas"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "de",
+      "headline": "Das Ostafrikanische Orogen: Ein verschwundenes Gebirge, das den Himalaya konkurrierte",
+      "summary": "Vor rund 600 Millionen Jahren zog sich quer durch den Urkontinent Gondwana ein gewaltiges Gebirge, das Ostafrikanische Orogen. Es entstand, als die Vorläuferkontinente Indiens und Afrikas aufeinander zudrifteten und die dazwischenliegenden Ozeanplatten in die Tiefe drückten. Ein Team um Alan Collins rekonstruierte mit geologischen Daten und einem Modell seine Größe: Es erstreckte sich über mehr als 10.000 Kilometer, war stellenweise über 1.000 Kilometer breit und könnte das größte Gebirge der letzten Milliarde Jahre gewesen sein. Seine durchschnittliche Höhe lag bei etwa fünf Kilometern, einzelne Gipfel könnten acht bis zehn Kilometer erreicht haben. Reste finden sich heute von der Türkei und Saudi-Arabien bis Südindien, Sri Lanka und die Ostantarktis. Die Erosion trug das Gebirge ab und spülte Gesteinsmaterial ins Meer; ein starker Anstieg des Isotops Strontium-87 in Meeresablagerungen zeugt davon. Die frei gewordenen Nährstoffe könnten laut den Forschenden die Evolution beeinflusst haben, vielleicht auch die kambrische Explosion.",
+      "whyItMatters": "Gebirge formen nicht nur Landschaften: Ihre Erosion kann die Chemie der Ozeane, das Klima und womöglich das Tempo der Evolution verändern.",
+      "thinkQuestion": "Wenn man ein Gebirge nur noch an seinen Resten und an chemischen Spuren in Gesteinen erkennt, wie sicher können wir dann über seine einstige Höhe sein?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/verschwundenes-urzeit-gebirge-uebertraf-den-himalaya"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Kaffee-Import in die EU: Deutschland vorn, aber vieles ist nur auf der Durchreise",
+      "summary": "Die EU führte 2025 laut Eurostat rund 2,95 Millionen Tonnen Kaffee aus Nicht-EU-Ländern ein, im Wert von etwa 18,8 Milliarden Euro. Damit ist Europa der größte Markt für Rohkaffee weltweit. Allein Deutschland nimmt ein Drittel der Einfuhren ab, zusammen mit Italien sind es 55 Prozent; Spanien folgt mit 10 Prozent. Wichtig: Die Zahlen zeigen, wie viel Kaffee über ein Land in die EU gelangt, nicht, wie viel dort getrunken wird. Deutschland und Belgien sind große Drehscheiben, die Ware weiterliefern. Wichtigster Lieferant ist Brasilien mit 34 Prozent von Menge und Wert, danach folgt Vietnam mit 20 Prozent der Menge, aber einem niedrigeren Preis je Tonne. Vietnam, Uganda und Indonesien stehen meist für die günstigere Sorte Robusta, Kolumbien, Honduras, Peru und Mexiko überwiegend für Arabica. Gerösteter Kaffee macht nur 2,4 Prozent der Menge aus und stammt fast ganz aus der Schweiz; entkoffeinierter Kaffee ist mit 0,8 Prozent ein Nischenmarkt.",
+      "whyItMatters": "Handelsstatistiken verraten viel über globale Lieferketten, lassen sich aber leicht mit dem tatsächlichen Konsum verwechseln.",
+      "thinkQuestion": "Welche Fragen würdest du an eine Importstatistik stellen, bevor du daraus schließt, wer ein Produkt tatsächlich verbraucht?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/07/markt-kaffeebohnen-deutschland"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "en",
+      "headline": "Sandy Hook: How America's oldest working lighthouse helped build a nation",
+      "summary": "After a series of shipwrecks in 1761, New York merchants petitioned for a navigational aid at the entrance to the harbor. A lottery raised £750, and on June 11, 1764, the fifth lighthouse in the Colonies was lit at Sandy Hook, New Jersey: a 103-foot tapered octagon of rubblestone with walls over six feet thick. Its strength helped it survive the Revolutionary War, when rebels failed to destroy it, while British forces ruined Boston Light and Beavertail Light. Today it is the oldest continuously operating lighthouse in the United States. The 1789 Lighthouse Act made the country's 12 surviving lighthouses national property, which, as one expert argues, turned isolated beacons into a network of federal infrastructure. Lighthouse numbers rose from 55 in 1820 to nearly 1,400 by 1910, serving a booming shipping trade. Drifting sand slowly moved the coastline away: the tower once stood 500 feet from the peninsula's tip and is now nearly a mile and a half away. Radio, radar, LORAN-C and later GPS made lighthouses largely obsolete; only about half of the roughly 800 on U.S. soil still operate.",
+      "whyItMatters": "A single tower shows how infrastructure shaped a young state and how technology can quietly retire what once seemed essential.",
+      "thinkQuestion": "Which infrastructure we treat as essential today might look as obsolete in a hundred years as lighthouses do now, and what would replace it?",
+      "source": {
+        "name": "Smithsonian History",
+        "url": "https://www.smithsonianmag.com/history/countrys-oldest-operating-lightouse-predates-american-revolution-still-shines-new-york-harbor-after-260-years-180989832/"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Wer am meisten importiert, verbraucht auch am meisten“",
+    "explanation": "Handelsstatistiken zählen oft, was über die Grenze eines Landes geht, nicht, was dort verbraucht wird. Beim Kaffee gelten Deutschland und Belgien als Drehscheiben, die Ware weiter in andere Länder liefern. Ein hoher Importwert kann also einfach bedeuten, dass ein Land ein großer Umschlagplatz ist, etwa wegen Häfen, Röstereien oder Händlern. Wer vom Import auf den Konsum schließt, übersieht den Weg, den Waren danach nehmen. Erst Zahlen zu Verbrauch und Wiederausfuhr zeigen, was im Land selbst ankommt.",
+    "example": "Ein Hafen meldet riesige Mengen angelandeter Bananen. Daraus zu schließen, dass die Menschen dort am meisten Bananen essen, wäre falsch: Die meisten werden vermutlich auf Lastwagen und Schiffe in andere Städte und Länder verladen.",
+    "selfCheck": "Habe ich gerade eine Zahl über Transport, Handel oder Produktion gelesen und stillschweigend als Zahl über Verbrauch oder Verhalten gedeutet?"
+  },
+  "quiz": [
+    {
+      "question": "Warum sagt der Energieexperte Holoda, die Debatte in Ungarn sei wenig fundiert?",
+      "options": [
+        "Fracking wurde in Ungarn noch nie eingesetzt",
+        "Es werde von Schiefergas gesprochen, obwohl es dort nur unkonventionelle Vorkommen wie Tight Gas gebe",
+        "Die Vorkommen liegen direkt unter dem Trinkwasser",
+        "Alle Umweltverbände lehnen jede Förderung ab"
+      ],
+      "correctIndex": 1,
+      "explanation": "Laut Holoda gibt es in Ungarn kein Schiefergas, sondern nur sogenannte unkonventionelle Vorkommen wie Erdgas in dichtem Sandstein."
+    },
+    {
+      "question": "Woran erkennt man laut der Studie, dass das Ostafrikanische Orogen die Meere beeinflusste?",
+      "options": [
+        "Am Anstieg des Isotops Strontium-87 in Meeresablagerungen",
+        "An einem Absinken des Meeresspiegels um 1.000 Meter",
+        "An Fossilien von Bergziegen",
+        "An Eisbohrkernen aus der Antarktis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der starke Anstieg von Strontium-87 vor 650 bis 500 Millionen Jahren zeigt, dass große Gesteinsmassen erodierten und ins Meer gespült wurden."
+    },
+    {
+      "question": "Was bedeutet es, dass Deutschland 2025 ein Drittel der EU-Kaffeeimporte abnahm?",
+      "options": [
+        "Die Deutschen trinken ein Drittel des EU-Kaffees",
+        "Dieses Drittel gelangt über Deutschland in die EU, nicht unbedingt in deutsche Tassen",
+        "Deutschland ist der größte Kaffeeproduzent",
+        "Deutschland exportiert keinen Kaffee"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Zahlen beschreiben das Volumen, das über ein Land in die EU kommt; Deutschland ist zugleich eine Drehscheibe, die weiterliefert."
+    },
+    {
+      "question": "Wodurch überstand der Leuchtturm von Sandy Hook den Unabhängigkeitskrieg?",
+      "options": [
+        "Er wurde rechtzeitig von den Briten verteidigt",
+        "Seine über sechs Fuß dicken Mauern waren zu stark, um zerstört zu werden",
+        "Er stand zu weit von der Küste entfernt",
+        "Er wurde im Krieg nicht beachtet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mehrere Angriffe der Revolutionäre scheiterten, weil die Mauern an der Basis mehr als sechs Fuß dick waren."
+    }
+  ]
+}

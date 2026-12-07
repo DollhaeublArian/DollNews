@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Urzeitgebirge, Leuchtturm und Kaffeedrehscheiben",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Ungarn streitet über Fracking-Verbot für Schiefergas, das es dort womöglich gar nicht gibt",
+      "Das Ostafrikanische Orogen: Ein verschwundenes Gebirge, das den Himalaya konkurrierte",
+      "Kaffee-Import in die EU: Deutschland vorn, aber vieles ist nur auf der Durchreise",
+      "Sandy Hook: How America's oldest working lighthouse helped build a nation"
+    ],
+    "thinking": "„Wer am meisten importiert, verbraucht auch am meisten“",
+    "urls": [
+      "https://de.euronews.com/2026/12/07/ungarn-streit-schiefergas",
+      "https://wissenschaft.de/artikel/verschwundenes-urzeit-gebirge-uebertraf-den-himalaya",
+      "https://de.euronews.com/2026/12/07/markt-kaffeebohnen-deutschland",
+      "https://www.smithsonianmag.com/history/countrys-oldest-operating-lightouse-predates-american-revolution-still-shines-new-york-harbor-after-260-years-180989832/"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "Schneefliegen und Dinkel-Mythen",
     "domains": [
