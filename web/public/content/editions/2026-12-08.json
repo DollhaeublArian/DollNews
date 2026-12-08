@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "title": "Heiße Jupiter und Lockvogel-Ratten",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Heiße Jupiter: Tragen ihre Atmosphären Spuren der Wanderung nach innen?",
+      "summary": "Heiße Jupiter sind Gasriesen, die ihren Stern auf extrem engen Bahnen umkreisen. So nah am Stern ist die Scheibe aus Gas und Staub, aus der Planeten entstehen, zu heiß, als dass sich dort ein fester Kern bilden könnte, der genug Gas einfängt. Die Planeten müssen deshalb weiter außen entstanden und später nach innen gewandert sein. Dafür gibt es zwei Wege: langsames Driften in der Scheibenebene oder eine zunächst stark gestreckte Bahn, die später durch Gezeitenkräfte nahe dem Stern abgerundet wird. Dann ist die Bahn oft stark gegen die Sternrotation geneigt. Ein Team wertete Daten des James-Webb-Teleskops von sieben solchen Planeten aus, drei ausgerichtete und vier fehlorientierte. Alle sieben haben metallreiche Atmosphären und niedrige Kohlenstoff-zu-Sauerstoff-Verhältnisse, was zur Aufnahme sauerstoffreicher fester Brocken passt. Ob sich die beiden Gruppen wirklich unterscheiden, lässt sich aber noch nicht sagen: Die Modellanalyse fand keine signifikanten Unterschiede, und die Stichprobe ist klein. Weitere Beobachtungen sind bereits bewilligt.",
+      "whyItMatters": "Die Atmosphäre eines Planeten kann auch nach Milliarden Jahren etwas über seine Vergangenheit verraten. Die Studie zeigt zudem, wie vorsichtig man mit Hinweisen aus kleinen Stichproben sein muss.",
+      "thinkQuestion": "Die Forscher sehen Unterschiede in einzelnen Messwerten, aber nicht in der Modellanalyse. Wann würdest du so einem Hinweis trauen, und was müsste dafür dazukommen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/kosmos/atmosphaeren-heisser-jupiter-enthalten-chemische-spuren-ihrer-entstehung/"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Riesenslalom: Alle fünf deutschen Starter kommen in Beaver Creek in den zweiten Durchgang",
+      "summary": "Im Riesenslalom von Beaver Creek am 6. Dezember 2026 qualifizierten sich alle fünf deutschen Starter für den zweiten Durchgang und fuhren damit in die Punkte. Das war zuletzt 1986 in Alta Badia gelungen, damals mit Wörndl, Eder, Stuffer, Schick und Wasmeier. Diesmal wurde Anton Grammel Sechster, gefolgt von Fabian Gratz (12.), Nickco Palamaras (18.), Alexander Schmid (21.) und Jonas Stockinger (22.). Palamaras überraschte besonders: In seinem erst zweiten Weltcuprennen kam er unter die besten 20. Er ist gebürtiger US-Amerikaner und startet wegen seiner deutschen Urgroßmutter seit der U16 für den Deutschen Skiverband. Schon im Sommer hatte er die Riesenslalomwertung in Südamerika gewonnen, der Erfolg kam also nicht aus dem Nichts. Im Team herrsche gute Stimmung, man pushe sich gegenseitig. Nun wachsen die Erwartungen: Bei der WM im Februar in Crans-Montana könnte die lange Medaillenflaute enden, die letzte WM-Medaille im Riesenslalom holte Markus Wasmeier 1985.",
+      "whyItMatters": "Das Beispiel zeigt, dass Teamerfolg oft aus Breite entsteht und nicht nur aus einzelnen Stars, und dass sich Leistung schon vor dem großen Auftritt abzeichnet.",
+      "thinkQuestion": "Ein Ergebnis wie dieses wird als Zeichen eines Aufschwungs gelesen. Was spräche dafür, dass es nur ein glücklicher Ausreißer ist, und woran würdest du das erkennen?",
+      "source": {
+        "name": "sportschau",
+        "url": "https://www.sportschau.de/wintersport/ski-alpin/historisch-gut-dsv-starter-im-aufschwung,ski-alpin-dsv-story-100.html"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "de",
+      "headline": "Straßenkraftwerk: Bremsenergie schwerer Lkw als Strom zurückgewinnen",
+      "summary": "Jedes Mal, wenn ein schwerer Lkw bremst, wird Bewegungsenergie zu Wärme und geht verloren. Ein Unternehmen aus Mils bei Innsbruck will einen Teil davon nutzen. Sein System liegt in der Fahrbahn: Rollt ein Lkw darüber, geben Platten leicht nach, der Druckimpuls wird hydraulisch in einen Container neben der Spur geleitet, und dort entsteht Strom. Neue Energie wird dabei nicht erzeugt, sondern zurückgeholt, was sonst verpuffte. Je schwerer das Fahrzeug, desto mehr lässt sich gewinnen. Die Testanlage im Hamburger Hafen ist seit gut einem Jahr in Betrieb. Laut Gründer fuhren rund 200.000 Lkw darüber; rechnerisch wären es etwa 21.000 Kilowattstunden gewesen, tatsächlich wurden rund 13.000 erzeugt, weil das Team die Anlage laufend anpasste. Ein Mechatronik-Professor findet das Prinzip reizvoll, fragt aber, wie wirtschaftlich es ist. Der Bedarf besteht, denn fast 89 Prozent der neuen Lkw in der EU fuhren 2025 mit reinem Diesel und können Bremsenergie nicht an Bord zurückgewinnen.",
+      "whyItMatters": "Energie geht nicht verloren, sondern wandelt sich um, und oft entscheidet die Wirtschaftlichkeit, ob sich eine technisch kluge Rückgewinnung durchsetzt.",
+      "thinkQuestion": "Die Rechnung des Unternehmens beruht auf Prognosen, während der Testbetrieb weniger lieferte als berechnet. Welche weiteren Zahlen würdest du verlangen, bevor du von einem Erfolg sprichst?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/08/strassen-kraftwerk-hafen-hamburg-lkw-strom-energiewende"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "en",
+      "headline": "A phantom decoy makes wild rats more willing to enter tunnels",
+      "summary": "Restaurants often list outrageously expensive wines that few people buy. They make the other bottles look like better value. Behavioural economists call such influences decoy effects: choices depend not only on absolute value but on the options on offer. Researchers at the University of Sydney asked whether a decoy could sway a rat. Rats are often wary of unfamiliar objects, and a trap may stay untouched even with good bait. The team worked with wild black rats in bushland near Sydney and used tracking tunnels that animals can freely leave. Outside some entrances they placed a peanut butter bait ball in a steel mesh container, visible and smellable but impossible to eat. Rats were 83% more likely to enter tunnels containing a basic food reward when this phantom was present. Controls showed that putting the inaccessible food inside the tunnel did not raise entries, and the effect was not simply extra food attracting more rats. The authors suggest this could make trapping cheaper and simpler, though they note they cannot know how a rat experiences the choice.",
+      "whyItMatters": "Decisions, human or animal, are shaped by the alternatives we see, not only by what an option is worth. That makes decoys a tool for persuasion and also a reason to examine our own choices.",
+      "thinkQuestion": "If a nearby, unattainable option can change what you choose, which of your recent decisions might have been steered by an option you never actually considered buying?",
+      "source": {
+        "name": "The Conversation Psychology",
+        "url": "https://theconversation.com/a-trick-marketers-use-to-sell-you-things-can-also-persuade-rats-to-enter-traps-new-study-296932"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Lockvogeleffekt: Ein unerreichbares Angebot verschiebt unsere Wahl",
+    "explanation": "Wir bewerten Optionen selten für sich allein, sondern im Vergleich zu dem, was daneben steht. Taucht eine auffällig teure oder unattraktive Option auf, die wir gar nicht wählen wollen, wirken die übrigen Angebote plötzlich besser. Das nennt man Lockvogel- oder Decoy-Effekt. Er ist kein Zeichen von Dummheit, sondern ergibt sich daraus, dass wir Werte relativ einschätzen. Händler nutzen das gezielt, und wie die Rattenstudie zeigt, wirkt ähnliches vermutlich auch bei Tieren.",
+    "example": "Im Kino kostet der kleine Popcorn-Eimer 5 Euro, der mittlere 7,50 Euro, der große 8 Euro. Der mittlere ist nur da, damit der große wie ein Schnäppchen wirkt, und man nimmt den großen, obwohl man vorher nur den kleinen wollte.",
+    "selfCheck": "Habe ich mich für diese Option entschieden, weil sie für mich gut ist, oder nur, weil eine andere daneben sie besser aussehen lässt?"
+  },
+  "quiz": [
+    {
+      "question": "Warum müssen heiße Jupiter nach heutigem Verständnis nach innen gewandert sein?",
+      "options": [
+        "Weil sie aus der Sonne herausgeschleudert wurden",
+        "Weil sich nahe am Stern kaum ein ausreichend großer fester Kern für einen Gasriesen bilden kann",
+        "Weil ihr Magnetfeld sie anzieht",
+        "Weil Gasriesen immer von Monden nach innen gezogen werden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nahe am Stern ist die Scheibe zu heiß für einen ausreichend großen festen Kern, der viel Gas ansammeln könnte."
+    },
+    {
+      "question": "Was war am Riesenslalom von Beaver Creek historisch für das deutsche Team?",
+      "options": [
+        "Es gewann erstmals alle drei Podestplätze",
+        "Der Sieg ging an einen gebürtigen US-Amerikaner",
+        "Alle fünf Starter erreichten den zweiten Durchgang, zuletzt 1986 geschehen",
+        "Es gab die erste WM-Medaille seit 1985"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alle fünf deutschen Starter kamen in den zweiten Durchgang, was zuletzt 1986 in Alta Badia gelungen war."
+    },
+    {
+      "question": "Wie funktioniert das Straßenkraftwerk, das im Hamburger Hafen getestet wird?",
+      "options": [
+        "Platten in der Fahrbahn geben unter dem Lkw nach, der Druck wird hydraulisch in Strom umgesetzt",
+        "Solarzellen im Asphalt laden Batterien",
+        "Der Lkw lädt über Kontakte seine Batterie auf",
+        "Windräder am Straßenrand nutzen den Fahrtwind"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Druckimpuls der nachgebenden Platten wird hydraulisch in einen Container geleitet, wo Strom entsteht."
+    },
+    {
+      "question": "Was geschah in der Studie mit den wilden Ratten, wenn unerreichbares Erdnussbutter-Futter vor dem Tunneleingang lag?",
+      "options": [
+        "Sie mieden den Tunnel stärker",
+        "Sie fraßen das Futter durch das Gitter",
+        "Es änderte sich nichts",
+        "Sie betraten ihn mit 83 Prozent höherer Wahrscheinlichkeit"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mit dem unerreichbaren Futter vor dem Eingang war die Wahrscheinlichkeit, den Tunnel zu betreten, um 83 Prozent höher."
+    }
+  ]
+}
