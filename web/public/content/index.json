@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Panchitas Alter und Elefanten der Urzeit",
+    "domains": [
+      "Kunst, Musik & Literatur",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Brigitte Schwaigers „Wie kommt das Salz ins Meer“: Ein Roman über Ehe vor der Reform von 1976, neu auf der Bühne",
+      "Lifetime risk of mental disorders: about half of people are affected by age 75",
+      "Panchita: Eine Mumie aus Lima ist fast 7000 Jahre alt, nicht 3500",
+      "Ali Toyta 2: Frühmenschen zerlegten vor 2,6 Millionen Jahren gemeinsam einen Elefanten"
+    ],
+    "thinking": "Fehlender Beleg ist kein Beleg des Fehlens",
+    "urls": [
+      "https://www.derstandard.at/story/3000000351039/ehe-in-den-70ern-wie-kommt-das-salz-ins-meer-am-landestheater-linz?ref=rss",
+      "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+      "https://de.euronews.com/2026/12/09/mumie-panchita-radiokarbondatierung-macht-fund-zur-altesten-aus-dem-raum-lima",
+      "https://wissenschaft.de/artikel/unsere-vorfahren-zerlegten-schon-vor-2-6-millionen-jahren"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Quantenbalken und Thymus-Doppelgänger",
     "domains": [
