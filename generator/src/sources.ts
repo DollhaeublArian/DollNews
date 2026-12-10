@@ -69,7 +69,7 @@ const FEEDS: Feed[] = [
 const ITEMS_PER_FEED = 8;
 const MAX_TEXT = 12_000;
 // Wikimedia verlangt einen User-Agent mit Kontaktmöglichkeit, sonst drosselt es (429).
-const USER_AGENT = "dollnews-generator/1.0 (+https://news.ariandoll.dev)";
+const USER_AGENT = "dollnews-generator/1.0 (+https://news.ariandoll.tech)";
 const ATTEMPTS = 3;
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "@_", htmlEntities: true });
 
