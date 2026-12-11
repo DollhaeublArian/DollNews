@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Stromautobahn und die 14 Achttausender",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Ultranet: Warum Deutschlands Stromengpässe auch Polen und Tschechien belasten",
+      "Die 14 Achttausender: Wer stand wirklich auf dem Gipfel?",
+      "Why AI companies should publish how much computing power they use to train models",
+      "Warum dunkle Schokolade bitter schmeckt: Nur zwei von 25 Bitterrezeptoren reagieren auf Kakao-Bitterstoffe"
+    ],
+    "thinking": "Scheinpräzision: Genaue Zahlen wirken sicherer, als sie sind",
+    "urls": [
+      "https://de.euronews.com/2026/12/11/weltweit-einmalig-stromautobahn-deutschland-europas-netze",
+      "https://de.wikipedia.org/wiki/Achttausender",
+      "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+      "https://wissenschaft.de/artikel/warum-dunkle-schokolade-bitter-schmeckt"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Panchitas Alter und Elefanten der Urzeit",
     "domains": [

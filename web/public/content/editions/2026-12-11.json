@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "title": "Stromautobahn und die 14 Achttausender",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Ultranet: Warum Deutschlands Stromengpässe auch Polen und Tschechien belasten",
+      "summary": "Weht vor der deutschen Küste viel Wind, kommt der Strom im Süden nicht schnell genug an. Er sucht sich dann Umwege durch Polen, Tschechien oder die Niederlande und belastet deren Netze. Weil Deutschland im europäischen Verbundnetz in der Mitte liegt, fließt ein großer Teil des europäischen Stromhandels physisch durch deutsche Leitungen. Abhilfe sollen Gleichstromleitungen bringen, deren Strom sich gezielt lenken lässt. Die erste, Ultranet, ist rund 340 Kilometer lang, kann 2.000 Megawatt übertragen und kostete etwa 2,4 Milliarden Euro. Neu ist die Bauweise: Ein Mast trägt auf einer Seite Wechselstrom, auf der anderen Gleichstrom, sodass keine neue Trasse nötig war. Die Betreiber erwarten, dass Ultranet und die Leitung A-Nord die Kosten für Eingriffe ins Netz um bis zu 700 Millionen Euro jährlich senken. Ein Experte betont, das sei eine Schätzung, und die Umwege verschwänden nicht ganz, solange Deutschland eine einzige Strompreiszone bleibt.",
+      "whyItMatters": "Stromnetze sind Infrastruktur, die Länder physikalisch verbindet: Entscheidungen in einem Land wirken über die Grenze, und Ausbau allein löst nicht jedes Problem, wenn Preissignale fehlen.",
+      "thinkQuestion": "Wenn ein einheitlicher Strompreis Engpässe im Netz verdeckt: Wäre es fairer oder klüger, Deutschland in mehrere Preiszonen zu teilen, und wer hätte davon Vor- und Nachteile?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/11/weltweit-einmalig-stromautobahn-deutschland-europas-netze"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Die 14 Achttausender: Wer stand wirklich auf dem Gipfel?",
+      "summary": "Als Achttausender gelten Berge über 8000 Metern. Es gibt genau 14, alle in Asien: zehn im Himalaya und vier im Karakorum, verteilt auf Nepal, China, Pakistan und Indien. Der Reihe nach erstbestiegen wurden sie ab 1950, als Franzosen die Annapurna erreichten; der Mount Everest folgte drei Jahre später, bis 1958 waren zwölf bezwungen. Der Shishapangma kam erst 1964 an die Reihe, weil China das Massiv bis 1978 für Ausländer sperrte. Reinhold Messner gelang 1986 als Erstem die Besteigung aller 14 ohne Flaschensauerstoff, Gerlinde Kaltenbrunner 2011 als erster Frau. 2022 löste der Chronist Eberhard Jurgalski eine Debatte aus: Nach Auswertung von Berichten, Fotos und Satellitenscans hätten viele Bergsteiger den Gipfel knapp verfehlt, etwa an der Annapurna um 5 Meter vertikal und 65 Meter horizontal. Nach dieser strengen Lesart hätten nur drei Männer wirklich alle 14 Gipfel erreicht. Die Frage, was als Gipfel zählt, ist also bis heute strittig.",
+      "whyItMatters": "Selbst scheinbar eindeutige Rekorde hängen von Definitionen und Messmethoden ab; neue Daten können lange akzeptierte Geschichten verändern.",
+      "thinkQuestion": "Sollte ein Rekord nach den damals geltenden Maßstäben bewertet werden oder nach heutigen, genaueren Messungen, und was spräche jeweils dafür?",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Achttausender"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "Why AI companies should publish how much computing power they use to train models",
+      "summary": "Our World in Data argues that AI companies, which say they want transparency, could start with one simple number: the compute used to train each model. Progress in AI comes from two sources. One is more compute, which faces physical and political limits such as scarce advanced chips and strained power grids. The other is know-how, meaning better algorithms, which faces fewer such bottlenecks. Without company figures, nobody can tell how much of a given leap came from which. Today most figures are indirect estimates by Epoch AI, which can be off by a factor of 30 or more, and for many frontier models there is no estimate at all. For the one 2026 leader with an estimate, the range is so wide that its true compute could be far above or much closer to smaller models. Compute also matters legally: the EU presumes models above 10 septillion operations to pose systemic risk, and California sets a higher threshold. Yet the public cannot check which models these rules cover, because the numbers can be kept confidential.",
+      "whyItMatters": "Rules and forecasts about AI increasingly rest on numbers that only the companies know, which makes it hard for the public to verify claims or judge how fast the technology can advance.",
+      "thinkQuestion": "Companies argue that such figures reveal costs and strategy to competitors. Which other industries accept comparable disclosure, and does the analogy to food labels or audited accounts really hold for AI?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Warum dunkle Schokolade bitter schmeckt: Nur zwei von 25 Bitterrezeptoren reagieren auf Kakao-Bitterstoffe",
+      "summary": "Beim Fermentieren und Rösten der Kakaobohnen entstehen mehr als 600 Aromastoffe, darunter Bitterstoffe. Welche davon wir wie schmecken, war lange unklar. Unsere Zunge besitzt rund 25 Bitterrezeptoren, die zusammen mehr als tausend Bitterstoffe erkennen; manche reagieren breit, andere nur auf einen. Ein Team der TU München untersuchte zwei Röstbitterstoffe aus der Gruppe der 2,5-Diketopiperazine, die auch in Kaffee, Biermalz und Brot vorkommen. Dazu setzten die Forschenden Zellkulturen mit je einem menschlichen Bitterrezeptor den Lösungen aus und maßen die Reaktion. Ergebnis: Nur zwei Rezeptoren sprachen an, der breit reagierende TAS2R14 und deutlich stärker TAS2R43. Letzterer erkennt schon bekannte Bitterstoffe in Kaffee, Chicorée und einigen Süßstoffen. Die Forschenden sehen darin einen Hinweis auf seine wichtige Rolle für die Bitterwahrnehmung unserer Nahrung. Der Geschmack der Schokolade entsteht aber aus einem Gemisch, etwa mit Theobromin und Koffein, deren Wirkungen sich gegenseitig verstärken oder abschwächen können.",
+      "whyItMatters": "Geschmack ist kein einfaches Abbild der Stoffe auf der Zunge, sondern das Ergebnis eines Zusammenspiels von Rezeptoren, die je nach Mischung unterschiedlich reagieren.",
+      "thinkQuestion": "Wenn zwei Menschen dieselbe Schokolade unterschiedlich bitter finden: Wie würden Sie prüfen, ob das am Geschmack selbst oder an Erwartung und Gewohnheit liegt?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/warum-dunkle-schokolade-bitter-schmeckt"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Scheinpräzision: Genaue Zahlen wirken sicherer, als sie sind",
+    "explanation": "Eine sehr genaue Angabe, etwa „5 Meter vertikal und 65 Meter horizontal“, erweckt den Eindruck von gesicherter Messung. Doch die Genauigkeit der Darstellung sagt nichts über die Unsicherheit der Messung. Schätzungen können weit streuen, auch wenn sie als einzelne Zahl auftreten. Wir neigen dazu, Zahlen mit vielen Stellen oder ohne Spannweite zu glauben. Wer nur den Punktwert sieht, übersieht, ob der wahre Wert nahebei oder weit entfernt liegen kann.",
+    "example": "Eine Wetter-App meldet „Regenwahrscheinlichkeit 37 Prozent“. Die Zahl klingt exakt, dabei ist die Prognose nur grob, und 30 oder 45 Prozent würden Sie genauso zum Schirm greifen lassen.",
+    "selfCheck": "Wenn ich eine genaue Zahl lese: Habe ich nach der Spannweite oder der Messmethode gefragt, oder habe ich der Zahl geglaubt, weil sie so konkret aussah?"
+  },
+  "quiz": [
+    {
+      "question": "Was ist an der Ultranet-Leitung bautechnisch neu?",
+      "options": [
+        "Ein Mast trägt Wechselstrom und Gleichstrom zugleich",
+        "Sie verläuft ausschließlich unter der Nordsee",
+        "Sie nutzt gar keine Konverterstationen",
+        "Sie besteht ganz aus Erdkabeln"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auf demselben Mast läuft eine Hälfte mit Wechselstrom, die andere mit Gleichstrom, sodass keine neue Trasse nötig war."
+    },
+    {
+      "question": "Wie viele Achttausender gibt es, und wo liegen sie?",
+      "options": [
+        "10, verteilt auf Asien und Südamerika",
+        "12, alle im Himalaya",
+        "14, alle in Asien",
+        "14, verteilt auf Asien und Afrika"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alle 14 Berge über 8000 Metern liegen in Asien, zehn im Himalaya und vier im Karakorum."
+    },
+    {
+      "question": "Why do the public estimates of training compute for frontier AI models carry little certainty?",
+      "options": [
+        "Companies publish exact numbers for all models",
+        "They are indirect estimates that can be off by a factor of 30 or more",
+        "Training compute is irrelevant to any law",
+        "Estimates exist only for the oldest models"
+      ],
+      "correctIndex": 1,
+      "explanation": "Most figures are indirect estimates by researchers, with wide uncertainty ranges, because companies do not publish their own numbers."
+    },
+    {
+      "question": "Wie viele der rund 25 Bitterrezeptoren reagierten in der Studie auf die untersuchten Kakao-Bitterstoffe?",
+      "options": [
+        "Alle 25",
+        "Nur einer",
+        "Etwa die Hälfte",
+        "Zwei"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nur TAS2R14 und, deutlich stärker, TAS2R43 sprachen auf die beiden Diketopiperazine an."
+    }
+  ]
+}
