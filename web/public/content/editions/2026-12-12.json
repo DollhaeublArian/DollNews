@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-12",
+  "title": "Exomonde, Elektronen-Wippen und Schlafgeschichte",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "STORM 58: Ein junger Gasriese hat möglicherweise drei Monde",
+      "summary": "Obwohl Astronomen fast 6500 Exoplaneten kennen, ist bisher kein einziger Mond außerhalb unseres Sonnensystems eindeutig bestätigt. Monde sind schwer zu finden: Ihr Signal in der Lichtkurve eines Sterns ist noch schwächer als das eines Planeten und geht oft in dessen Effekten unter. Ein Team um Mary Anne Limbach nutzte deshalb einen Trick. Es suchte mit dem James-Webb-Teleskop nach jungen, ausgestoßenen Planeten ohne Zentralstern, bei denen kein helles Sternenlicht stört. Im Trapez-Sternhaufen des Orionnebels fiel der Kandidat STORM 58 auf, ein Gasriese mit etwa achtfacher Jupitermasse und rund 2000 Grad Oberfläche. In seiner Infrarot-Lichtkurve zeigten sich Abschattungen, die auf drei eng umlaufende Monde deuten. Sie sind wohl drei- bis siebenmal so groß wie die Erde, aber nur etwa erdschwer, und besitzen vermutlich aufgeblähte Wasserstoffhüllen. Bestätigt ist das nicht: Für einen Nachweis braucht es mindestens drei Durchgänge pro Mond, bisher gab es nur ein bis zwei. Staubklumpen sind noch nicht ausgeschlossen.",
+      "whyItMatters": "Der Fund zeigt, wie Astronomen mit einem cleveren Messansatz an der Grenze des Beobachtbaren arbeiten, und er könnte erklären helfen, wie Planeten und Monde, auch in unserem Sonnensystem, anfangs ihre Gashüllen verloren.",
+      "thinkQuestion": "Ab wann sollte man eine Entdeckung als gesichert betrachten, und was spricht dafür, bis dahin trotzdem darüber zu berichten?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/astronomen-entdecken-drei-potenzielle-exomonde"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Wie Bakterien ohne Sauerstoff stabile Kohlenstoffringe aufbrechen",
+      "summary": "Aromatische Verbindungen, wie sie in Erdöl und Pflanzenmaterial vorkommen, sind schwer abbaubar, weil ihre Kohlenstoffatome stabile Ringe bilden. Bakterien in sauerstofffreien Lebensräumen müssen diese Ringe zuerst chemisch reduzieren, also mit Elektronen versorgen, bevor sie die Stoffe als Energiequelle nutzen können. Das kostet viel Energie, die dort knapp ist. Wie das Bakterium Geobacter metallireducens es schafft, blieb fast 20 Jahre ungeklärt. Ein Team um Benjamin Engel in Basel hat nun den Enzymkomplex BCRII mit Kryo-Elektronenmikroskopie und Tomographie untersucht. Er arbeitet nach dem Prinzip einer molekularen Wippe: Ein Elektron, das energetisch bergab wandert, liefert die Energie, um ein anderes Elektron bergauf zu befördern. Diese Elektronenbifurkation kannte man bereits aus anderen Bakterien. BCRII kombiniert jedoch als erster bekannter Komplex zwei solche Wippen. So erhalten die Elektronen genug Energie für den Ring. Ein konkretes Verfahren zur Reinigung belasteter Böden ist damit noch nicht demonstriert.",
+      "whyItMatters": "Die Studie erklärt, wie Leben mit minimalem Energiebudget Schwieriges leistet, und liefert einen Bauplan, der vielleicht einmal für Biokatalysatoren nützlich wird.",
+      "thinkQuestion": "Die Evolution hat hier vorhandene Proteinmodule neu kombiniert, statt etwas komplett Neues zu erfinden. Wo begegnet dir dieses Prinzip in Technik oder Alltag?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/biowissen/bakterien-koennen-stabile-kohlenstoffringe-knacken/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Natrium-Akkus: Calcium schützt die Kathode, Strontium macht sie schneller",
+      "summary": "Lithium-Ionen-Batterien dominieren Elektroautos und Elektronik, doch Lithium ist ungleich verteilt und teuer. Natrium ist häufiger und breiter verfügbar, weshalb Natrium-Ionen-Batterien vor allem für große Stromspeicher als günstige Option gelten. Entscheidend ist das Kathodenmaterial. Geschichtete Metalloxide mit Eisen und Mangan sind billig und umweltverträglich, leiden aber unter Luft, Feuchtigkeit und wiederholtem Laden. Ein Team der Tokyo University of Science mischte winzige Mengen von vier Erdalkalimetallen in ein solches Material: Magnesium, Calcium, Strontium und Barium. Calcium erhielt bei 1,0 Molprozent die Kapazität von rund 190 Milliamperestunden pro Gramm und schützte bei Luftlagerung: Nach 48 Stunden bei 65 Prozent Luftfeuchtigkeit blieben 192 statt 128 Milliamperestunden pro Gramm. Vermutlich bildet es eine Schutzschicht an der Partikeloberfläche. Strontium wirkte als Stützpfeiler zwischen den Schichten, sodass Natrium-Ionen schneller wandern. Barium ließ sich kaum in das Gitter einbauen. Es handelt sich um Laborergebnisse.",
+      "whyItMatters": "Winzige Zusätze verändern Materialeigenschaften stark. So entstehen schrittweise günstigere und haltbarere Speicher, die für die Energiewende zentral sind.",
+      "thinkQuestion": "Welche Eigenschaften sollte eine Batterie für ein Auto haben und welche für einen Stromspeicher im Keller, und warum könnten sich die besten Materialien unterscheiden?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/energie/calcium-schuetzt-natrium-akku-kathoden-strontium-beschleunigt-den-ionentransport/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "en",
+      "headline": "Schlaflos seit 3000 Jahren: Was die Geschichte des Schlafs über unsere Sorgen verrät",
+      "summary": "A new six-volume work, A Cultural History of Sleep and Dreaming, brings together 56 scholars to trace 3,000 years of sleep customs, myths and remedies. Its central message is that people never simply \"naturally\" slept from dusk to dawn. Sleep has always been shaped by society, values and beliefs. Because falling asleep means giving up control, people have long sought reassurance, from prayer to bedtime messages today. Historical remedies ranged from odd to deadly: Pliny the Elder suggested a cuckoo wrapped in hare fur, while poppy preparations, mandrake and laudanum carried real risks of overdose, and medieval writers already warned of them. Many societies also admired people who needed little sleep, treating sleeplessness as a badge of honor and long sleep as laziness. Rulers were praised for giving up rest for their subjects. The editors note that insomnia worried our ancestors just as it does us, which can be reassuring, but the history also holds cautionary tales about drastic quick fixes.",
+      "whyItMatters": "Knowing that ideal sleep is partly a cultural idea can lower the pressure to sleep \"perfectly\", pressure that itself may feed worry about sleep.",
+      "thinkQuestion": "Which of your own beliefs about \"good\" sleep come from biology, and which from culture, such as admiring people who get by on little sleep?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Natürlichkeitsfehlschluss: Was natürlich ist, ist nicht automatisch gut",
+    "explanation": "Beim Natürlichkeitsfehlschluss wird „natürlich“ mit „gut“ oder „richtig“ gleichgesetzt und „künstlich“ mit „schlecht“. Dabei sagt die Herkunft eines Stoffes oder Verhaltens nichts über Wirkung oder Sicherheit. Giftpflanzen sind natürlich, Impfstoffe sind es nicht. Umgekehrt ist nicht alles Natürliche schädlich, aber es muss geprüft werden. Oft schwingt zudem eine unbelegte Vorstellung mit, wie es „ursprünglich“ gewesen sei. Die Schlafgeschichte zeigt das: Auch frühere Heilmittel wie Mohn oder Alraune waren natürlich und konnten trotzdem tödlich sein.",
+    "example": "Jemand sagt, ein pflanzliches Mittel könne nicht schaden, weil es „aus der Natur“ komme, und nimmt deshalb gleich die doppelte Menge.",
+    "selfCheck": "Halte ich etwas für besser, nur weil es natürlich oder ursprünglich klingt, oder kenne ich tatsächliche Belege für seine Wirkung?"
+  },
+  "quiz": [
+    {
+      "question": "Warum gilt bei STORM 58 der Fund von drei Monden noch nicht als bestätigt?",
+      "options": [
+        "Der Planet ist zu weit entfernt für das James-Webb-Teleskop",
+        "Jeder Mond wurde erst ein- bis zweimal beim Durchgang beobachtet, nötig sind mindestens drei",
+        "Die Monde sind schwerer als der Planet",
+        "Das Sternenlicht überstrahlt das Signal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Für einen Nachweis müssen Astronomen jeden Mond bei mindestens drei Durchgängen sehen, bisher gab es nur ein bis zwei."
+    },
+    {
+      "question": "Was ist das Besondere am Enzymkomplex BCRII von Geobacter metallireducens?",
+      "options": [
+        "Er braucht Sauerstoff zum Arbeiten",
+        "Er kombiniert als erster bekannter Komplex zwei Elektronenwippen",
+        "Er reinigt bereits großtechnisch verseuchte Böden",
+        "Er zerstört Erdöl ohne Elektronen"
+      ],
+      "correctIndex": 1,
+      "explanation": "BCRII koppelt zwei Elektronenbifurkationen, wodurch die Elektronen genug Energie für den stabilen Kohlenstoffring erhalten."
+    },
+    {
+      "question": "Welche Rolle spielte Strontium im untersuchten Natrium-Akku-Kathodenmaterial?",
+      "options": [
+        "Es bildete eine Schutzschicht gegen Feuchtigkeit",
+        "Es ersetzte das Eisen vollständig",
+        "Es wirkte als Stützpfeiler und beschleunigte die Wanderung der Natrium-Ionen",
+        "Es erhöhte die Kapazität auf das Doppelte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Strontium vergrößerte den Schichtabstand, sodass Natrium-Ionen leichter wandern konnten, während Calcium für den Schutz sorgte."
+    },
+    {
+      "question": "Was lässt sich laut der Kulturgeschichte des Schlafs über das „natürliche“ Schlafen sagen?",
+      "options": [
+        "Menschen schliefen früher immer mit dem Sonnenaufgang",
+        "Schlaf war nie von Gesellschaft und Glaubensvorstellungen geprägt",
+        "Schlaflosigkeit ist ein rein modernes Problem",
+        "Menschen haben ihren Schlaf stets unterschiedlich geregelt, passend zu Gesellschaft und Werten"
+      ],
+      "correctIndex": 3,
+      "explanation": "Laut den Herausgebern gab es nie ein einfaches „natürliches“ Einschlafen und Aufwachen mit der Sonne; Schlaf spiegelte stets das Leben der Menschen wider."
+    }
+  ]
+}

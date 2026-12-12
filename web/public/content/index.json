@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Exomonde, Elektronen-Wippen und Schlafgeschichte",
+    "domains": [
+      "Weltraum",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "STORM 58: Ein junger Gasriese hat möglicherweise drei Monde",
+      "Wie Bakterien ohne Sauerstoff stabile Kohlenstoffringe aufbrechen",
+      "Natrium-Akkus: Calcium schützt die Kathode, Strontium macht sie schneller",
+      "Schlaflos seit 3000 Jahren: Was die Geschichte des Schlafs über unsere Sorgen verrät"
+    ],
+    "thinking": "Der Natürlichkeitsfehlschluss: Was natürlich ist, ist nicht automatisch gut",
+    "urls": [
+      "https://wissenschaft.de/artikel/astronomen-entdecken-drei-potenzielle-exomonde",
+      "https://www.scinexx.de/news/biowissen/bakterien-koennen-stabile-kohlenstoffringe-knacken/",
+      "https://www.scinexx.de/news/energie/calcium-schuetzt-natrium-akku-kathoden-strontium-beschleunigt-den-ionentransport/",
+      "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "Stromautobahn und die 14 Achttausender",
     "domains": [
