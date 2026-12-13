@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-13",
+  "title": "Schnelltest für Akkus, Schnee und Ewigkeitschemikalien",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "Gebrauchte Akkuzellen in drei Minuten prüfen: Wie kurze Stromimpulse die Restkapazität verraten",
+      "summary": "Ein Akku, der für ein Elektroauto zu schwach geworden ist, taugt oft noch als stationärer Speicher für Strom aus Solar- oder Windkraft. Ob sich das lohnt, hängt davon ab, wie viel Ladung eine Zelle noch aufnehmen und abgeben kann. Diese Restkapazität misst man bisher direkt: Die Zelle wird vollständig geladen und entladen, was je nach Prüfablauf mehrere Stunden dauert. Zudem wissen Betriebe oft wenig über die bisherige Nutzung der Zellen. Ein Team um Xuan Zhang von der Tsinghua University hat in der Fachzeitschrift Joule ein schnelleres Verfahren vorgestellt. Ein kurzer Stromimpuls lädt die Zelle etwas auf, ein gleich starker Gegenimpuls entnimmt dieselbe Ladung wieder. Nach einer Wartezeit bleibt eine kleine Abweichung von der Ausgangsspannung, aus der ein lineares Rechenmodell den Kapazitätsverlust schätzt. Der Ablauf dauerte höchstens 162 Sekunden. An 673 gebrauchten Zellen mit drei Zellchemien lag der Median der Schätzfehler bei unbekannten Zellen unter zwei Prozentpunkten, bei 77 Prozent der Schätzungen betrug er höchstens drei. Als Nächstes sollen ganze Module und Akkupakete untersucht werden.",
+      "whyItMatters": "Wenn sich ausgediente Zellen schnell und billig sortieren lassen, wird ihre Zweitnutzung als Stromspeicher wirtschaftlich eher möglich.",
+      "thinkQuestion": "Eine Schätzung mit ein paar Prozentpunkten Abweichung ist schneller als eine exakte Messung: Für welche Entscheidungen im Alltag reicht „ungefähr richtig“ völlig aus, und wo würde es gefährlich?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/technik/drei-minuten-schnelltest-zeigt-die-restkapazitaet-gebrauchter-batteriezellen/"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "en",
+      "headline": "When mental health conditions begin: a third by age 14, two-thirds by 25",
+      "summary": "Mental health conditions can begin at almost any age, but for many people they start early. Around a third of those who will ever experience a mental health disorder do so by age 14, and two-thirds by age 25. The pattern differs by condition. Anxiety, depression and bipolar disorder can first appear at any point in life. Social anxiety tends to start in childhood, and almost 80 percent of those who will ever have it do so before 18. Eating disorders usually begin in the teenage years, with a peak age of 16 and a median of 18. Substance use disorders and schizophrenia often start around 20 and in the twenties. The data comes from a meta-analysis of 192 studies by Marco Solmi and colleagues, presented by Our World in Data. There are caveats: studies defined onset differently, as first symptoms or as diagnosis, and for depression that shifts the median age from 26 to 31. The curves also say nothing about how common a condition is, and most studies come from high-income countries.",
+      "whyItMatters": "Knowing when people are most at risk lets societies offer screening, support or prevention at the moment it can make the biggest difference.",
+      "thinkQuestion": "If the age of onset depends on whether you count first symptoms or a diagnosis, what else might change when a statistic quietly uses one definition rather than another?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Ewigkeitschemikalien an der Riviera di Ponente: Warum Zehntausende auf Tanklaster angewiesen sind",
+      "summary": "Seit fast drei Monaten sind Zehntausende Menschen an der italienischen Riviera di Ponente auf Tankwagen angewiesen. Ende September fanden Behörden in Brunnen, die Borgio Verezzi und Pietra Ligure versorgen, erhöhte Mengen an PFAS, den sogenannten Ewigkeitschemikalien. Sie stecken etwa in Antihaft-Pfannen oder wasserabweisender Kleidung, bleiben jahrzehntelang in Boden und Wasser und werden mit Leberschäden, Schilddrüsenerkrankungen, Fruchtbarkeitsproblemen und Krebs in Verbindung gebracht. Abkochen oder Kühlschrankfilter entfernen sie nicht. Woher die Stoffe stammen, ist offen; geprüft werden zwei frühere Deponien, auch illegale Müllentsorgung seit den 1980er Jahren gilt als mögliche Quelle. Vorher wurde dort nicht routinemäßig auf PFAS getestet, das Gebiet galt nicht als Risikozone. Aktivkohlefilter sollen rund 3 Millionen Euro kosten und erst im März einsatzbereit sein. Auch in Friaul-Julisch Venetien gab es im Juli eine Warnung. Beide Fälle wurden bekannt, seit die EU am 12. Januar Pflichttests auf PFAS im Trinkwasser eingeführt hat. Recherchen dokumentierten europaweit rund 23.000 belastete Standorte.",
+      "whyItMatters": "Der Fall zeigt, dass Verschmutzung oft erst sichtbar wird, wenn man gezielt danach sucht, und dass ihre Beseitigung Jahrzehnte dauern kann.",
+      "thinkQuestion": "Wer sollte die Kosten tragen, wenn der Verursacher einer Verschmutzung nicht zu finden ist: die Allgemeinheit, die Wasserkunden oder die Hersteller der Stoffe? Welche Annahmen stecken in Ihrer Antwort?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/13/italienische-riviera-pfas-verseuchen-trinkwasser-zehntausende-auf-tanklaster-angewiesen"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "de",
+      "headline": "Die Lawinenkatastrophe vom 13. Dezember 1916: Als Schnee im Gebirgskrieg tausende Soldaten tötete",
+      "summary": "Im Ersten Weltkrieg kämpften Österreich-Ungarn und Italien von 1915 bis 1917 in den Südalpen. Tausende Soldaten lagen im Hochgebirge, und an manchen Frontabschnitten starben mehr durch Lawinen, Felsstürze und Unfälle als durch Beschuss. Im Dezember 1916 schneite es neun Tage fast ununterbrochen. Auslöser war eine blockierte Wetterlage mit einem Hoch über Westrussland und einem Tief über Westeuropa, die Starkniederschläge in den südlichen Alpen begünstigt. Im Winter 1916/17 lag zwei- bis dreimal so viel Schnee wie bei den Höchstwerten von 1931 und 1960. Am 13. Dezember kam ein Wetterumschwung mit warmer, feuchter Luft hinzu, der die Schneefallgrenze steigen ließ und die Schneemassen noch schwerer machte. Dutzende riesige Lawinen gingen nieder, auch an bisher sicheren Orten. Nach neuen Schätzungen starben an diesem Tag bis zu 5000 Soldaten. Forschende der Universität Bern rekonstruierten 2016 das Wetter und fanden, dass die Zeitzeugen nicht übertrieben hatten. Kommandanten vor Ort wollten teils zurückweichen, was ihnen nicht immer erlaubt wurde. Die Katastrophe blieb auch wegen militärischer Geheimhaltung lange wenig bekannt.",
+      "whyItMatters": "Das Ereignis zeigt, wie Wetterextreme, Krieg und Befehlsketten zusammen eine Katastrophe formen, und liefert Erkenntnisse für künftige Extremlagen.",
+      "thinkQuestion": "Warum werden Warnungen von Menschen vor Ort in Hierarchien so oft nicht gehört, und woran könnte man erkennen, wann man ihnen mehr glauben sollte?",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Lawinenkatastrophe_vom_13._Dezember_1916"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Die Verfügbarkeitsheuristik: Was uns leicht einfällt, halten wir für häufig",
+    "explanation": "Wenn wir die Häufigkeit oder Gefahr von etwas einschätzen, greifen wir oft auf Beispiele zurück, die uns schnell einfallen. Lebendige, dramatische oder kürzlich gehörte Ereignisse sind im Kopf besonders präsent, und so wirken sie wahrscheinlicher, als sie sind. Umgekehrt unterschätzen wir, was selten Schlagzeilen macht oder, wie die Lawinenkatastrophe von 1916, lange kaum bekannt war. Die Heuristik ist nicht immer falsch, weil Häufiges oft tatsächlich leichter erinnert wird. Sie wird aber zum Denkfehler, wenn die Erinnerung durch Medien, Gefühle oder Geheimhaltung verzerrt ist.",
+    "example": "Nach einem Bericht über einen Flugzeugabsturz meiden manche Menschen das Fliegen und steigen stattdessen ins Auto, obwohl ihnen Autounfälle weniger bildhaft vor Augen stehen.",
+    "selfCheck": "Habe ich diese Gefahr gerade deshalb im Kopf, weil sie häufig ist, oder weil ich zuletzt viel darüber gehört habe?"
+  },
+  "quiz": [
+    {
+      "question": "Wie ermittelt das neue Schnelltestverfahren die Restkapazität gebrauchter Akkuzellen?",
+      "options": [
+        "Durch vollständiges Laden und Entladen über mehrere Stunden",
+        "Durch Auslesen der bisherigen Nutzungsdaten der Zelle",
+        "Aus der Spannungsabweichung nach einem Stromimpuls und einem gleich starken Gegenimpuls",
+        "Durch Messung der Temperatur der Zelle im Ruhezustand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ein Impuls lädt die Zelle etwas auf, ein Gegenimpuls entnimmt dieselbe Ladung, und die kleine Spannungsabweichung dient einem Rechenmodell zur Schätzung."
+    },
+    {
+      "question": "Was gilt laut der Meta-Analyse über den Beginn psychischer Störungen?",
+      "options": [
+        "Ein Drittel der Betroffenen erkrankt bis zum Alter von 14 Jahren",
+        "Die meisten Betroffenen erkranken erst nach dem 40. Lebensjahr",
+        "Alle Störungen beginnen im gleichen Alter",
+        "Soziale Angststörungen beginnen meist erst im mittleren Erwachsenenalter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Etwa ein Drittel erlebt die erste Störung bis 14, zwei Drittel bis 25, und die Muster unterscheiden sich je nach Störung."
+    },
+    {
+      "question": "Warum ist die PFAS-Belastung an der Riviera di Ponente so schwer zu beheben?",
+      "options": [
+        "Die Stoffe lösen sich beim Abkochen auf, aber nur in Verbindung mit Kühlschrankfiltern",
+        "Die Stoffe bleiben jahrzehntelang bestehen, die Quelle ist unklar und Aktivkohlefilter brauchen Zeit und Geld",
+        "Es gibt keine Möglichkeit, PFAS nachzuweisen",
+        "Die Brunnen wurden erst vor wenigen Tagen gebaut"
+      ],
+      "correctIndex": 1,
+      "explanation": "PFAS bauen sich kaum ab, die Herkunft ist noch ungeklärt, und die Filter kosten rund 3 Millionen Euro und sind erst im März einsatzbereit."
+    },
+    {
+      "question": "Welche Wetterlage führte im Dezember 1916 zur Lawinenkatastrophe in den Südalpen?",
+      "options": [
+        "Ein plötzlicher Kälteeinbruch mit Frost nach Regen",
+        "Ein Erdbeben, das die Schneedecke löste",
+        "Neun Tage Schneefall, dann warme, feuchte Luft mit steigender Schneefallgrenze und Regen",
+        "Ein Sturm aus Norden, der den Schnee verwehte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nach neun Tagen Schneefall brachte ein Wetterumschwung warme Luft und Regen, wodurch die Schneemassen schwerer wurden und abgingen."
+    }
+  ]
+}

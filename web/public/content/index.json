@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Schnelltest für Akkus, Schnee und Ewigkeitschemikalien",
+    "domains": [
+      "Technik",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Gebrauchte Akkuzellen in drei Minuten prüfen: Wie kurze Stromimpulse die Restkapazität verraten",
+      "When mental health conditions begin: a third by age 14, two-thirds by 25",
+      "Ewigkeitschemikalien an der Riviera di Ponente: Warum Zehntausende auf Tanklaster angewiesen sind",
+      "Die Lawinenkatastrophe vom 13. Dezember 1916: Als Schnee im Gebirgskrieg tausende Soldaten tötete"
+    ],
+    "thinking": "Die Verfügbarkeitsheuristik: Was uns leicht einfällt, halten wir für häufig",
+    "urls": [
+      "https://www.scinexx.de/news/technik/drei-minuten-schnelltest-zeigt-die-restkapazitaet-gebrauchter-batteriezellen/",
+      "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
+      "https://de.euronews.com/2026/12/13/italienische-riviera-pfas-verseuchen-trinkwasser-zehntausende-auf-tanklaster-angewiesen",
+      "https://de.wikipedia.org/wiki/Lawinenkatastrophe_vom_13._Dezember_1916"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "Exomonde, Elektronen-Wippen und Schlafgeschichte",
     "domains": [
