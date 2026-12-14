@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-14",
+  "title": "Schleimpilze, Gormenghast und manipulierte Prüfungen",
+  "articles": [
+    {
+      "domain": "Kunst, Musik & Literatur",
+      "lang": "de",
+      "headline": "Gormenghast: Mervyn Peakes düstere Fantasy-Saga erschien vor 80 Jahren",
+      "summary": "Vor 80 Jahren erschien der erste Teil der Gormenghast-Saga des britischen Autors Mervyn Peake. Heute gilt sie als Fall für Kenner, obwohl sie nach Ansicht des Standard-Kulturressorts mehr Leser verdienen würde, besonders in der dunklen Jahreszeit. Der Autor Kai Meyer nennt die Reihe im Vorwort der deutschen Ausgabe einen Eckpfeiler der modernen Fantasyliteratur. Schauplatz ist das fantastische Schloss Gormenghast, eine abgeschlossene, düstere Welt. Eine der Hauptfiguren ist der junge Küchenjunge Steerpike. Im Streben nach Macht stiftet er viel Chaos; er ist laut dem Artikel sogar für den Tod eines alten Mannes verantwortlich. Eine Eröffnungsszene zeigt, wie er durch strömenden Regen schleicht und den Kopf einer Leiche entwendet hat. Der Text, der uns vorlag, ist nur ein kurzer Anfang des Artikels; weitere Details zur Handlung oder zur Wirkungsgeschichte lassen sich daraus nicht belegen.",
+      "whyItMatters": "Die Saga zeigt, dass ein Werk als Grundstein eines ganzen Genres gelten kann, ohne ein Massenpublikum zu haben.",
+      "thinkQuestion": "Woran liegt es, dass manche einflussreichen Bücher bekannt bleiben und andere nur im Kreis von Kennern weiterleben, und ist Bekanntheit überhaupt ein Maß für Bedeutung?",
+      "source": {
+        "name": "Der Standard Kultur",
+        "url": "https://www.derstandard.at/story/3000000353287/die-gormenghast-saga-duester-und-unvergesslich?ref=rss"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Ski-Weltcup: Hütters Rausch in Beaver Creek, Hirschers Rückkehr mit Rückstand",
+      "summary": "Der Ski-Weltcup hat an diesem Wochenende, so der Standard, seine ganze Bandbreite gezeigt. Cornelia Hütter erlebte in Beaver Creek in Colorado eine Rennwoche wie im Rausch. Marcel Hirscher dagegen muss sich nach seiner Rückkehr noch gedulden: Sein Fazit lautete, er sei vier Zehntelsekunden zu langsam gewesen, und exakt um diese Zeitdifferenz verpasste er den zweiten Durchgang. Das zeigt, wie eng im alpinen Skisport Weiterkommen und Ausscheiden beieinanderliegen. Hinzu kamen eine französische Sensation in Val d’Isère und zwei gerissene Kreuzbänder, die die Verletztenliste der Saison verlängern. Der Artikel ordnet das als Wochenende mit Licht und Schatten ein, in dem die Saison Fahrt aufnimmt. Mehr Einzelheiten zu den vier Schlaglichtern enthält der vorliegende Textauszug nicht.",
+      "whyItMatters": "Wenige Zehntelsekunden entscheiden im Skirennsport über Durchgang oder Aus, und Rückkehrer müssen sich ihren Platz neu erarbeiten.",
+      "thinkQuestion": "Wie viel von einem Ergebnis, das an vier Zehntelsekunden hängt, lässt sich Können zuschreiben und wie viel Zufall und Tagesform?",
+      "source": {
+        "name": "Der Standard Sport",
+        "url": "https://www.derstandard.at/story/3000000353919/waehrend-huetter-glaenzt-kaempft-hirscher-um-den-anschluss-worueber-der-ski-zirkus-spricht?ref=rss"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "South Korea's exam cheating crisis forces a rethink of what tests measure",
+      "summary": "After an unprecedented crackdown on AI-assisted cheating at South Korea's national university entrance exam, Suneung, the country faces a deeper question about assessment. Authorities checked students' glasses and clothing for hidden cameras and restricted devices. The Education Ministry reported 111 electronic-device violations, including smart glasses and a miniature camera with wireless earphones. The education minister resigned, and President Lee Jae Myung demanded a redesign of the system \"from A to Z\". The stakes are high because Suneung is a gateway to a stratified university system, with consequences for later employment, earnings and social standing. The exam, introduced for the 1994 admissions cycle, was meant to favour higher-order thinking over rote memorization, yet the OECD finds it encourages learning to the test and heavy private tutoring. Generative AI did not create this problem, the author argues; it sharpens an old one. If students can use AI for a task, finished work may no longer show what they can do alone. Reforms under discussion include essay-based assessment, and a new integrated exam structure was already planned for 2028.",
+      "whyItMatters": "Where a single exam decides careers, anything that undermines its meaning has large economic and social consequences, and AI forces systems to define what people should be able to do unaided.",
+      "thinkQuestion": "If AI becomes a normal tool at work, should exams still test what people can do without it, and which skills would you insist on testing unaided?",
+      "source": {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Schleimpilze lösen das Handlungsreisenden-Problem ohne Gehirn",
+      "summary": "Der gelbe Schleimpilz Physarum polycephalum besteht nur aus einer einzigen riesigen Zelle mit vielen Zellkernen und hat weder Gehirn noch Nervensystem. Dennoch findet er Routen für das Handlungsreisenden-Problem: Zu mehreren Orten soll die kürzeste Rundtour gefunden werden. Das gilt als eines der schwierigsten Probleme der Mathematik, weil die Zahl möglicher Touren mit jeder Stadt überexponentiell wächst; bei 15 Städten sind es über 43 Milliarden. Bisher kennt man keinen Algorithmus, der die exakte Lösung in polynomialer Rechenzeit liefert. Der Schleimpilz erhielt acht Futterquellen als Städte und bildete in 80 bis 90 Prozent der Fälle ein Netzwerk, das der optimalen Route sehr nahekam. Forschende um Suyash Bajpai fanden, dass die Äste der späteren Route auffallend synchron pulsieren, weil im Inneren Cytoplasma hin- und hergepumpt wird. Dieses Pulsieren verriet die Lösung früher als die sichtbare Form. Die Studie zeigt, dass Informationsverarbeitung auch ohne Nervensystem möglich ist.",
+      "whyItMatters": "Das Ergebnis erweitert unsere Vorstellung davon, was für Problemlösen nötig ist: Es braucht nicht zwingend ein Gehirn.",
+      "thinkQuestion": "Wenn eine Zelle ohne Gehirn ein schweres Problem löst, was folgt daraus für unseren Gebrauch der Wörter „klug“ und „denken“ bei Tieren und Maschinen?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/schleimpilze-loesen-das-handlungsreisenden-problem"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Goodharts Gesetz: Wenn die Messgröße zum Ziel wird",
+    "explanation": "Eine Kennzahl soll etwas Eigentliches abbilden, etwa Wissen durch eine Prüfungsnote. Sobald aber die Kennzahl selbst über Chancen entscheidet, richten Menschen ihr Verhalten auf sie aus und nicht mehr auf das Eigentliche. Dann verliert die Zahl ihre Aussagekraft, weil sie nicht mehr zeigt, was sie zeigen sollte. Man nennt das Goodharts Gesetz. Der Denkfehler liegt darin, die Zahl mit der Sache gleichzusetzen und nicht zu fragen, wie sie sich beeinflussen lässt.",
+    "example": "Ein Callcenter wertet Mitarbeiter nach der Zahl kurzer Gespräche aus. Bald werden Anrufe schnell beendet, obwohl die Probleme der Kunden ungelöst bleiben.",
+    "selfCheck": "Welche Zahl bestimmt in meinem Alltag, wie ich beurteilt werde, und was tue ich nur, damit diese Zahl gut aussieht?"
+  },
+  "quiz": [
+    {
+      "question": "Wer ist in der Gormenghast-Saga eine der Hauptfiguren, die im Streben nach Macht Chaos stiftet?",
+      "options": [
+        "Der Küchenjunge Steerpike",
+        "Der Autor Kai Meyer",
+        "Ein Schlossarchivar",
+        "Ein junger Graf von Gormenghast"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laut Zusammenfassung ist der Küchenjunge Steerpike die Hauptfigur, die im Streben nach Macht viel Chaos bringt."
+    },
+    {
+      "question": "Woran scheiterte Marcel Hirscher laut Zusammenfassung am Rennwochenende in Beaver Creek?",
+      "options": [
+        "An vier Zehntelsekunden Rückstand für den zweiten Durchgang",
+        "An einem Torfehler im ersten Lauf",
+        "An einer Verletzung vor dem Start",
+        "An einer Disqualifikation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Er war vier Zehntel zu langsam und verpasste den zweiten Durchgang exakt um diese Differenz."
+    },
+    {
+      "question": "Warum ist die Suneung-Prüfung in Südkorea so folgenreich?",
+      "options": [
+        "Sie ist der Zugang zu einem stark gestuften Universitätssystem",
+        "Sie ersetzt das Schulabschlusszeugnis vollständig",
+        "Sie wird jedes Jahr nur von wenigen Tausend Schülern abgelegt",
+        "Sie ist die einzige Prüfung, in der KI erlaubt ist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Prüfung entscheidet über den Zugang zu Universitäten und damit über spätere Beschäftigung, Einkommen und sozialen Status."
+    },
+    {
+      "question": "Was wuchs beim Handlungsreisenden-Problem laut Text überexponentiell mit jeder zusätzlichen Stadt?",
+      "options": [
+        "Die Zahl möglicher Routen",
+        "Die Größe des Schleimpilzes",
+        "Die Zahl der Zellkerne",
+        "Die Zahl der Futterquellen im Experiment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mit jeder Stadt steigt die Zahl der möglichen Touren überexponentiell, bei 15 Städten sind es über 43 Milliarden."
+    }
+  ]
+}

@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Schleimpilze, Gormenghast und manipulierte Prüfungen",
+    "domains": [
+      "Kunst, Musik & Literatur",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Gormenghast: Mervyn Peakes düstere Fantasy-Saga erschien vor 80 Jahren",
+      "Ski-Weltcup: Hütters Rausch in Beaver Creek, Hirschers Rückkehr mit Rückstand",
+      "South Korea's exam cheating crisis forces a rethink of what tests measure",
+      "Schleimpilze lösen das Handlungsreisenden-Problem ohne Gehirn"
+    ],
+    "thinking": "Goodharts Gesetz: Wenn die Messgröße zum Ziel wird",
+    "urls": [
+      "https://www.derstandard.at/story/3000000353287/die-gormenghast-saga-duester-und-unvergesslich?ref=rss",
+      "https://www.derstandard.at/story/3000000353919/waehrend-huetter-glaenzt-kaempft-hirscher-um-den-anschluss-worueber-der-ski-zirkus-spricht?ref=rss",
+      "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
+      "https://wissenschaft.de/artikel/schleimpilze-loesen-das-handlungsreisenden-problem"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "Schnelltest für Akkus, Schnee und Ewigkeitschemikalien",
     "domains": [
