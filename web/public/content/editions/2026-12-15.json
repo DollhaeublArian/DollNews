@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-15",
+  "title": "Vitamin D und das Klima der Reichen",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Wohin vor der Hitze? Ein Ranking klimasicherer Länder und seine blinden Flecken",
+      "summary": "Das Beratungsunternehmen Global Citizen Solutions hat in seinem Index „Stable Ground“ 50 Länder nach Stabilität und Lebensqualität bewertet. Einbezogen werden unter anderem Mordraten, politische Stabilität, Luftqualität und die Zahl gefährlich heißer Tage, die bis 2050 erwartet werden. Neun der zehn besten Länder liegen in Europa, Island führt mit 90,7 von 100 Punkten vor Norwegen und Finnland. Je weiter ein Land vom Äquator entfernt liegt, desto besser schneidet es ab. Am Ende stehen Nigeria, Indien und Thailand. Der Haken: Island, Norwegen, Finnland, Schweden und Dänemark verkaufen keine Aufenthaltsrechte an Investoren. Neuseeland auf Platz zehn tut das, ab etwa 2,5 Millionen Euro. Die Firma verdient selbst daran, Wohlhabenden Aufenthaltsrechte zu vermitteln, der Index ist daher vor allem ein Leitfaden für eine privilegierte Minderheit. Die größten Klimarisiken tragen andere: Laut UNHCR lösten wetterbedingte Katastrophen in zehn Jahren mehr als 255 Millionen Binnenvertreibungen aus, rund 70.000 Menschen pro Tag.",
+      "whyItMatters": "Das Ranking zeigt, dass Klimafolgen auch eine Frage von Vermögen und Pässen sind, nicht nur von Geografie. Wer die Quelle eines Rankings kennt, versteht besser, wofür es gebaut wurde.",
+      "thinkQuestion": "Wie würde das Ranking aussehen, wenn es von einer Hilfsorganisation statt von einem Beratungsunternehmen für Reiche erstellt worden wäre – und welche Kriterien würden Sie dann anders gewichten?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/15/klimasichere-lander-nur-zehn-weltweit-neun-davon-in-europa"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Schlummernde Herpesviren: Wie das Immunsystem im Mäusehirn Synapsen opfert",
+      "summary": "Herpesviren wie das Cytomegalievirus (CMV) können nach einer Infektion lebenslang im Körper bleiben, auch in Nervenzellen. Dieser Ruhezustand heißt Latenz. Schätzungen zufolge tragen 83 Prozent der Weltbevölkerung Antikörper gegen CMV. Ein Team um Ilija Brizić und Stipan Jonjić in Rijeka untersuchte in Mäusen, wie das Gehirn damit umgeht. Ergebnis: Verbliebene T-Zellen halten die Mikroglia, die Immunzellen des Gehirns, dauerhaft in Alarmbereitschaft. Diese Wachsamkeit hält das Virus in Schach, denn bei weniger Mikroglia wurde es wieder aktiv. Der Preis: Im Hippocampus, einer Gedächtnisregion, nahmen die Mikroglia vermehrt Material von Synapsen auf, die Nervenzellen trugen weniger dendritische Dornen, und die Langzeitpotenzierung war gestört. Die Mäuse brauchten im Labyrinth länger und machten mehr Fehler. Ob das auch beim Menschen so ist, ist offen. Studien am Menschen zeigen bisher uneinheitliche Befunde zum Zusammenhang von CMV-Antikörpern und kognitivem Abbau.",
+      "whyItMatters": "Die Studie zeigt, dass Abwehr selten gratis ist: Die Kontrolle eines Erregers kann Nebenkosten für das Gehirn haben. Sie bleibt aber ein Mausversuch.",
+      "thinkQuestion": "Woran würden Sie erkennen, ob ein Befund aus dem Mausmodell tatsächlich auf Menschen übertragbar ist, und welche Belege würden Sie dafür verlangen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/medizin/infektion-mit-einem-herpesvirus-erschwert-das-lernen/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "en",
+      "headline": "Der induktive Effekt: Wackelt eine Standarderklärung der organischen Chemie?",
+      "summary": "In der Chemie lernt man seit fast einem Jahrhundert den induktiven Effekt. Er erklärt, wie Atome oder Atomgruppen die Verteilung der Elektronen in einem Molekül beeinflussen: Manche Atome ziehen Elektronen stärker an als andere, deshalb werden Elektronen in Bindungen nicht immer gleich geteilt. Daraus leiten Chemiker Eigenschaften wie Säurestärke, Stabilität und Reaktionsfreude ab. Ein australisch-britisches Team um Edwin Johnson von der University of Newcastle hat die Erklärung nun mit moderner Computermodellierung geprüft. Ihr Befund, veröffentlicht im Journal of Chemical Education: In wichtigen Fällen passt das traditionelle Bild nicht zu den aktuellen Belegen. Die Forschenden schlagen eine einfachere, konsistentere Darstellung vor, die auch die Lehre verbessern soll. Wichtig ist: Es geht darum, wie das Konzept erklärt wird, nicht darum, dass Chemie nicht funktioniert. Die Autoren betonen, dass ungenaue Grundlagen sich in fortgeschrittener Forschung als Missverständnisse fortsetzen können.",
+      "whyItMatters": "Selbst Grundlagenwissen aus dem Lehrbuch ist ein Modell, das sich an besseren Werkzeugen messen lassen muss. So korrigiert sich Wissenschaft.",
+      "thinkQuestion": "Welche Erklärungen, die Sie selbst für selbstverständlich halten, stammen aus der Schule – und wann haben Sie zuletzt geprüft, ob sie noch stimmen?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "Vitamin D bei Krebs: Nur wer einen Mangel hat, profitiert",
+      "summary": "Vitamin D bildet die Haut mit Sonnenlicht, es steckt auch in fettreichem Fisch, Eiern und bestimmten Pilzen. Ob Präparate bei Krebs helfen, war umstritten. Beobachtungsstudien verbanden Mangel mit höherer Krebssterblichkeit, doch das kann an Störfaktoren wie chronischen Entzündungen liegen. Große klinische Studien fanden keinen Effekt der Präparate, schlossen aber überwiegend Menschen ein, die ohnehin gut versorgt waren. Ein Team um Youqing Wang vom Deutschen Krebsforschungszentrum wertete nun Daten der UK Biobank neu aus. Nahm man gut versorgte Personen mit auf, zeigte sich kein Nutzen. Bei Menschen mit Mangel dagegen sank die Krebssterblichkeit nach mathematischer Modellierung unter Supplementierung um etwa 13 Prozent. Vorbeugend gegen neue Krebserkrankungen wirkte ein besserer Vitamin-D-Spiegel nicht. Es handelt sich um eine Auswertung von Beobachtungsdaten, nicht um eine eigene Interventionsstudie. Die Forschenden fordern deshalb Untersuchungen, die gezielt Menschen mit Mangel einschließen.",
+      "whyItMatters": "Ein Mittel kann im Durchschnitt wirkungslos wirken und trotzdem für eine Untergruppe hilfreich sein. Das gilt für viele Therapien.",
+      "thinkQuestion": "Wenn eine Studie „keine Wirkung“ meldet: Welche Fragen würden Sie stellen, um herauszufinden, bei wem die Wirkung gesucht wurde?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/wann-vitamin-d-gegen-krebs-hilft"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Durchschnittsfehler: „Im Mittel wirkungslos“ heißt nicht „für niemanden wirksam“",
+    "explanation": "Ein Mittelwert fasst viele Menschen zu einer einzigen Zahl zusammen. Hilft ein Mittel nur einer Untergruppe, verdünnt die große Gruppe ohne Nutzen den Effekt, bis er im Durchschnitt verschwindet. Dann wirkt die Behandlung scheinbar nutzlos, obwohl sie einigen sehr hilft. Das Vitamin-D-Beispiel zeigt es: Nur bei Mangel zeigte sich ein Vorteil. Umgekehrt gilt es auch: Ein positiver Durchschnitt kann einzelne Gruppen verbergen, denen es schadet. Deshalb lohnt der Blick darauf, wer in der Auswertung überhaupt vertreten war.",
+    "example": "Ein neues Lernprogramm bringt im Klassenschnitt keine Verbesserung. Dabei haben die schwächeren Schüler stark profitiert, während die guten sich langweilten und schlechter wurden.",
+    "selfCheck": "Habe ich schon einmal etwas als „bringt nichts“ abgetan, weil ein Durchschnitt oder eine Erfahrung bei mir selbst dagegen sprach, ohne zu fragen, für wen es gedacht war?"
+  },
+  "quiz": [
+    {
+      "question": "Warum ist der Klimaindex „Stable Ground“ nur bedingt ein neutraler Maßstab?",
+      "options": [
+        "Er stammt von einer Firma, die Wohlhabenden bei Aufenthaltsrechten hilft, und ist daher vor allem ein Leitfaden für diese Gruppe",
+        "Er bewertet nur Länder auf der Südhalbkugel",
+        "Er ignoriert Luftverschmutzung vollständig",
+        "Er wurde von den Vereinten Nationen in Auftrag gegeben"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Zusammenfassung nennt, dass die Firma mit der Vermittlung von Aufenthaltsrechten verdient und der Index deshalb ein Leitfaden für eine privilegierte Minderheit ist."
+    },
+    {
+      "question": "Welchen Preis zahlt das Mäusehirn laut der Studie dafür, dass ein ruhendes Herpesvirus unter Kontrolle bleibt?",
+      "options": [
+        "Es bildet mehr Nervenzellen, die das Virus einschließen",
+        "Mikroglia bauen vermehrt Synapsen ab, und die Tiere lernen langsamer",
+        "Die Tiere verlieren ihre Antikörper",
+        "Das Virus wandert in die Muskeln"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dauerhaft aktive Mikroglia nehmen vermehrt Synapsenmaterial auf, die Dornen werden weniger, und die Mäuse schneiden im Labyrinth schlechter ab."
+    },
+    {
+      "question": "Was haben Forschende laut dem Beitrag am induktiven Effekt der Chemie bemängelt?",
+      "options": [
+        "Er sei schlicht nie experimentell bestätigt worden",
+        "Er funktioniere nur bei Metallen",
+        "Er passt in wichtigen Fällen nicht zu aktuellen Belegen aus der Computermodellierung",
+        "Er sei erst vor wenigen Jahren erfunden worden"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die Modellierungen zeigen, dass die fast hundert Jahre alte Erklärung in wichtigen Fällen nicht mehr zu den Befunden passt."
+    },
+    {
+      "question": "Bei wem senkte Vitamin D in der Auswertung der UK-Biobank-Daten die Krebssterblichkeit?",
+      "options": [
+        "Bei allen Krebspatienten gleichermaßen",
+        "Bei gesunden Menschen, als Vorbeugung",
+        "Nur bei Menschen, die bereits gut mit Vitamin D versorgt waren",
+        "Bei Krebspatienten mit Vitamin-D-Mangel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nur bei Mangel zeigte sich ein Vorteil von etwa 13 Prozent, gut Versorgte und die Krebsvorbeugung profitierten nicht."
+    }
+  ]
+}
