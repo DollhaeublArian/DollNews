@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "title": "Venusblitze und Käse unter Hitzestress",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Venusblitze: Warum die Pfeiftöne der Raumsonde keinen Beweis liefern",
+      "summary": "Ob es auf der Venus blitzt, ist seit Jahrzehnten umstritten. Einige Sonden registrierten dort sogenannte Whistler-Wellen, elektromagnetische Plasmawellen mit abfallender Tonhöhe, wie sie auf der Erde typischerweise durch Blitze entstehen. Andere Sonden fanden dergleichen nicht. Ein Team um David Malaspina hat nun Daten der Parker Solar Probe ausgewertet, die zwischen 2018 und 2024 mehrfach an der Venus vorbeiflog. Nur zwei Passagen lieferten brauchbare Daten, die meisten stammen vom Vorbeiflug 2024 in 390 Kilometern Abstand. Die Sonde maß tatsächlich Whistler-Wellen, doch ihre Energie strömte zum Planeten hin statt von ihm weg. Bei irdischen Blitzen läuft sie in die Gegenrichtung. Die Forschenden schließen daraus, dass zumindest einige dieser Wellen im Magnetschweif entstehen, wo sich vom Sonnenwind verbogene Magnetfeldlinien neu verbinden. Das heißt nicht, dass es keine Blitze gibt. Sie lassen sich aber wohl nicht aus dem Orbit nachweisen, sondern müssten direkt in der Atmosphäre gesucht werden.",
+      "whyItMatters": "Der Fall zeigt, wie ein Messsignal mehrere Ursachen haben kann, und er betrifft die Planung künftiger Venusmissionen sowie die Deutung offener Fragen etwa zu Phosphin und Vulkanen.",
+      "thinkQuestion": "Welche anderen Messergebnisse kennst du, bei denen ein vertrautes Signal vorschnell auf die gewohnte Ursache zurückgeführt wurde, und woran hättest du den Irrtum erkennen können?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/gibt-es-blitze-auf-der-venus"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "de",
+      "headline": "Reifenabrieb: Ein Viertel wird vom Wind weit über die Straße hinaus verteilt",
+      "summary": "Bei jeder Fahrt reibt sich Material von den Reifen ab: Ein Pkw hinterlässt etwa 100 Milligramm pro Kilometer, ein einzelner Reifen verliert über seine Lebensdauer rund ein Kilogramm Lauffläche. Für die Schweiz schätzt man 8.800 bis 10.100 Tonnen reines Reifenmaterial pro Jahr. Ein Team der Empa hat ein Jahr lang an sechs Orten gemessen, wie viel davon aus der Luft zu Boden sinkt. Am Straßenrand fielen die Werte am höchsten aus, doch auch an ländlichen Stationen und auf dem Chaumont in rund 1.140 Metern Höhe kam noch Abrieb an. Hochgerechnet gelangen unterhalb von 2.000 Metern jährlich etwa 2.410 Tonnen auf Böden und Gewässer, ein Anteil von 24 bis 27 Prozent. Frühere Rechnungen gingen von einem bis fünf Prozent aus. Rund 60 Prozent davon setzen sich trocken ab, etwa 40 Prozent mit dem Niederschlag. Wie gut sich die wenigen Messorte auf das ganze Land übertragen lassen, können die Forscher nur begrenzt beurteilen.",
+      "whyItMatters": "Schadstoffe bleiben nicht dort, wo sie entstehen: Wer ihre Verbreitung unterschätzt, übersieht Belastungen weit abseits der Quelle.",
+      "thinkQuestion": "Welche Annahme über ‚Nähe zur Quelle‘ steckt hinter vielen Umweltregeln, und was würde sich ändern, wenn sie nur teilweise stimmt?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/geowissen/luft-verteilt-mehr-reifenpartikel-als-angenommen/"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Käse mit Herkunftssiegel: Wenn Hitze die jahrhundertealten Regeln sprengt",
+      "summary": "Camembert, Comté oder Roquefort unterliegen wie Champagner dem EU-Programm für geschützte Ursprungsbezeichnungen. Hersteller müssen strenge, oft über Generationen überlieferte Vorgaben einhalten, etwa zur Herkunft der Milch und zum Anteil regionalen Grases im Futter. In immer heißeren, trockeneren Sommern gelingt das vielen Betrieben kaum noch. Laut der Energy and Climate Intelligence Unit haben europäische Behörden 2026 bereits 94 wetterbedingte Ausnahmen genehmigt, viermal so viele wie im Jahresschnitt der vergangenen zehn Jahre. Roquefort-Schäfer dürfen nun bis zur Hälfte des Futters von außerhalb der Region zukaufen statt eines Viertels. Bei mindestens 166 geschützten Lebensmitteln und Getränken, darunter Comté und Prosecco, haben sich die Vorschriften dauerhaft geändert. In der Schweiz stiegen Temperaturen in Alpkellern auf über 16 Grad, während Käse 12 bis 13 Grad braucht, weshalb manche Käser in Kühlung investieren. Höhere Kosten könnten sich in den Preisen niederschlagen.",
+      "whyItMatters": "Tradition ist an Umweltbedingungen gebunden: Wenn sich das Klima ändert, stellt sich die Frage, was an einem ‚traditionellen‘ Produkt eigentlich geschützt wird.",
+      "thinkQuestion": "Sollten Herkunftsregeln streng bleiben, auch wenn Produzenten daran scheitern, oder sich dem Klima anpassen? Was würde dabei verloren gehen, was gewonnen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/16/klimawandel-verteuert-weihnachtskase-europas-traditionssorten-unter-druck"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "en",
+      "headline": "A Thousand Notable Things: The 1579 bestseller that worked like a social media feed",
+      "summary": "Thomas Lupton's A Thousand Notable Things, first published in 1579, gathered roughly 1,000 short passages in random order: household hacks, sensational stories, recipes and remedies. It belonged to a popular genre called books of secrets, which promised hidden knowledge about nature, from cosmetics and alchemy to brewing and beekeeping. The book saw at least 33 editions and stayed in print until at least 1827. In his preface, Lupton argued that many passages of strangeness and variety beat being fed too long with one food. Not everything worked, and some advice, such as remedies with henbane or mercury, was poisonous, yet much of the material was cutting-edge for its time. Efficacy was not the whole point, since wonder and amusement mattered too. Readers' annotations show what they cared about: surviving copies are marked at passages on ailments such as gout, headaches and toothaches. Critics then feared brain-rotting entertainment and information overload, but Lupton was optimistic: bite-size entries in plain English gave ordinary readers knowledge that otherwise required whole libraries.",
+      "whyItMatters": "Worries about distraction and information overload are far older than the internet, which helps separate what is new about today's media from what is perennial.",
+      "thinkQuestion": "If people in 1579 feared the same things we fear about short-form content, what does that suggest about how reliable such fears are, and what would count as evidence that this time is different?",
+      "source": {
+        "name": "Smithsonian History",
+        "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Wir haben nichts gemessen, also gibt es nichts“",
+    "explanation": "Dass ein Signal fehlt, beweist nicht, dass die Ursache fehlt. Ein Messgerät sieht nur, was in seiner Reichweite liegt, und ein Signal kann mehrere Ursachen haben. Bei den Venusblitzen fanden einige Sonden nichts, andere fanden Wellen, die aber vielleicht gar nicht von Blitzen stammen. Beides lässt offen, ob es Blitze gibt. Aussagekräftig ist ein Nichtfund erst, wenn man weiß, dass die Methode das Gesuchte überhaupt hätte erfassen können.",
+    "example": "Ein Rauchmelder im Flur bleibt still, während im geschlossenen Keller etwas schmort. Der Melder ist in Ordnung, er kann den Keller nur nicht ‚sehen‘.",
+    "selfCheck": "Wenn ich etwas für nicht vorhanden halte: Hätte mein Werkzeug oder meine Quelle es überhaupt bemerken können?"
+  },
+  "quiz": [
+    {
+      "question": "Warum sprechen die Messungen der Parker Solar Probe nicht eindeutig für Blitze auf der Venus?",
+      "options": [
+        "Die Sonde war zu weit entfernt, um Wellen zu messen",
+        "Die Wellen traten nur am Tag auf",
+        "Die Energie der Wellen floss zum Planeten hin statt von ihm weg",
+        "Die Wellen hatten eine steigende statt fallende Frequenz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bei irdischen Blitzen strömt die Energie der Whistler-Wellen nach außen, auf der Venus zeigte sie zum Planeten hin."
+    },
+    {
+      "question": "Welchen Anteil des Reifenabriebs verteilt die Luft laut der neuen Hochrechnung großräumig in der Schweiz?",
+      "options": [
+        "Etwa ein bis fünf Prozent",
+        "Etwa 24 bis 27 Prozent",
+        "Etwa die Hälfte",
+        "Fast alles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die 2.410 Tonnen entsprechen etwa einem Viertel der auf Schweizer Straßen entstehenden Menge, während frühere Schätzungen nur ein bis fünf Prozent annahmen."
+    },
+    {
+      "question": "Was tun Roquefort-Schäfer laut dem Text inzwischen, um die Herkunftsregeln trotz Dürre einzuhalten?",
+      "options": [
+        "Sie stellen ganz auf Kuhmilch um",
+        "Sie reifen den Käse bei 16 Grad",
+        "Sie dürfen bis zur Hälfte des Futters von außerhalb der Region zukaufen",
+        "Sie verzichten auf das PDO-Siegel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Befristete Ausnahmen erlauben den Zukauf von bis zur Hälfte des Futters statt eines Viertels."
+    },
+    {
+      "question": "Wie begründete Thomas Lupton im Vorwort sein Buch aus vielen kurzen Passagen?",
+      "options": [
+        "Viele kurze Passagen seien besser, als zu lange mit einer einzigen Speise gefüttert zu werden",
+        "Lange Bücher seien zu teuer zu drucken",
+        "Kurze Texte seien wissenschaftlich genauer",
+        "Lateinische Texte seien zu schwer zu verkaufen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Er verglich Abwechslung und Fremdartigkeit mit Nahrung, von der man nicht zu lange nur eine Sorte essen sollte."
+    }
+  ]
+}
