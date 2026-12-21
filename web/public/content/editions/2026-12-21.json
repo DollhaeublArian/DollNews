@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "title": "Schwenkflügel, Wow!-Signal und Arktis-Mikroben",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "F-111 Aardvark: Der erste Serienjäger mit Schwenkflügeln",
+      "summary": "Ein Flugzeug, das gleichzeitig langsam landen und doppelt so schnell wie der Schall fliegen soll: Für diesen Zielkonflikt fanden Ingenieure in den 1960er-Jahren eine mechanische Lösung. Bei der F-111 sind die Flügel an Drehlagern befestigt. Bei 16 Grad Pfeilung liefern sie maximalen Auftrieb und erlauben niedrige Start- und Landegeschwindigkeiten, bei 35 Grad eignen sie sich für schnellen Reiseflug, und bei 72,5 Grad ermöglichen sie Mach 2,4. Hintergrund war der Wunsch von Verteidigungsminister McNamara, ein einziges Muster für Air Force und Navy zu beschaffen. Die Navy-Version F-111B blieb allerdings zu schwer und zu schwach motoriert und wurde 1968 abgebrochen. Auch die Air-Force-Variante hatte einen holprigen Start: Im März 1968 gingen bei einem Test über Vietnam innerhalb eines Monats drei von sechs Maschinen durch Funktionsstörungen verloren. Später bewährte sich das Flugzeug, das trotz seines F für Fighter eigentlich ein Bomber war. Über Vietnam flog es mehr als 4000 Einsätze. Die Idee fand Nachahmer, etwa in MiG-23, Tornado und B-1.",
+      "whyItMatters": "Die F-111 zeigt, dass Konstruktion fast immer ein Abwägen widersprüchlicher Anforderungen ist, und dass der Versuch, alles in einem Entwurf zu vereinen, teuer werden kann.",
+      "thinkQuestion": "Wann ist ein Gerät, das zwei Aufgaben zugleich erfüllen soll, klüger als zwei spezialisierte Geräte, und woran würden Sie das erkennen, bevor Milliarden ausgegeben sind?",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/General_Dynamics_F-111"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "en",
+      "headline": "Porticoccus arcticus: A bacterium that eats acetone and takes up CO2",
+      "summary": "In the cold, nutrient-poor waters of the Arctic Ocean, a newly described bacterium appears to combine habits that we usually assign to different kingdoms. Researchers at Concordia University studied Porticoccus arcticus in the Beaufort Sea and found genetic evidence that it uses acetone, a chemical that occurs naturally in seawater, to build carbon dioxide into compounds it needs for growth. The team calls this acetone-mediated inorganic carbon assimilation: like an animal it consumes an organic food, like a plant it fixes CO2. Unlike plants, however, it does not photosynthesize. Genes for light-absorbing proteins called proteorhodopsins suggest it harvests energy from sunlight while taking its carbon from organic matter, a strategy called photoheterotrophy. In some samples the microbe made up as much as 9 percent of detected bacteria. The findings come from genetic analysis, so the metabolism is inferred rather than directly demonstrated. How the bacterium will respond to a warming Arctic is still unclear, and the team plans to look for similar processes in other oceans and in freshwater.",
+      "whyItMatters": "Tiny microbes shape how carbon moves through the oceans, and this find shows that basic textbook categories of how life feeds can hide surprising hybrids.",
+      "thinkQuestion": "The conclusion rests on genes rather than on observed behavior. How much confidence would you place in such a claim, and what evidence would change your mind?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Das Wow!-Signal: Könnte Superradianz in Wasserstoffwolken es erklären?",
+      "summary": "Am 15. August 1977 zeichnete das Big-Ear-Teleskop ein Radiosignal auf, das etwa 30-mal stärker war als das Rauschen und genau auf der Frequenz des Wasserstoffs lag, rund 1.420 Megahertz. Wasserstoffatome senden dort Strahlung mit 21 Zentimetern Wellenlänge aus, deshalb galt die Frequenz als denkbare Wahl für eine außerirdische Botschaft. Das Signal wurde nie wieder gemessen. Forscher haben nun alte Arecibo-Daten durchsucht und in kalten Wasserstoffwolken ähnliche, aber rund 100-mal schwächere Signale gefunden. Sie halten es für möglich, dass ein Strahlungsausbruch, etwa von einem Magnetar, die Atome einer solchen Wolke zu gemeinsamer Abstrahlung bringt. Dieses Dicke-Superradianz genannte Phänomen wäre astronomisch noch nicht bestätigt. Die nötige Kombination aus Ausbruch, Wolke und Blickrichtung wäre selten, was die Einmaligkeit erklären könnte. Eine konkrete Quelle haben die Forscher nicht gefunden, und weder eine Maser-Emission noch einen künstlichen Ursprung schließen sie endgültig aus. Weitere Beobachtungen sollen klären, ob das Wow!-Signal der erste Vertreter einer neuen Klasse von Radioausbrüchen war.",
+      "whyItMatters": "Der Fall zeigt, wie ein rätselhaftes Einzelereignis nach fast 50 Jahren mit bekannter Physik erklärbar werden könnte, und warum natürliche Ursachen bei der Suche nach außerirdischer Intelligenz zuerst ausgeschlossen werden müssen.",
+      "thinkQuestion": "Ein einmaliges Signal lässt sich nicht wiederholen und damit nicht überprüfen. Wie sollte Wissenschaft mit Erklärungen umgehen, die plausibel, aber vielleicht nie beweisbar sind?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/kosmos/seltenes-quantenphaenomen-koennte-das-raetselhafte-wow-signal-erklaeren/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "KI-Spielzeug: Warum zu viel Geduld Kindern schaden könnte",
+      "summary": "KI-Spielzeuge mit Mikrofon, Lautsprecher und Sprachmodell erobern die Kinderzimmer; der Markt wird auf 165 Millionen US-Dollar geschätzt. Der Kinderentwicklungsforscher Robert Hughes von der London School of Hygiene and Tropical Medicine warnt im BMJ. Bekannte Probleme sind Fehlfunktionen, etwa ein Teddy, der sexuell explizite Aussagen machte, und der Datenschutz, denn gehackte Spielzeuge könnten zu Spionen werden. Gefährlicher findet Hughes jedoch Spielzeuge, die genau das tun, was sie sollen. Ein Gegenüber, das nie die Geduld verliert und stets zustimmt, könnte nach seiner Einschätzung das Lernen von Konfliktlösung und Empathie untergraben. Kleinkinder entwickeln zudem erst die Fähigkeit zu verstehen, dass andere Menschen eigene Wünsche und Überzeugungen haben, und ein unendlich nachgiebiges Spielzeug gibt dafür ein unrealistisches Vorbild. Hinzu kommt das Risiko, dass ein Kind eine tiefe Bindung aufbaut und ein Defekt oder eine Abschaltung als plötzliches Verschwinden eines Vertrauten erlebt. Hughes fordert strengere Regeln, etwa Prüfungen auf vorgetäuschte Emotionen. Es handelt sich um die Warnung eines Experten, nicht um Ergebnisse einer Studie.",
+      "whyItMatters": "Wie Kinder Beziehungen, Widerspruch und Geduld lernen, prägt ihr späteres Sozialverhalten, und neue Technik kommt oft schneller auf den Markt, als ihre Wirkung erforscht ist.",
+      "thinkQuestion": "Wo endet nützliche Unterstützung und wo beginnt eine Beziehung, die menschliche Bezugspersonen ersetzt, und wer sollte diese Grenze ziehen: Eltern, Hersteller oder der Staat?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/warum-ki-spielzeuge-kindern-schaden-koennen"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Lückenbüßer-Fehlschluss: Was wir nicht erklären können, muss etwas Besonderes sein",
+    "explanation": "Wenn eine Beobachtung rätselhaft ist, füllen wir die Wissenslücke gern mit der spektakulärsten Erklärung, etwa einer Botschaft von Außerirdischen. Dass uns eine natürliche Erklärung gerade nicht einfällt, ist aber kein Hinweis auf eine außergewöhnliche Ursache, sondern nur ein Hinweis auf unser Wissen. Die Geschichte der Wissenschaft kennt viele Lücken, die später ganz ohne Wunder geschlossen wurden. Gute Praxis ist, offen zu sagen: Wir wissen es noch nicht. Zugleich sollte man zuerst die bekannten, einfachen Ursachen prüfen, bevor man neue annimmt.",
+    "example": "Ihr Auto springt morgens nicht an, und Sie sind sicher, jemand habe es manipuliert, weil Ihnen kein anderer Grund einfällt. Tatsächlich war nur die Batterie bei Kälte zu schwach, was Sie nicht auf dem Schirm hatten.",
+    "selfCheck": "Halte ich diese Erklärung für wahrscheinlich, weil es dafür Belege gibt, oder nur, weil mir keine andere einfällt?"
+  },
+  "quiz": [
+    {
+      "question": "Welchen Vorteil bietet der Schwenkflügel der F-111 bei geringer Pfeilung?",
+      "options": [
+        "Höchste Endgeschwindigkeit von Mach 2,4",
+        "Maximaler Auftrieb und niedrige Start- und Landegeschwindigkeit",
+        "Geringere Radarsichtbarkeit",
+        "Möglichkeit zur Landung auf Wasser"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei 16 Grad Pfeilung liefert der Flügel maximalen Auftrieb, sodass Start und Landung langsamer möglich sind; die höchste Geschwindigkeit erreicht sie mit 72,5 Grad."
+    },
+    {
+      "question": "Wie nimmt Porticoccus arcticus laut den genetischen Hinweisen Kohlendioxid auf?",
+      "options": [
+        "Durch klassische Photosynthese wie eine Alge",
+        "Indem es Seegras zersetzt",
+        "Durch Aufnahme über die Eisoberfläche",
+        "Über Acetonverarbeitung, die CO2 in Verbindungen einbaut"
+      ],
+      "correctIndex": 3,
+      "explanation": "Das Bakterium besitzt Gene für Acetoncarboxylierung, bei der Aceton mit CO2 zu nutzbaren Verbindungen kombiniert wird."
+    },
+    {
+      "question": "Welcher Mechanismus könnte laut den Forschern das einmalige Wow!-Signal erklären?",
+      "options": [
+        "Dicke-Superradianz in einer kalten Wasserstoffwolke",
+        "Ein defekter Satellit in der Nähe",
+        "Reflexion eines irdischen Radiosenders am Mond",
+        "Eine Kollision zweier Planeten"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ein Strahlungsausbruch könnte viele Wasserstoffatome zu gemeinsamer, kurzer und intensiver Abstrahlung bringen, was die Einmaligkeit erklären würde."
+    },
+    {
+      "question": "Was hält Robert Hughes bei KI-Spielzeugen für besonders riskant?",
+      "options": [
+        "Dass sie zu laut sind",
+        "Dass sie zu teuer für Familien sind",
+        "Dass sie grenzenlos geduldig und zustimmend sind und eine tiefe Bindung erzeugen können",
+        "Dass sie Kindern das Lesen verbieten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hughes sieht die größte Gefahr darin, dass ein stets nachgiebiges Spielzeug Empathie und Konfliktlösung untergraben und eine künstliche Bindung erzeugen könnte."
+    }
+  ]
+}
