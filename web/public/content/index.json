@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Wurms Kunst und der Stern von Bethlehem",
+    "domains": [
+      "Kunst, Musik & Literatur",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Erwin Wurm: Wie ein Künstler mit Absurdität Bilder prägt – bis ins Parlament",
+      "Cyberattacks: Why rising vulnerability counts don't prove more attacks",
+      "Évora 2027: Eine Kulturhauptstadt setzt auf „vagar“, die Kunst der Langsamkeit",
+      "Stern von Bethlehem: Warum Simulationen gegen einen echten Himmelskörper sprechen"
+    ],
+    "thinking": "„Mehr gefundene Schwachstellen heißt mehr Angriffe“",
+    "urls": [
+      "https://www.derstandard.at/story/3000000355368/erwin-wurm-schaut-mit-absurditaet-auf-die-welt-und-auf-wolfgang-sobotka?ref=rss",
+      "https://ourworldindata.org/cyberattacks",
+      "https://de.euronews.com/2026/12/22/evora-in-portugal-reisefuhrer-zur-europaischen-kulturhauptstadt-2027",
+      "https://wissenschaft.de/artikel/fakt-oder-mythos-gab-es-den-stern-von-bethlehem"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "Schwenkflügel, Wow!-Signal und Arktis-Mikroben",
     "domains": [

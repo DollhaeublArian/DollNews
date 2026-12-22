@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-22",
+  "title": "Wurms Kunst und der Stern von Bethlehem",
+  "articles": [
+    {
+      "domain": "Kunst, Musik & Literatur",
+      "lang": "de",
+      "headline": "Erwin Wurm: Wie ein Künstler mit Absurdität Bilder prägt – bis ins Parlament",
+      "summary": "Erwin Wurm, 1954 in Bruck an der Mur geboren, gilt laut dem Bericht als aktuell erfolgreichster lebender Künstler Österreichs. Bekannt wurde er durch Werke, die Alltägliches ins Absurde kippen lassen: Sportwagen, die wie aus dem Leim gegangen wirken, oder extrem schmal gequetschte Häuser, die auf die Enge der 1960er- und 1970er-Jahre anspielen. Auch seine Selbstporträts als Essiggurkerl sind im Bildgedächtnis der österreichischen Gegenwartskunst verankert. Besonders prägend ist die Werkserie der „One Minute Sculptures“, die er ab den 1990er-Jahren schuf: Menschen werden mit einfachen Requisiten wie Obst oder Kübeln in ungewöhnliche, doch seltsam naheliegende Situationen gebracht. Die Skulptur entsteht dabei erst durch die Haltung des Menschen und hält nur kurz. Aktuell sorgt Wurm zusätzlich für Aufsehen, weil er ein Porträt des früheren Nationalratspräsidenten Wolfgang Sobotka für das Parlament angefertigt hat, das 30.000 Euro kostete.",
+      "whyItMatters": "Wurms Beispiel zeigt, wie Kunst Gewohntes durch Übertreibung sichtbar macht und warum sie oft mehr über Zeiten und Erwartungen verrät als über ihr Motiv.",
+      "thinkQuestion": "Wann hilft Absurdität, etwas Wahres zu zeigen, und wann verstellt sie eher den Blick darauf?",
+      "source": {
+        "name": "Der Standard Kultur",
+        "url": "https://www.derstandard.at/story/3000000355368/erwin-wurm-schaut-mit-absurditaet-auf-die-welt-und-auf-wolfgang-sobotka?ref=rss"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "en",
+      "headline": "Cyberattacks: Why rising vulnerability counts don't prove more attacks",
+      "summary": "Are cyberattacks becoming more common? Our World in Data says no single source can answer this, because attacks take many forms and many are never reported. The article therefore combines open datasets. The catalog of known software vulnerabilities (CVE) shows a large, rapid rise, partly because companies search harder, often with AI tools. Microsoft, which patches many flaws in its own products, also reports a sharp increase, and says it has not lowered its bar for what needs a fix. Yet only a small share of vulnerabilities is known to be used in attacks. The US list of exploited vulnerabilities has grown since 2025, but far less than the number of disclosed flaws. Flagged malicious software packages rose from over 4,000 in 2024 to over 10,000 in 2026 so far. UK breach reports hit a record 1,371 in the third quarter of 2026, while US health-data breach reports show no big recent rise. The author deliberately excludes security firms' own counts, since these firms sell protection and may have an interest in showing large increases.",
+      "whyItMatters": "Headlines about exploding cyber threats often rest on numbers that measure searching effort, reporting rules or sales interests, not the attacks themselves.",
+      "thinkQuestion": "Which numbers about risks you read regularly could be measuring how hard someone looks rather than how much there is?",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/cyberattacks"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Évora 2027: Eine Kulturhauptstadt setzt auf „vagar“, die Kunst der Langsamkeit",
+      "summary": "Die portugiesische Stadt Évora ist 2027 gemeinsam mit Liepāja an der lettischen Ostseeküste Europäische Kulturhauptstadt. Évora liegt im Süden Portugals und ist die Hauptstadt der Region Alentejo. Die Organisatoren erwarten, dass sich die Besucherzahlen von 600.000 auf 1,2 Millionen verdoppeln. Im Zentrum des Programms steht „vagar“, ein Teil des immateriellen Erbes der Region. Gemeint ist die Idee, dass Dinge so lange dauern sollen, wie sie brauchen, in Aufmerksamkeit für die Umgebung und die Menschen. Spürbar sei das etwa in Gesprächen, die vor Cafés weitergehen, oder in Mittagessen, die spät beginnen und noch später enden. Die Wurzeln der Stadt reichen bis in die Römerzeit zurück, im 15. Jahrhundert war sie Residenz portugiesischer Könige. Ihr historisches Zentrum gehört seit 1986 zum UNESCO-Weltkulturerbe, darunter die Ruinen des Römischen Tempels der Diana und die Kathedrale mit Türmen aus dem 12. Jahrhundert. Der Kulturkalender startet im Februar, am 6. Februar soll eine Kunstinstallation eröffnen.",
+      "whyItMatters": "Das Beispiel zeigt, wie Städte ein lokales Lebensgefühl zum Leitmotiv machen und Tourismus bewusst als Verlangsamung statt als Durchreise denken.",
+      "thinkQuestion": "Kann ein Programm, das Langsamkeit predigt und zugleich doppelt so viele Besucher anlockt, sein eigenes Ideal erfüllen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/22/evora-in-portugal-reisefuhrer-zur-europaischen-kulturhauptstadt-2027"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "de",
+      "headline": "Stern von Bethlehem: Warum Simulationen gegen einen echten Himmelskörper sprechen",
+      "summary": "Nach dem Matthäusevangelium folgten drei Weise einem Stern nach Bethlehem. Astronomen suchen seit Jahrhunderten nach einer Erklärung: einem Kometen, einer Supernova oder einer Planetenkonstellation wie der Dreifach-Konjunktion von Jupiter und Saturn im Jahr 7 vor Christus. Doch Kometen und Sternexplosionen sind meist nur Tage bis Wochen sichtbar, zu kurz für eine lange Reise. Der Physiker Aaron Adair vom MIT prüfte nun, ob ein „vorausziehender“ und dann stehenbleibender Stern überhaupt möglich wäre. Er simulierte 529 Millionen heliozentrische und 28.800 geozentrische Konfigurationen für die Jahre 12 vor bis 1 nach Christus. Kein Himmelskörper zeigte eine passende Bewegung, andere waren zu langsam, zu schnell oder liefen in die falsche Richtung. Zudem nutzte Matthäus griechische Wörter, die in astronomischen Texten nie vorkommen, nur in Erzählungen und Legenden. Adair folgert, der Stern sei ein erzählerisches Mittel gewesen, kein beobachtetes Ereignis.",
+      "whyItMatters": "Die Studie zeigt, wie man eine historische Überlieferung mit Rechenmethoden und Sprachanalyse prüfen kann, ohne ihren literarischen und religiösen Wert zu bestreiten.",
+      "thinkQuestion": "Welche anderen berühmten Erzählungen könnte man ähnlich prüfen, und was würde es bedeuten, wenn sie als Erzählung statt als Bericht gelesen würden?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/fakt-oder-mythos-gab-es-den-stern-von-bethlehem"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Mehr gefundene Schwachstellen heißt mehr Angriffe“",
+    "explanation": "Eine Zahl steigt, und wir schließen sofort, dass auch das zugrunde liegende Problem wächst. Oft misst die Zahl aber, wie intensiv gesucht oder gemeldet wird. Wer mehr nach Schwachstellen sucht, findet mehr davon, ohne dass mehr Angriffe stattfinden. Hinzu kommt, dass Zahlen von Anbietern, die Schutz verkaufen, ein Eigeninteresse tragen können. Seriös wird eine Aussage erst, wenn man fragt, wie gezählt wurde und wer von welchem Ergebnis profitiert.",
+    "example": "Ein neues Radargerät an der Straße verteilt mehr Strafzettel. Das heißt nicht automatisch, dass mehr gerast wird, sondern vielleicht nur, dass mehr gemessen wird.",
+    "selfCheck": "Wenn ich das nächste Mal von einem starken Anstieg lese: Hat sich das Problem vergrößert, oder nur die Art, wie hingesehen und gezählt wird?"
+  },
+  "quiz": [
+    {
+      "question": "Wodurch wurde Erwin Wurm laut Zusammenfassung ab den 1990er-Jahren mit einer Werkserie bekannt?",
+      "options": [
+        "Porträts von Politikern",
+        "One Minute Sculptures mit Menschen und einfachen Requisiten",
+        "Riesige Marmorskulpturen",
+        "Ölgemälde von Landschaften"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die „One Minute Sculptures“ bringen Menschen mit Requisiten wie Obst oder Kübeln in ungewöhnliche Situationen."
+    },
+    {
+      "question": "Warum schließt der Artikel von Our World in Data Zahlen von Sicherheitsfirmen aus?",
+      "options": [
+        "Sie sind zu niedrig",
+        "Die Firmen sind verboten",
+        "Sie verkaufen Schutz und haben ein Interesse an hohen Zahlen, zudem zählen sie oft unklar",
+        "Sie liegen nur für Europa vor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die Firmen verdienen am Schutz vor den Angriffen und erklären oft nicht genau, wie sie zählen."
+    },
+    {
+      "question": "Was bedeutet „vagar“ im Programm von Évora 2027?",
+      "options": [
+        "Dinge sollen so lange dauern, wie sie brauchen, mit Aufmerksamkeit",
+        "Möglichst viele Besucher in kurzer Zeit",
+        "Ein römisches Fest",
+        "Ein Gericht der Region"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vagar steht für Langsamkeit im Sinne von Aufmerksamkeit für Umgebung und Menschen."
+    },
+    {
+      "question": "Was ergaben Aaron Adairs Simulationen zum Stern von Bethlehem?",
+      "options": [
+        "Der Stern war ein Komet",
+        "Es war eine Supernova",
+        "Kein simulierter Himmelskörper zeigte die beschriebene Bewegung",
+        "Jupiter zog tatsächlich voraus"
+      ],
+      "correctIndex": 2,
+      "explanation": "In keiner der simulierten Konfigurationen passte die Bewegung eines Himmelskörpers zur Beschreibung."
+    }
+  ]
+}
