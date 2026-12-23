@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Verfassung auf Papier, Daumen am Körper",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Osmanische Verfassung von 1876: Ein Parlament, das der Sultan wieder schloss",
+      "Henrik Kristoffersen: Wie ein Skistar nach dem Materialwechsel gegen seine Krise kämpft",
+      "Kaliningrad: How an isolated exclave became a military outpost, and why Putin's buildup plans are doubtful",
+      "Dritter Daumen: Wie schnell das Gehirn eine Roboter-Gliedmaße ins Körperbild einbaut"
+    ],
+    "thinking": "„Wo eine Verfassung steht, sind die Rechte geschützt“",
+    "urls": [
+      "https://de.wikipedia.org/wiki/Osmanische_Verfassung",
+      "https://www.sportschau.de/wintersport/ski-alpin/hoffen-auf-ketchup-effekt-kristoffersen-in-der-krise,ski-alpin-henrik-kristoffersen-krise-ketchup-effekt-100.html",
+      "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
+      "https://wissenschaft.de/artikel/wie-unser-gehirn-mit-einem-dritten-daumen-umgeht"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "Wurms Kunst und der Stern von Bethlehem",
     "domains": [

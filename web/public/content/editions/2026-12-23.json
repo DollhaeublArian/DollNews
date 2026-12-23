@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "title": "Verfassung auf Papier, Daumen am Körper",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Osmanische Verfassung von 1876: Ein Parlament, das der Sultan wieder schloss",
+      "summary": "Am 23. Dezember 1876 trat im Osmanischen Reich die erste schriftlich fixierte Verfassung in Kraft. Sie führte ein Zweikammernparlament ein und öffnete den Weg zur konstitutionellen Monarchie. Der Sultan verzichtete dabei freiwillig auf die alleinige Ausübung gewisser Rechte, behielt aber die Gesetzgebung in der Hand und dank Artikel 113 ein unbeschränktes Verbannungsrecht über seine Untertanen. Vorausgegangen waren Reformedikte von 1839 und 1856, die allen Religionsgemeinschaften Schutz und mehr Gleichstellung versprachen. Den Anstoß gab 1876 der Druck von Aufständen auf dem Balkan und von Großmächten: Der Reformer Midhat Pascha wollte eine Verfassung verkünden, bevor Europa sich einmischte. Abdülhamid II. bestieg den Thron mit dem Versprechen, sie anzunehmen. Schon im Februar 1878 schloss er das Parlament und herrschte über dreißig Jahre als absoluter Monarch, obwohl die Verfassung formell weiter galt. Erst 1908 wurde das Parlament erzwungenermaßen wieder einberufen. Zwischen 1921 und 1923 wurde der Text schrittweise außer Kraft gesetzt.",
+      "whyItMatters": "Der Fall zeigt, dass ein Verfassungstext allein noch keine Machtbegrenzung bedeutet: Entscheidend ist, wer ihn tatsächlich durchsetzen kann.",
+      "thinkQuestion": "Woran würden Sie bei einem heutigen Staat erkennen, ob seine Verfassung wirklich gilt oder nur auf dem Papier existiert?",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Osmanische_Verfassung"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Henrik Kristoffersen: Wie ein Skistar nach dem Materialwechsel gegen seine Krise kämpft",
+      "summary": "Der Norweger Henrik Kristoffersen gehört seit zwölf Jahren zur Weltspitze und beendete in dieser Zeit nie eine Saison schlechter als auf Rang sechs im Slalom-Weltcup. In diesem Winter steht er dagegen im Slalom auf Rang zwölf, im Riesenslalom auf Rang 16 und im Gesamtweltcup auf Rang zehn. Der Grund: Er hat erstmals in seiner Karriere den Ausrüster gewechselt und muss sich auf neue Skier, Schuhe und Bindung gleichzeitig einstellen. Er selbst sieht aber nicht nur das Material als Ursache. Er mache die falschen Dinge an den falschen Stellen und habe Probleme mit dem Timing im Schwung. Es fehle an Selbstvertrauen und Leichtigkeit, die laut dem Text vor allem mit guten Resultaten zurückkehren. Beim Nachtslalom in Alta Badia wurde er Vierter, nur 0,08 Sekunden hinter dem Podium. Er hofft auf einen „Ketchup-Effekt“: Löst sich die Blockade, kommt alles auf einmal. Sein Ziel bleibt, mit zwei weiteren Siegen die 36 Weltcupsiege von Aksel Lund Svindal einzustellen.",
+      "whyItMatters": "Der Fall zeigt, wie eng Technik, Ausrüstung und Selbstvertrauen im Spitzensport zusammenhängen und wie schwer sich Ursachen einer Formkrise trennen lassen.",
+      "thinkQuestion": "Wie würden Sie herausfinden, ob eine Formkrise eher am Material oder eher am Kopf liegt, und welche Beobachtung würde Sie vom Gegenteil überzeugen?",
+      "source": {
+        "name": "sportschau",
+        "url": "https://www.sportschau.de/wintersport/ski-alpin/hoffen-auf-ketchup-effekt-kristoffersen-in-der-krise,ski-alpin-henrik-kristoffersen-krise-ketchup-effekt-100.html"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "Kaliningrad: How an isolated exclave became a military outpost, and why Putin's buildup plans are doubtful",
+      "summary": "Kaliningrad is a Russian exclave on the Baltic Sea, sandwiched between Poland and Lithuania. Soviet forces captured it from Germany at the end of the Second World War, and from 1952 it hosted the Soviet Baltic Fleet, thanks to one of the few year-round ice-free ports on the Baltic. After the Soviet Union collapsed in 1991, the territory was cut off from trade links with mainland Russia and fell into a recession that lasted until 1999. Organised crime flourished. When Poland and Lithuania joined the EU in 2004, travel to and from the exclave suddenly meant crossing EU territory, which worsened relations with Brussels. After the annexation of Crimea in 2014, Moscow stationed Iskander missiles there, permanently since 2018. In December, Putin announced a stronger military presence, and Ukrainian intelligence spoke of 40,000 troops. The author doubts this: the war in Ukraine has drained Russian forces, including the corps responsible for Kaliningrad, and sanctions made supplies by sea more expensive. Rail transit from Lithuania fell by more than half between 2021 and 2024.",
+      "whyItMatters": "Kaliningrad shows how geography and trade dependence can turn a small territory into a lasting source of tension, and why threats must be weighed against actual capacity.",
+      "thinkQuestion": "When a leader announces a military buildup, which evidence would you look for to tell real capability from rhetoric meant to signal strength?",
+      "source": {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Dritter Daumen: Wie schnell das Gehirn eine Roboter-Gliedmaße ins Körperbild einbaut",
+      "summary": "Im Gehirn gibt es eine neuronale Karte des Körpers, in der Gruppen von Nervenzellen für Sinneseindrücke und Bewegung bestimmter Körperteile zuständig sind. Wie flexibel diese Karte ist, interessiert die Medizin, etwa bei Prothesen, aber auch die Entwicklung von Virtual und Augmented Reality. Ein Team der University of Cambridge um Lucy Dowdall schnallte über 100 Freiwilligen einen 3D-gedruckten Roboterdaumen an die Handkante der dominanten Hand. Gesteuert wurde er über Drucksensoren unter den großen Zehen. Der Daumen hatte keine eigenen Berührungssensoren, Rückmeldung gab es nur indirekt über die Haut an der Handkante. Trotzdem konnten die Teilnehmenden binnen Minuten mit verbundenen Augen Materialien unterscheiden und Gegenstände greifen. Nach einer Woche Training ähnelte die neuronale Darstellung des Zusatzfingers der der eigenen Finger. Laut Tamar Makin entsteht dabei keine neue Repräsentation im somatosensorischen Kortex, sondern die Verknüpfung der Informationen von Daumen und Fingern wird enger. Eine Kontrollgruppe, die Klavier lernte, zeigte dieses Muster nicht für einen künstlichen Finger. Die Probanden erlebten den Daumen zunehmend als Teil ihres Körpers.",
+      "whyItMatters": "Die Studie legt nahe, dass das Gehirn erstaunlich schnell auf neue Körperteile reagiert, was fühlende Prothesen und Hirn-Computer-Schnittstellen verbessern könnte.",
+      "thinkQuestion": "Wo würden Sie die Grenze ziehen zwischen einem Werkzeug, das wir benutzen, und einem Körperteil, das wir als unser eigenes empfinden?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/wie-unser-gehirn-mit-einem-dritten-daumen-umgeht"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Wo eine Verfassung steht, sind die Rechte geschützt“",
+    "explanation": "Ein Text schützt niemanden von allein. Entscheidend ist, ob es Institutionen gibt, die ihn gegen die Mächtigen durchsetzen können, und ob diese Mächtigen sich daran halten müssen. Im Osmanischen Reich blieb die Verfassung nach der Schließung des Parlaments formell in Kraft, während der Sultan allein regierte. Auch ein Artikel wie das unbeschränkte Verbannungsrecht kann den Rest des Textes aushöhlen. Wer prüfen will, ob eine Behauptung über Rechte stimmt, sollte deshalb fragen: Wer kann sie einklagen, und was passiert, wenn sie verletzt werden?",
+    "example": "Ein Verein hat in seiner Satzung stehen, dass alle Mitglieder mitentscheiden dürfen. Doch Versammlungen werden nie einberufen, und der Vorstand entscheidet allein. Die Satzung ist vorhanden, wirksam ist sie nicht.",
+    "selfCheck": "Wenn mir jemand versichert, etwas sei „gesetzlich garantiert“: Habe ich geprüft, wer es durchsetzt, oder verlasse ich mich allein auf das Wort „garantiert“?"
+  },
+  "quiz": [
+    {
+      "question": "Was behielt der Sultan laut der Osmanischen Verfassung von 1876 weiterhin in der Hand?",
+      "options": [
+        "Die Gesetzgebung und ein unbeschränktes Verbannungsrecht",
+        "Nur das Recht, den Großwesir zu ernennen",
+        "Ausschließlich die Leitung der Armee",
+        "Nichts, er wurde zur reinen Symbolfigur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Sultan gab nur gewisse Rechte freiwillig auf, bestimmte aber weiter über die Gesetzgebung und konnte nach Artikel 113 Untertanen verbannen."
+    },
+    {
+      "question": "Welchen Grund nennt Henrik Kristoffersen neben dem Material für seine Krise?",
+      "options": [
+        "Eine schwere Verletzung",
+        "Probleme mit dem Timing im Schwung und fehlendes Selbstvertrauen",
+        "Zu wenig Schnee auf den Pisten",
+        "Ein Streit mit dem Verband"
+      ],
+      "correctIndex": 1,
+      "explanation": "Er sagt selbst, er habe Timing-Probleme im Schwung, und es fehle an Selbstvertrauen und Leichtigkeit."
+    },
+    {
+      "question": "Warum zweifelt die Autorin daran, dass Russland Kaliningrad bald stark aufrüsten kann?",
+      "options": [
+        "Weil Kaliningrad keinen Hafen hat",
+        "Weil Polen die Aufrüstung verboten hat",
+        "Weil der Krieg in der Ukraine Kräfte bindet und die Versorgung teurer geworden ist",
+        "Weil die Bevölkerung dagegen protestiert"
+      ],
+      "correctIndex": 2,
+      "explanation": "Truppen wurden in die Ukraine verlegt, und durch Sanktionen ist die Versorgung auf dem Seeweg aufwendiger geworden."
+    },
+    {
+      "question": "Was geschah laut der Studie im Gehirn nach einer Woche mit dem dritten Daumen?",
+      "options": [
+        "Der Kortex bildete eine komplett neue Körperkarte",
+        "Die Teilnehmenden verloren Gefühl in der Hand",
+        "Es veränderte sich nichts messbar",
+        "Die neuronale Darstellung des Daumens ähnelte der der eigenen Finger"
+      ],
+      "correctIndex": 3,
+      "explanation": "Die Informationen von Zusatzdaumen und Fingern wurden enger verknüpft, ohne dass eine neue Repräsentation im Kortex entstand."
+    }
+  ]
+}
