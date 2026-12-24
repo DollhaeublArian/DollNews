@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "title": "Staubfluchten und ansteckender Krebs",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Staub auf Fluchtkurs: Wie Kollisionen nahe der Sonne Körner aus dem Sonnensystem treiben",
+      "summary": "Licht übt Druck aus: Jedes Lichtteilchen, das ein Staubkorn trifft, gibt ihm einen winzigen Schubs. Zerbricht ein Korn, haben die Splitter zusammen mehr Oberfläche und fangen im Verhältnis zu ihrer Masse mehr Licht ein. Bei manchen reicht der Strahlungsdruck, um sie aus ihrer Bahn zu lösen und bis in den interstellaren Raum zu treiben. Solche Teilchen heißen Beta-Meteoroiden. Unklar war, ob sie als Bruchstücke von Kollisionen entstehen oder ob die Sonnenhitze Körner schrumpfen lässt. Ein japanisches Team schickte dafür den Kleinsatelliten ASTERISC mit einer 25 Mikrometer dünnen Folie in die Erdumlaufbahn. Sensoren erfassten Schwingungen, die auftreffende Körner auslösten. Von 214 Signalen blieben nach Aussortieren von Störungen sechs Treffer übrig. Ihr Impuls war größer, als es für durch Hitze geschrumpfte Körner zu erwarten wäre. Das spricht für Bruchstücke von Kollisionen. Die Werte sind allerdings unsicher, weil die Folie im Labor nur bis zu einem Teil dieses Bereichs getestet wurde.",
+      "whyItMatters": "Staub ist der Rohstoff, aus dem Planeten entstehen, und sein Weg zeigt, wie das Sonnensystem Material mit dem Rest der Galaxie austauscht.",
+      "thinkQuestion": "Nur sechs von 214 Signalen wurden zu Treffern: Wie sicher darf man aus so wenigen Messpunkten auf einen Entstehungsmechanismus schließen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen/"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Zitronenwaldsänger: Warum betrogene Männchen bei Nachbarn spionieren und Weibchen eher nicht",
+      "summary": "Wer im nächsten Frühjahr einen Brutplatz braucht, kann sich schon während der Brut bei den Nachbarn umsehen. Das kostet Zeit und Energie und riskiert Streit mit den Revierinhabern. Ein Münchner Team beobachtete von 2019 bis 2022 Zitronenwaldsänger, kleine Singvögel aus dem Osten der USA, die in Nistkästen brüten. Funkchips an den Beinringen verrieten, wer welchen Kasten besuchte: Bei 227 Brutversuchen kamen über 2.500 Besuche an fremden Kästen zusammen. DNA-Analysen zeigten, dass in 28 von 156 untersuchten Bruten mindestens ein Küken einen anderen Vater hatte. Gerade dann besuchten die Männchen eher fremde Kästen, die Weibchen dagegen seltener. Ob Männchen den Seitensprung wirklich erkennen, ist unklar, ebenso, wonach sie bei den Nachbarn schauen. Weibchen, die mehr fremde Kästen erkundet hatten, kehrten im Folgejahr seltener ins Gebiet zurück. Bei Männchen war es umgekehrt.",
+      "whyItMatters": "Tiere sammeln Informationen über ihre Umgebung, um künftige Entscheidungen zu treffen; das hilft zu erklären, warum sie Brutplätze treu bleiben oder wechseln.",
+      "thinkQuestion": "Die Forscher sehen nur, wer wann wo auftaucht, nicht warum: Welche anderen Erklärungen wären für das Verhalten der Männchen denkbar?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/biowissen/betrogene-maennliche-zitronenwaldsaenger-spionieren-haeufiger-bei-nachbarn/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Elektrische Aufladung von Quarzglas: Dünne Kohlenstoffschicht bestimmt, welches Korn positiv wird",
+      "summary": "Wer einen Luftballon an den Haaren reibt, lädt ihn auf. Doch auch zwei Körner aus demselben Material können beim Zusammenstoßen Ladung austauschen, in Vulkanaschewolken so stark, dass Blitze zucken. Was entscheidet, welches Korn positiv wird? Forschende am Institute of Science and Technology Austria ließen eine Quarzglaskugel von nur einem halben Millimeter Größe, von Schallwellen in der Schwebe gehalten, immer wieder auf eine Platte fallen. Innerhalb eines Paares blieb das Vorzeichen gleich, auch wenn die Kugel sich drehte. Das widersprach dem Modell zufällig verteilter Flecken. Erhitzten sie nur einen Partner, kehrte sich das Vorzeichen um, obwohl dort sogar mehr Wasser haftete. Die Ursache war eine natürliche Schicht aus Kohlenstoffverbindungen aus der Umgebung, die durch Hitze verschwand und sich über etwa zehn Stunden zur Hälfte zurückbildete. Waren beide Oberflächen fast frei davon, tauschten sie kaum noch Ladung aus.",
+      "whyItMatters": "Selbst scheinbar sauberes Material trägt unsichtbare Spuren seiner Umgebung, und sie steuern Effekte, die wir seit der Antike kennen.",
+      "thinkQuestion": "Das Team verdächtigte lange das Wasser und lag damit falsch: Woran erkennt man rechtzeitig, dass eine plausible Erklärung in die Irre führt?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "en",
+      "headline": "Contagious cancer in catfish: tumour cells that spread like parasites",
+      "summary": "Since 2012, anglers noticed brown bullhead catfish in Lake Memphremagog, on the Vermont–Quebec border, with raised black lesions; by 2014 nearly a third of the fish were affected. Researchers first suspected a virus or pollution, but the lesions turned out to be melanoma. Whole-genome sequencing then showed something odd: tumours from different fish were genetically more similar to each other than to the fish carrying them. That is the hallmark of a clonally transmissible cancer, where living tumour cells pass from one animal to another instead of arising anew in each. It is only the fourth known type in animals and the first in a fish. The others occur in Tasmanian devils, dogs, and clams, mussels and other bivalves. How the cells travel is not yet known. Crowded spawning, contact with lake sediment, and weakened immune defences from pollutants or hormones are being studied. The effect on the population is unclear. The team stresses there is no known risk to humans.",
+      "whyItMatters": "It shows that cancer is not always a purely individual disease, and that contagious forms may be more common in nature than assumed.",
+      "thinkQuestion": "If a cancer can behave like a parasite, which of our usual ideas about disease and its causes would you want to re-examine?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Krebs ist nicht ansteckend“",
+    "explanation": "Im Alltag stimmt der Satz: Krebs entsteht meist in einem Körper aus dessen eigenen Zellen. Als Naturgesetz taugt er aber nicht. Bei Tasmanischen Teufeln, Hunden und Muscheln sind ansteckende Krebsformen bekannt, und nun kam der Wels dazu. Dort wandern lebende Tumorzellen von Tier zu Tier, erkennbar daran, dass die Tumoren einander genetisch ähnlicher sind als ihren Wirten. Die Behauptung gilt also nur für den Normalfall. Für Menschen wird die Entwarnung der Forscher so begründet, dass die Zellen in anderen Arten nicht überleben können.",
+    "example": "Ein Freund sagt: „Ein Hund kann doch nichts haben, was sich verbreitet, Krebs steckt nie an.“ Das klingt nach Allgemeinwissen, doch beim Hund gibt es eine ansteckende Tumorform.",
+    "selfCheck": "Wann habe ich zuletzt eine „Immer“- oder „Nie“-Aussage übernommen, ohne nach Ausnahmen zu fragen?"
+  },
+  "quiz": [
+    {
+      "question": "Woran erkannten die Forscher des Satelliten ASTERISC, dass die Staubteilchen wohl Bruchstücke von Kollisionen waren?",
+      "options": [
+        "Sie flogen alle aus der gleichen Richtung ein",
+        "Ihr Impuls beim Aufprall war größer als für durch Hitze geschrumpfte Körner",
+        "Sie waren deutlich größer als erwartet",
+        "Sie bestanden aus anderem Material"
+      ],
+      "correctIndex": 1,
+      "explanation": "Der gemessene Impuls lag über dem Wert, den ein durch Sonnenhitze geschrumpftes Korn erreichen würde."
+    },
+    {
+      "question": "Wann stieg bei Zitronenwaldsängern die Wahrscheinlichkeit, dass ein Männchen fremde Nistkästen besuchte?",
+      "options": [
+        "Wenn mindestens ein Küken einen anderen Vater hatte",
+        "Wenn alle Küken früh ausflogen",
+        "Wenn das Weibchen fremde Kästen besuchte",
+        "Wenn es im Vorjahr nicht gebrütet hatte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei Bruten mit mindestens einem fremden Küken besuchten Männchen eher fremde Nistkästen, Weibchen seltener."
+    },
+    {
+      "question": "Was bestimmte laut den Experimenten, welches Quarzglaskorn sich positiv auflädt?",
+      "options": [
+        "Die Größe der Körner",
+        "Die Drehung der Kugel beim Aufprall",
+        "Die Wassermenge auf der Oberfläche",
+        "Eine dünne Schicht aus Kohlenstoffverbindungen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nach Hitzebehandlung fehlte diese Schicht, das Vorzeichen kehrte sich um, und ohne sie fast kein Ladungsaustausch."
+    },
+    {
+      "question": "Woran erkennt man eine klonal übertragbare Krebsform wie bei den Welsen?",
+      "options": [
+        "Die Fische tragen ein Virus in sich",
+        "Die Tumoren sind sich genetisch ähnlicher als ihren Wirten",
+        "Alle Tumoren liegen an der gleichen Körperstelle",
+        "Die Fische leben im selben See"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tumoren verschiedener Fische teilten Hunderttausende genetische Varianten, die den Wirtsfischen fehlten."
+    }
+  ]
+}

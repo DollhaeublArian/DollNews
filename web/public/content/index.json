@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Staubfluchten und ansteckender Krebs",
+    "domains": [
+      "Weltraum",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "Staub auf Fluchtkurs: Wie Kollisionen nahe der Sonne Körner aus dem Sonnensystem treiben",
+      "Zitronenwaldsänger: Warum betrogene Männchen bei Nachbarn spionieren und Weibchen eher nicht",
+      "Elektrische Aufladung von Quarzglas: Dünne Kohlenstoffschicht bestimmt, welches Korn positiv wird",
+      "Contagious cancer in catfish: tumour cells that spread like parasites"
+    ],
+    "thinking": "„Krebs ist nicht ansteckend“",
+    "urls": [
+      "https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen/",
+      "https://www.scinexx.de/news/biowissen/betrogene-maennliche-zitronenwaldsaenger-spionieren-haeufiger-bei-nachbarn/",
+      "https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt/",
+      "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "Verfassung auf Papier, Daumen am Körper",
     "domains": [
