@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Zweite Erde und Krippentiere",
+    "domains": [
+      "Technik",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Habitable Worlds Observatory: Warum ein Teleskop auf Billionstel Meter genau sein muss",
+      "Peak population: 64 countries are already shrinking, and more will follow",
+      "Biber zu Weihnachten: Wie Fastenregeln Polens Festtafel prägten",
+      "Ochs und Esel an der Krippe: Woher die Tiere kommen, die in der Bibel fehlen"
+    ],
+    "thinking": "Der Traditionsfehlschluss: Es ist alt, also richtig",
+    "urls": [
+      "https://www.scinexx.de/news/kosmos/nasa-will-mit-extrem-stabilen-teleskopspiegeln-nach-einer-zweiten-erde-suchen/",
+      "https://ourworldindata.org/top-of-the-charts-2026",
+      "https://de.euronews.com/2026/12/24/biber-weihnachtstisch-polen-einstige-fasten-tradition",
+      "https://wissenschaft.de/artikel/weihnachten-woher-kommen-ochs-und-esel"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "Staubfluchten und ansteckender Krebs",
     "domains": [
