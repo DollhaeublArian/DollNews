@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-27",
+  "title": "Keltisches Eisen und rasende Asteroiden",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Über eine Tonne Eisen in der Donau: Was ein Fund in Oberösterreich über den keltischen Fernhandel verrät",
+      "summary": "Im Frühjahr 2019 stießen Arbeiter beim Kiesabbau in Deinham bei Hartkirchen an der Donau auf stark verrostete, beidseitig spitz zulaufende Eisenobjekte. Sie hätten leicht als Schrott enden können. Tatsächlich handelt es sich um den größten bekannten Fund eisenzeitlicher Eisenbarren in Europa: mindestens 500 Barren, zusammen mehr als eine Tonne schwer, 193 davon vollständig erhalten. Rechnerisch ließen sich daraus rund 500 Schwerter fertigen. Die Forscher Peter Trebsche und Marion Berranger halten es für möglich, dass im 3. oder 2. Jahrhundert vor Christus ein Transportschiff auf der Donau unterging. Ein Wrack wurde bislang nicht nachgewiesen, die Ballung der Barren in einem früheren Flussarm spricht aber für einen Verlust der Ladung. Das Eisen könnte aus dem Raum um das keltische Zentrum Manching stammen; das ist eine Vermutung, die weitere Untersuchungen prüfen sollen. Der Fund zeigt, dass die Kelten nicht nur Krieger waren, sondern Metallproduzenten und Händler. Über Flüsse wie Rhein, Rhône und Donau liefen Handelsrouten vom Baltikum bis zum Mittelmeer.",
+      "whyItMatters": "Der Fund korrigiert das Bild der Kelten als bloße Krieger und zeigt, wie früh Rohstoffe in großen Mengen über weite Strecken gehandelt worden sein könnten.",
+      "thinkQuestion": "Aus einem Fund schließen die Forscher auf ein Schiffsunglück, obwohl kein Wrack gefunden wurde. Welche anderen Erklärungen wären denkbar, und was würde dich überzeugen?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/26/versunkener-schatz-kelten-donau"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "de",
+      "headline": "Alter statt Rang: Wovon der Paarungserfolg bei Guinea-Pavianen abhängt",
+      "summary": "Bei vielen Tierarten zeugen wenige ranghohe Männchen den Großteil des Nachwuchses, und viele Theorien zum Fortpflanzungserfolg beruhen darauf. Guinea-Paviane im Senegal sind jedoch anders: Die Männchen gehen meist friedlich miteinander um, ein Männchen bildet mit einem oder mehreren Weibchen eine kleine Einheit, mehrere Einheiten bilden eine größere Gruppe. Ein Team um Federica Dal Pesco wertete Beobachtungen von 2014 bis 2022 und Genetik aus Kotproben aus. Bei 64 von 69 Jungtieren war der feste Partner der Mutter auch der Vater, also bei rund 93 Prozent. In den größeren Gruppen zeugten die erfolgreichsten Männchen 23 bis 40 Prozent der untersuchten Jungtiere, deutlich weniger als bei manchen Arten mit strenger Rangordnung. Die größten Einheiten mit vier bis sechs Weibchen führten Männchen mittleren Ranges, manche der ranghöchsten hatten nur eine Partnerin oder keine. Viel deutlicher wirkte die Lebensphase: Junge und alte Männchen lebten mit wenigen oder gar keinen Weibchen. Weitere Studien sollen klären, ob Freundlichkeit, Toleranz oder Fitness eine Rolle spielen.",
+      "whyItMatters": "Die Studie zeigt, dass gängige Theorien, die an konkurrenzbetonten Arten entwickelt wurden, nicht automatisch für friedlichere Gesellschaften gelten.",
+      "thinkQuestion": "Wir neigen dazu, Erfolg mit Stärke oder Status zu erklären. Wo in deinem Umfeld könnte stattdessen etwas ganz anderes entscheiden, etwa die Lebensphase?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/biowissen/alter-oder-rang-was-entscheidet-bei-guinea-pavianen-ueber-den-paarungserfolg/"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "en",
+      "headline": "Asteroids spinning too fast to exist: what Rubin's 66 superfast rotators reveal",
+      "summary": "For decades astronomers have followed a rule of thumb: an asteroid that spins faster than once every 2.2 hours must be small, no more than about 150 to 200 meters across, because larger ones would be torn apart. Most big asteroids are thought to be rubble piles, loose rocks held together only by gravity, as the DART mission's target Dimorphos was. Then early images from the Vera C. Rubin Observatory revealed 66 asteroids that break this barrier, almost all larger than 150 meters. Two are at least 2 kilometers across and rotate once every five minutes or so; one of them, 2.5 kilometers wide, turns every 4.18 minutes. Such bodies must be unusually strong. The researchers suggest they could be shards of the interiors of large early asteroids, similar to Vesta, which has a crust, mantle and core. This matters for planetary defense: a rubble pile throws off material when hit, boosting the deflection, while a solid body would give less push. Most asteroids are still believed to be rubble piles, though solid ones seem more common than assumed.",
+      "whyItMatters": "Knowing what an asteroid is made of decides how it could be deflected, and the find hints at how asteroids and planets formed.",
+      "thinkQuestion": "A rule that held for decades was broken by a better instrument. Which of your own firm beliefs might rest mainly on the limits of what you have been able to observe so far?",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "Blaue Augen im Polarwinter: Wie Rentiere mit UV-Sicht Flechten finden",
+      "summary": "Rentiere überstehen auch die kältesten Winter, weil sie sich vor allem von Rentierflechte ernähren. Das Problem: Die Flechte ist fast so weiß wie der Schnee und damit praktisch unsichtbar. Rentiere sind die einzigen bekannten Säugetiere, die ihre Augenfarbe jahreszeitlich wechseln: Das Tapetum, eine lichtverstärkende Membran hinter der Netzhaut, ist im Sommer golden und im Winter blau. Das verstärkt wahrscheinlich das schwache Licht des Polarwinters, lässt aber auch bis zu 60 Prozent des ultravioletten Lichts bis zu den Sinneszellen der Netzhaut durch. Schnee reflektiert UV und erscheint den Tieren hell, Flechten absorbieren UV und wirken dunkel. Forschende um Nathaniel Dominy bildeten diese Sicht mit Filtern und Sensoren nach und erkannten die Flechten problemlos als dunkle Flecken. Der Preis ist ein Risiko: Zu viel UV-Licht schadet den Augen langfristig und kann blind machen. Die Forschenden vermuten, dass die Tiere über die Nahrung natürlichen UV-Schutz aufnehmen, etwa Antioxidantien aus der Flechte und Vitamin C aus Weidenknospen und Zwergbirken.",
+      "whyItMatters": "Das Beispiel zeigt, wie eng ein Vorteil der Sinnesorgane mit einem gesundheitlichen Risiko verknüpft sein kann und wie die Ernährung dieses Risiko abfedern kann.",
+      "thinkQuestion": "Dieselbe Eigenschaft nützt den Rentieren und gefährdet ihre Augen. Welche Vorteile in deinem Leben haben einen versteckten Preis, den du selten bedenkst?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/wie-rentier-rudolph-sein-futter-findet"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Stimmt das wirklich?",
+    "title": "„Die Ausnahme bestätigt die Regel“",
+    "explanation": "Der Satz klingt, als würde ein Gegenbeispiel eine Regel stärken. Logisch ist das nicht: Eine einzige verlässliche Ausnahme zeigt, dass die Regel in dieser Form nicht allgemein gilt. Ursprünglich meinte die lateinische Wendung etwas anderes: Wenn eine Ausnahme ausdrücklich genannt wird, etwa „Parken verboten, außer sonntags“, dann folgt daraus, dass die Regel sonst gilt. Als Freibrief, Gegenbeispiele wegzuwischen, taugt sie nicht. Die Asteroiden-Geschichte zeigt es: Dutzende schnelle Rotatoren zwingen dazu, die Theorie über den Aufbau von Asteroiden zu überprüfen.",
+    "example": "Jemand sagt: „Bei uns in der Familie wird niemand krank vom Kälteeinbruch.“ Ein Cousin erkrankt. Die Antwort „Das ist die Ausnahme, die die Regel bestätigt“ rettet die Behauptung nur scheinbar.",
+    "selfCheck": "Wann habe ich zuletzt ein Gegenbeispiel zu einer meiner Überzeugungen als bloße Ausnahme abgetan, statt zu fragen, ob die Überzeugung zu grob ist?"
+  },
+  "quiz": [
+    {
+      "question": "Was fanden Arbeiter 2019 beim Kiesabbau in Deinham an der Donau?",
+      "options": [
+        "Mehr als 500 Eisenbarren mit über einer Tonne Gesamtgewicht",
+        "Einen goldenen Münzschatz der Kelten",
+        "Ein vollständig erhaltenes römisches Schiff",
+        "Zahlreiche kunstvoll verzierte Schwerter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es waren mindestens 500 stark verrostete Eisenbarren, der größte bekannte eisenzeitliche Barrenfund Europas."
+    },
+    {
+      "question": "Wovon hängt die Zahl der Weibchen eines Guinea-Pavian-Männchens laut Studie deutlicher ab?",
+      "options": [
+        "Von seiner Körpergröße",
+        "Von seiner Lebensphase",
+        "Von der Zahl gewonnener Kämpfe",
+        "Von der Gruppengröße im Vorjahr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Junge und alte Männchen hatten wenige oder keine Weibchen, während der Rang nur einen schwachen Zusammenhang zeigte."
+    },
+    {
+      "question": "Warum war die Entdeckung von 66 schnell rotierenden Asteroiden überraschend?",
+      "options": [
+        "Sie sind kleiner als jeder bekannte Asteroid",
+        "Sie drehen sich viel schneller als die Grenze von etwa 2,2 Stunden, obwohl die meisten größer als 150 Meter sind",
+        "Sie bestehen aus reinem Eis",
+        "Sie bewegen sich entgegen der Planetenrichtung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Große Schutthaufen-Asteroiden sollten bei solchen Drehzahlen auseinanderbrechen, also müssen diese Körper fester sein."
+    },
+    {
+      "question": "Wie hilft die UV-Sicht Rentieren im Winter?",
+      "options": [
+        "Schnee wirkt dunkel, Flechten hell",
+        "Sie sehen Raubtiere im Dunkeln leuchten",
+        "Flechten absorbieren UV und erscheinen als dunkle Flecken auf hellem Schnee",
+        "Sie erkennen damit Eis auf Seen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Schnee reflektiert UV und wirkt hell, die UV-absorbierenden Flechten heben sich dunkel davon ab."
+    }
+  ]
+}

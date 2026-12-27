@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Keltisches Eisen und rasende Asteroiden",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "Über eine Tonne Eisen in der Donau: Was ein Fund in Oberösterreich über den keltischen Fernhandel verrät",
+      "Alter statt Rang: Wovon der Paarungserfolg bei Guinea-Pavianen abhängt",
+      "Asteroids spinning too fast to exist: what Rubin's 66 superfast rotators reveal",
+      "Blaue Augen im Polarwinter: Wie Rentiere mit UV-Sicht Flechten finden"
+    ],
+    "thinking": "„Die Ausnahme bestätigt die Regel“",
+    "urls": [
+      "https://de.euronews.com/2026/12/26/versunkener-schatz-kelten-donau",
+      "https://www.scinexx.de/news/biowissen/alter-oder-rang-was-entscheidet-bei-guinea-pavianen-ueber-den-paarungserfolg/",
+      "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "https://wissenschaft.de/artikel/wie-rentier-rudolph-sein-futter-findet"
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "Brausewetters Romane und die Tournee der Frauen",
     "domains": [
