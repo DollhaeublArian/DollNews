@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Wandernde Sterne und schmelzendes Eis",
+    "domains": [
+      "Weltraum",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Sterne wandern: Warum die lebensfreundliche Zone der Milchstraße keine feste Grenze hat",
+      "Grönlands Schmelzwasser und die Atlantikströmung: Warum dieselbe Menge unterschiedlich wirkt",
+      "Jugendsprache 2026: Wie „Aura farmen“ und „Six seven“ Zugehörigkeit schaffen",
+      "Ice cores: how layers of snow store thousands of years of climate history"
+    ],
+    "thinking": "Der Mitläufereffekt: Weil es alle tun, muss es richtig sein",
+    "urls": [
+      "https://www.scinexx.de/news/kosmos/hat-die-habitable-zone-der-milchstrasse-feste-grenzen/",
+      "https://www.scinexx.de/news/geowissen/wie-stark-bremst-groenlands-schmelzwasser-die-atlantikstroemung-bis-2100/",
+      "https://de.euronews.com/2026/12/28/ragebait-deutschland-farmear-aura-spanien-jugendworter-des-jahres",
+      "https://en.wikipedia.org/wiki/Ice_core"
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "Keltisches Eisen und rasende Asteroiden",
     "domains": [
