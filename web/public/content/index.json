@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Geladene Bienenschwärme und starke Einzelne, schwaches Team",
+    "domains": [
+      "Technik",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Bienenschwärme laden die Luft elektrisch auf – Heuschrecken womöglich stärker als Gewitterwolken",
+      "2,5 von 8 Prognosen: Warum die besten Einzelspieler nicht automatisch das beste Team ergeben",
+      "Is Cuba a threat to the US? How threat assessment separates capability from intent",
+      "Single und zufrieden: Nicht die Persönlichkeit, sondern die Erwartungen des Umfelds machen den Unterschied"
+    ],
+    "thinking": "Der Kompositionsfehlschluss: Was für die Teile gilt, gilt nicht automatisch fürs Ganze",
+    "urls": [
+      "https://www.scinexx.de/news/biowissen/koennen-insektenschwaerme-das-wetter-beeinflussen/",
+      "https://www.sportschau.de/acht-gewagte-sportschau-prognosen-fuer-2026-die-abrechnung,sportjahr-2026-predictions-100.html",
+      "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+      "https://wissenschaft.de/artikel/single-und-gluecklich-worauf-es-dabei-ankommt"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "Wandernde Sterne und schmelzendes Eis",
     "domains": [

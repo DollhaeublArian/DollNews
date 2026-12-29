@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-29",
+  "title": "Geladene Bienenschwärme und starke Einzelne, schwaches Team",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "Bienenschwärme laden die Luft elektrisch auf – Heuschrecken womöglich stärker als Gewitterwolken",
+      "summary": "Fliegende Honigbienen tragen eine winzige elektrische Ladung, und gemeinsam können sie das elektrische Feld der Luft messbar verändern. Forschende der University of Bristol erfassten an einer Feldstation in Langford das Feld und per Kamera die Schwarmdichte. Zog ein Teil eines Schwarms über den Sensor, stieg die Feldstärke bei der höchsten Dichte um 100 Volt pro Meter; ein Kontrollsensor 50 Meter entfernt zeigte nichts. Bei anderen Schwarmereignissen waren es bis zu rund 1.000 Volt pro Meter. Für Wüstenheuschrecken rechnete das Team mit gemessenen Einzelladungen und veröffentlichten Angaben zur Schwarmdichte: Dichte Schwärme könnten demnach pro Kubikmeter mehr Ladung tragen als Gewitterwolken. Das ist ein Modell, keine Messung. Als Hintergrund: Das elektrische Feld der Atmosphäre schwankt auch bei klarem Himmel, und Ladungen beeinflussen, wie sich Wassertröpfchen und Schwebeteilchen zusammenlagern. Insektenschwärme könnten so zum Ferntransport von Wüstenstaub beitragen; Klimamodelle berücksichtigen ihre Ladung bisher nicht. Ob Schwärme tatsächlich Staubströme oder das Wetter verändern, ist offen.",
+      "whyItMatters": "Das Beispiel zeigt, dass Lebewesen nicht nur von der Physik der Atmosphäre beeinflusst werden, sondern sie auch selbst mitprägen können – ein Faktor, der in Klimamodellen bislang fehlt.",
+      "thinkQuestion": "Welche anderen Einflüsse, die wir heute für vernachlässigbar halten, könnten in großer Zahl plötzlich eine Rolle spielen – und woran würden wir das merken?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/biowissen/koennen-insektenschwaerme-das-wetter-beeinflussen/"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "2,5 von 8 Prognosen: Warum die besten Einzelspieler nicht automatisch das beste Team ergeben",
+      "summary": "Die Sportschau hatte zu Jahresbeginn acht Prognosen für das Sportjahr 2026 gewagt und zieht nun Bilanz: Nur 2,5 von 8 trafen zu. Die Kommentatoren bewerten jede einzeln, und manche Erklärung reicht über den Sport hinaus. Das deutsche Eishockeyteam galt als vermeintlich beste Nationalmannschaft, schied bei Olympia in Mailand aber nach einem 2:6 gegen die Slowakei im Viertelfinale aus. Der Kommentator führt das darauf zurück, dass die besten Spieler nicht automatisch das beste Team bilden: Ein richtiges Team mit starkem Trainerstab sei die Mannschaft nie gewesen. Auch im Tennis zerfiel die Prognose schnell. Djokovic schlug Sinner im Halbfinale der Australian Open, danach fielen die beiden dominierenden Spieler verletzt aus, und Zverev gewann die French Open und die US Open. In der Formel 1 stimmte nur ein Halbsatz: Die Hackordnung verschob sich, Mercedes dominierte zumindest im ersten Halbjahr, und Kimi Antonelli wurde im November jüngster Weltmeister der Geschichte.",
+      "whyItMatters": "Prognosen scheitern oft an Zufall und Verletzungen, und das Eishockeybeispiel zeigt, dass Zusammenspiel mehr zählt als die Summe der Einzelstärken.",
+      "thinkQuestion": "Wo in Ihrem Alltag – im Beruf, im Verein, in der Familie – verlassen Sie sich darauf, dass gute Einzelne automatisch ein gutes Ganzes ergeben, und was würden Sie prüfen, um das zu testen?",
+      "source": {
+        "name": "sportschau",
+        "url": "https://www.sportschau.de/acht-gewagte-sportschau-prognosen-fuer-2026-die-abrechnung,sportjahr-2026-predictions-100.html"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "en",
+      "headline": "Is Cuba a threat to the US? How threat assessment separates capability from intent",
+      "summary": "After a U.S. military “targeted strike” on an alleged offensive Cuban drone and missile program, a basic question arises: does Cuba threaten the United States? Jason Blazakis, a former State Department counterterrorism official now at Middlebury College, argues it does not, and his reasoning shows how threat assessment works. It distinguishes a government's capabilities from its intentions and from warning indicators of an imminent attack. During the Cold War, Cuba was a genuine threat, he says, because its alliance with the Soviet Union brought tanks, aircraft and air defenses, and in 1962 Soviet nuclear missiles. After the Soviet collapse in 1991, that setting disappeared. Axios reported that Cuba had acquired more than 300 military drones, but Blazakis says no compelling evidence of an imminent attack has been made public. He considers deterrence more plausible, noting that Ukraine and Iran showed how drones can help weaker states, and that this effort may have hastened intervention. He still calls the Cuban government a threat to its own people, citing about 800 political prisoners. This is one expert's assessment, not settled fact.",
+      "whyItMatters": "Judging whether a country is dangerous requires separating what it can do from what it intends to do, a distinction that applies to many security debates.",
+      "thinkQuestion": "If a state builds up a defensive capability that others read as a threat, how could outsiders tell deterrence from preparation for attack, and what would change your view?",
+      "source": {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "de",
+      "headline": "Single und zufrieden: Nicht die Persönlichkeit, sondern die Erwartungen des Umfelds machen den Unterschied",
+      "summary": "Singles gelten oft als Abweichung vom Normalfall, obwohl laut Bundesinstitut für Bevölkerungsforschung in Deutschland mehr als jede fünfte Person zwischen 20 und 54 Jahren Single ist. Zwei Studien zeigen, wie vielfältig diese Gruppe ist. Die erste wertete die Längsschnittstudie Pairfam mit mehr als 12.000 Menschen von 2008 bis 2022 aus. Eine typische Single-Persönlichkeit fand sie nicht, wohl aber Zusammenhänge: Offenheit für neue Erfahrungen ging eher mit Single-Sein einher, besonders bei Frauen, Gewissenhaftigkeit, Extraversion und Verträglichkeit eher mit einer Partnerschaft. Narzisstische und psychopathische Züge machten eine Partnerschaft unwahrscheinlicher. Die zweite Studie befragte 5017 Alleinstehende ab 30 in fünf Ländern. Am zufriedensten waren jene, die ihr Leben frei und unabhängig gestalten können. Je stärker Menschen Erwartungen von Familie und Freunden spürten, eine Beziehung einzugehen, und je mehr Vorurteile sie erlebten, desto unzufriedener waren sie. Nicht erhoben wurde, ob die Entscheidung bewusst fiel oder wie einsam die Befragten waren. Es handelt sich um Zusammenhänge, nicht um bewiesene Ursachen.",
+      "whyItMatters": "Wie glücklich jemand ohne Partner ist, hängt offenbar auch davon ab, wie das Umfeld reagiert; gut gemeinte Nachfragen können mehr Druck erzeugen als Hilfe.",
+      "thinkQuestion": "Welche Lebensweisen halten Sie selbst unbewusst für „erklärungsbedürftig“, und woher kommt diese Annahme?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/single-und-gluecklich-worauf-es-dabei-ankommt"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Kompositionsfehlschluss: Was für die Teile gilt, gilt nicht automatisch fürs Ganze",
+    "explanation": "Beim Kompositionsfehlschluss schließt man von den Eigenschaften der Einzelteile auf die Eigenschaften des Ganzen. Eine Mannschaft aus lauter Spitzenspielern muss aber nicht die beste Mannschaft sein, weil Abstimmung, Rollen und Zusammenspiel zusätzlich zählen. Umgekehrt gilt es ebenso: Nicht jede Eigenschaft des Ganzen findet sich in jedem Teil. Der Fehler ist verführerisch, weil Summen im Alltag oft stimmen, bei Systemen mit Wechselwirkungen aber nicht.",
+    "example": "Im Stadion steht eine Person auf, um besser zu sehen, und sieht tatsächlich mehr. Stehen alle auf, sieht niemand besser, und alle haben es unbequemer.",
+    "selfCheck": "Wenn ich sage „Das ist gut für jeden Einzelnen, also gut für alle“: Habe ich geprüft, was passiert, wenn alle es gleichzeitig tun?"
+  },
+  "quiz": [
+    {
+      "question": "Was ergab die Modellrechnung der Bristoler Forschenden für dichte Wüstenheuschreckenschwärme?",
+      "options": [
+        "Sie tragen kaum messbare Ladung, weil Heuschrecken zu groß sind",
+        "Sie können pro Kubikmeter mehr Ladung tragen als Gewitterwolken",
+        "Sie löschen das elektrische Feld der Atmosphäre aus",
+        "Sie erzeugen sicher Gewitter über der Wüste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Berechnung auf Basis gemessener Einzelladungen und veröffentlichter Dichtewerte ergab für dichte Schwärme mehr Ladung pro Kubikmeter als bei Gewitterwolken, allerdings nur als Modell."
+    },
+    {
+      "question": "Wie erklärt der Kommentator das Olympia-Aus der deutschen Eishockeymannschaft?",
+      "options": [
+        "Der Gegner Slowakei war haushoch überlegen",
+        "Fast alle Spieler waren verletzt",
+        "Die Spieler waren zu jung und unerfahren",
+        "Die besten Spieler ergeben nicht automatisch das beste Team"
+      ],
+      "correctIndex": 3,
+      "explanation": "Laut Kommentar war die Mannschaft nie ein richtiges Team mit starkem Trainerstab, obwohl sie als vermeintlich beste deutsche Auswahl galt."
+    },
+    {
+      "question": "Warum war Cuba laut dem Autor im Kalten Krieg eine echte militärische Bedrohung?",
+      "options": [
+        "Dank der Allianz mit der Sowjetunion, die Waffen lieferte und 1962 Atomraketen stationierte",
+        "Weil Cuba ein eigenes Atomwaffenarsenal besaß",
+        "Weil Cuba die US-Marine direkt besiegen konnte",
+        "Weil Cuba Mitglied der NATO war"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Allianz mit Moskau machte Cuba zum Stellvertreter sowjetischer Fähigkeiten; die Atomwaffen von 1962 waren aber sowjetisch, nicht cubanisch."
+    },
+    {
+      "question": "Was hing in der Befragung von 5017 Alleinstehenden mit geringerer Zufriedenheit zusammen?",
+      "options": [
+        "Ein höheres Einkommen",
+        "Der Wohnort in einer Großstadt",
+        "Das Gefühl, dass Familie und Freunde eine Beziehung erwarten, sowie erlebte Vorurteile",
+        "Ein besonders hoher Wert bei Offenheit für neue Erfahrungen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Je stärker Beziehungserwartungen des Umfelds und Diskriminierung wahrgenommen wurden, desto unzufriedener waren die Singles."
+    }
+  ]
+}
