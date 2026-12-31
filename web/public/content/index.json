@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Waldelefanten und Schwammstädte",
+    "domains": [
+      "Politik & Gesellschaft",
+      "Geografie",
+      "Länder & Kulturen",
+      "Geschichte"
+    ],
+    "headlines": [
+      "Schwammstädte und Fernkälte: Wie europäische Städte sich gegen Extremwetter wappnen",
+      "Waldelefanten und Kohlenstoff: Warum Kongo-Regenwälder mit Elefanten mehr speichern",
+      "Doppelspitze in Österreichs Bundesmuseen: Mehr Kontrolle, höhere Kosten",
+      "The Ashtabula Horror of 1876: How a bridge collapse exposed an unregulated railroad industry"
+    ],
+    "thinking": "Der Stichprobenfehler: Wenige Fälle tragen keine großen Schlüsse",
+    "urls": [
+      "https://de.euronews.com/2026/12/31/europas-stadte-rusten-sich-2026-mit-grunen-ideen-gegen-klimafolgen",
+      "https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff/",
+      "https://www.derstandard.at/story/3000000356139/vier-augen-doppelte-rechnung-was-die-direktoren-der-bundesmuseen-verdienen?ref=rss",
+      "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "Zombie-Ameisen und knallende Sektkorken",
     "domains": [

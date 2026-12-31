@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "title": "Waldelefanten und Schwammstädte",
+  "articles": [
+    {
+      "domain": "Politik & Gesellschaft",
+      "lang": "de",
+      "headline": "Schwammstädte und Fernkälte: Wie europäische Städte sich gegen Extremwetter wappnen",
+      "summary": "Überschwemmungen, Brände, Hitzewellen und Stürme haben Europa 2026 auf die Probe gestellt, und viele Kommunen reagieren mit eigenen Ideen. Ein verbreitetes Konzept ist die „Schwammstadt“: Städtische Flächen werden so umgebaut, dass sie Regenwasser aufnehmen und speichern, statt es abfließen zu lassen. Die Idee wurde vor Jahrzehnten in China entwickelt. Mailand hat in diesem Jahr 88 Projekte seines „Spugna“-Programms abgeschlossen, bei denen versiegelte Straßen und Parkplätze durch Gärten und durchlässige Oberflächen ersetzt wurden. In London kann ein neugestalteter Platz laut Planern bis zu 1,4 Millionen Liter Regenwasser aufnehmen. Gegen Hitze setzt Paris seit 1991 auf ein unterirdisches Kühlnetz: 120 Kilometer Rohre liefern gekühltes Wasser an rund 850 Gebäude, darunter den Louvre. Nach Angaben der Europäischen Kommission braucht das System 35 Prozent weniger Strom als herkömmliche Klimaanlagen. Barcelona wiederum entsiegelt Küstenflächen, pflanzt Schattenbäume und verbreitert Strände, damit sie Wellen besser abfangen. Athen will jährlich 5.000 Bäume dorthin pflanzen, wo Hitze die Gesundheit am stärksten gefährdet.",
+      "whyItMatters": "Die Beispiele zeigen, dass Klimaanpassung oft lokal und mit bekannter Technik gelingt, lange bevor nationale Politik handelt.",
+      "thinkQuestion": "Welche dieser Maßnahmen wäre in Ihrer eigenen Stadt am ehesten umsetzbar, und was würde sie dort verhindern oder verzögern?",
+      "source": {
+        "name": "euronews",
+        "url": "https://de.euronews.com/2026/12/31/europas-stadte-rusten-sich-2026-mit-grunen-ideen-gegen-klimafolgen"
+      }
+    },
+    {
+      "domain": "Geografie",
+      "lang": "de",
+      "headline": "Waldelefanten und Kohlenstoff: Warum Kongo-Regenwälder mit Elefanten mehr speichern",
+      "summary": "Waldelefanten fressen junge Bäume und zertrampeln Pflanzen, dennoch speichern Regenwälder im Kongobecken mit vielen Elefanten oberirdisch im Schnitt 27 Prozent mehr Kohlenstoff als Wälder mit wenigen oder keinen. Das Team um Jenna Keany verglich sechs Schutzgebiete, in denen früher alle viele Elefanten lebten; in drei davon hat die Jagd die Tiere fast ausgerottet. Laserdaten der ISS zeigten in den elefantenreichen Wäldern ein höheres Kronendach (35,4 statt 28,5 Meter). Als wichtigster Mechanismus gilt, dass Elefanten die Samen großer Bäume weit vom Mutterbaum forttragen; diese Bäume haben zudem dichteres Holz. In einer Computersimulation sank der Kohlenstoffvorrat ohne Elefanten erst nach Jahrhunderten, weil dann der Nachwuchs für absterbende Baumriesen fehlte. Die Autoren betonen allerdings die Unsicherheit: Die Schätzung ist ungenau, die Gebiete liegen in verschiedenen Regionen, und auch andere Samenverbreiter könnten seltener geworden sein. Der Afrikanische Waldelefant gilt als vom Aussterben bedroht.",
+      "whyItMatters": "Artenschutz und Klimaschutz hängen zusammen: Wer große Tiere verliert, kann auch die Fähigkeit eines Ökosystems schwächen, Kohlenstoff zu speichern.",
+      "thinkQuestion": "Wie sicher kann man aus dem Vergleich von nur sechs Gebieten auf eine Ursache schließen, und welche Daten würden Sie zusätzlich verlangen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff/"
+      }
+    },
+    {
+      "domain": "Länder & Kulturen",
+      "lang": "de",
+      "headline": "Doppelspitze in Österreichs Bundesmuseen: Mehr Kontrolle, höhere Kosten",
+      "summary": "Die österreichischen Bundesmuseen werden von zwei Personen geleitet: Eine Person verantwortet die wissenschaftlich-künstlerische Leitung, eine andere die kaufmännische Geschäftsführung. Dieses Vieraugenprinzip wurde in der Amtszeit von Kulturminister Josef Ostermayer (2014 bis 2016) eingeführt und gilt als Lehre aus dem Finanzskandal am Burgtheater. Die Idee dahinter: Wer Geld ausgibt, soll nicht allein darüber entscheiden, und die Kunst soll nicht allein vom Budget bestimmt werden. Der Preis dafür sind höhere Kosten, denn es werden zwei Gehälter bezahlt. Laut dem Bericht erreichen diese Kosten Rekordhöhen, während die Häuser zugleich über knappe Budgets klagen. An der Doppelspitze selbst wird trotzdem nicht gerüttelt. Die Bezüge unterscheiden sich stark: Die damalige Leiterin des Kunsthistorischen Museums, Sabine Haag, verdiente 2024 mehr als der Bundeskanzler, andere Direktoren liegen im oberen Mittelfeld oder am unteren Ende der Skala.",
+      "whyItMatters": "Der Fall zeigt, dass Kontrolle Geld kostet und jede Organisation abwägen muss, wie viel Absicherung gegen Fehler sie sich leisten will.",
+      "thinkQuestion": "Ab wann ist ein zusätzlicher Kontrollmechanismus teurer als der Schaden, den er verhindern soll, und wer sollte das entscheiden?",
+      "source": {
+        "name": "Der Standard Kultur",
+        "url": "https://www.derstandard.at/story/3000000356139/vier-augen-doppelte-rechnung-was-die-direktoren-der-bundesmuseen-verdienen?ref=rss"
+      }
+    },
+    {
+      "domain": "Geschichte",
+      "lang": "en",
+      "headline": "The Ashtabula Horror of 1876: How a bridge collapse exposed an unregulated railroad industry",
+      "summary": "On the evening of December 29, 1876, the Pacific Express, with around 160 people aboard, crossed an iron bridge over the Ashtabula River in Ohio during a blizzard. The bridge collapsed and the cars fell about 70 feet into the ravine. Stoves then set the wreckage on fire, and more than 90 people are believed to have died, making it the deadliest bridge failure of the 19th century. Volunteer firefighters failed to put out the blaze, and the town had no hospital or coordinated safety infrastructure. The bridge had been built by the railway director Amasa Stone, who adapted the Howe truss, a design proven in wood, to iron, which created unanticipated problems. At the time, the federal government barely oversaw railroads, and there were no engineering standards. Investigations by the coroner's jury and an Ohio legislative committee blamed defects in design and construction and a lack of careful inspection. The disaster shows how rapid expansion without rules can turn experiments into public risks.",
+      "whyItMatters": "It is a lasting example of how safety standards and oversight often arrive only after a catastrophe, and of what fast growth without them can cost.",
+      "thinkQuestion": "Which industries today expand faster than their rules, and what disaster would it take for oversight to catch up?",
+      "source": {
+        "name": "Smithsonian History",
+        "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Stichprobenfehler: Wenige Fälle tragen keine großen Schlüsse",
+    "explanation": "Wer aus sehr wenigen Beobachtungen allgemeine Regeln ableitet, riskiert, dass Zufall und Besonderheiten der Auswahl das Bild bestimmen. Bei kleinen Stichproben schwanken Ergebnisse stark, und Unterschiede, die groß aussehen, können allein durch die Auswahl entstehen. Forscher begegnen dem, indem sie ähnliche Fälle sorgfältig auswählen, Alternativerklärungen prüfen und die Unsicherheit offen angeben. Als Leser sollte man deshalb auf die Zahl der untersuchten Fälle achten, nicht nur auf die Größe des gemeldeten Effekts.",
+    "example": "Ein Freund erzählt, dass in seinen drei letzten Restaurants mit blauer Speisekarte das Essen großartig war, und schließt daraus, dass blaue Speisekarten für gute Küche stehen. Drei Fälle reichen dafür nicht.",
+    "selfCheck": "Wenn ich das nächste Mal eine verblüffende Zahl lese: Wie viele Fälle stecken dahinter, und hätte der Zufall allein ein ähnliches Bild liefern können?"
+  },
+  "quiz": [
+    {
+      "question": "Wie funktioniert das Konzept der „Schwammstadt“?",
+      "options": [
+        "Gebäude werden mit Schwämmen gedämmt",
+        "Regenwasser wird in Kanälen schneller abgeleitet",
+        "Flächen nehmen Regenwasser auf und speichern es, statt es abfließen zu lassen",
+        "Wasser wird nur in Tanks außerhalb der Stadt gesammelt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die Schwammstadt gestaltet urbane Räume so um, dass Regenwasser gesammelt und gespeichert wird, statt ungenutzt abzufließen."
+    },
+    {
+      "question": "Um wie viel Prozent speichern Kongo-Regenwälder mit vielen Elefanten im Schnitt oberirdisch mehr Kohlenstoff?",
+      "options": [
+        "27 Prozent",
+        "7 Prozent",
+        "50 Prozent",
+        "12 Prozent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Vergleich ergab im Schnitt 27 Prozent mehr oberirdisch gespeicherten Kohlenstoff, wobei die Schätzung unsicher ist."
+    },
+    {
+      "question": "Wofür wurde das Vieraugenprinzip an den österreichischen Bundesmuseen eingeführt?",
+      "options": [
+        "Um die Gehälter der Direktoren zu senken",
+        "Um Eintrittspreise zu vereinheitlichen",
+        "Um mehr Ausstellungen pro Jahr zu zeigen",
+        "Um künstlerische Leitung und kaufmännische Geschäftsführung zu trennen, als Lehre aus dem Burgtheater-Finanzskandal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Die Trennung der beiden Aufgaben gilt als Konsequenz aus dem Burgtheater-Finanzskandal, verursacht aber höhere Kosten."
+    },
+    {
+      "question": "Was verschärfte die Katastrophe von Ashtabula 1876 nach dem Einsturz der Brücke?",
+      "options": [
+        "Ein Brand, der sich von umgestürzten Öfen ausbreitete",
+        "Eine Explosion der Lokomotive",
+        "Ein Erdbeben am Folgetag",
+        "Ein Hochwasser des Flusses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Flammen aus umgestürzten Öfen breiteten sich aus, und die freiwillige Feuerwehr konnte den Brand nicht löschen."
+    }
+  ]
+}
