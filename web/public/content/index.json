@@ -1,5 +1,28 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Kälte des Kosmos, Kälte der Zahlen",
+    "domains": [
+      "Weltraum",
+      "Sport",
+      "Wirtschaft",
+      "Psychologie"
+    ],
+    "headlines": [
+      "Was bleibt vom Universum, wenn der letzte Stern erlischt?",
+      "Blitzschach-WM: Carlsen siegt zum zehnten Mal, eine Elfjährige wird Vize",
+      "Kering muss offenlegen: 157.000 unverkaufte Luxusartikel entsorgt",
+      "Number games: why two statistics that mean the same thing can seem so different"
+    ],
+    "thinking": "Der Rahmungseffekt: Dieselbe Zahl, zwei Eindrücke",
+    "urls": [
+      "https://www.scinexx.de/news/kosmos/was-bleibt-vom-universum-wenn-der-letzte-stern-erlischt/",
+      "https://www.derstandard.at/story/3000000356487/carlsen-zum-zehnten-mal-blitzschach-weltmeister-doch-die-elfjaehrige-vize-weltmeisterin-stahl-die-show?ref=rss",
+      "https://www.derstandard.at/story/3000000356492/gucci-mutterkonzern-kering-entsorgte-2025-mehr-als-150000-luxusartikel?ref=rss",
+      "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Waldelefanten und Schwammstädte",
     "domains": [

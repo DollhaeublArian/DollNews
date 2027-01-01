@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-01",
+  "title": "Kälte des Kosmos, Kälte der Zahlen",
+  "articles": [
+    {
+      "domain": "Weltraum",
+      "lang": "de",
+      "headline": "Was bleibt vom Universum, wenn der letzte Stern erlischt?",
+      "summary": "Sterne leuchten nicht ewig, aber sehr viel länger, als wir gewöhnlich denken. Je weniger Masse ein Stern hat, desto langsamer verschmilzt er Wasserstoff zu Helium und desto länger hält sein Brennstoff. Ein Roter Zwerg mit acht Prozent der Sonnenmasse hätte im Modell nach elf Billionen Jahren noch Wasserstoff im Kern. Neue Sterne können entstehen, solange Galaxien Gas haben. Die Astrophysiker Fred Adams und Gregory Laughlin rechnen, dass der Vorrat je nach Annahme eine Billion bis 100 Billionen Jahre reicht, also bis zum 7.000-Fachen des heutigen Weltalters. Selbst danach kann ein Stern aufleuchten: Im Modell verschmelzen zwei Braune Zwerge und zünden gemeinsam die Wasserstofffusion. Übrig bleiben Weiße Zwerge, Neutronensterne und Schwarze Löcher, die über Hawking-Strahlung sehr langsam Masse verlieren. Ob das Universum den Kältetod stirbt, hängt auch von der Dunklen Energie ab. Erste DESI-Daten deuten an, dass ihr Einfluss nachlassen könnte. Die Ergebnisse aus allen fünf Beobachtungsjahren werden für 2027 erwartet.",
+      "whyItMatters": "Das Zeitalter der Sterne erscheint als kurze Phase der Kosmos-Geschichte, und es zeigt, wie Physiker mit heutigen Naturgesetzen weit in die Zukunft rechnen und Unsicherheit offen benennen.",
+      "thinkQuestion": "Die Rechnung setzt voraus, dass Naturgesetze in ferner Zukunft unverändert gelten. Wie sicher kann man sich bei einer solchen Annahme sein, und was würde sich ändern, wenn sie falsch ist?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/kosmos/was-bleibt-vom-universum-wenn-der-letzte-stern-erlischt/"
+      }
+    },
+    {
+      "domain": "Sport",
+      "lang": "de",
+      "headline": "Blitzschach-WM: Carlsen siegt zum zehnten Mal, eine Elfjährige wird Vize",
+      "summary": "Magnus Carlsen ist zum zehnten Mal Blitzschach-Weltmeister geworden. Hans Niemann dominierte das Turnier in Istanbul lange, wurde am Ende aber nur Dritter. Im Schnellschach gewann Pranav Venkatesh. Bei den Frauen wurde die elfjährige Engländerin Bodhana Sivanandan überraschend Vize-Weltmeisterin. Das Besondere am Blitzschach ist das Tempo: Jeder Spieler hat pro Partie drei Minuten, dazu kommen zwei Sekunden Bonus pro Zug. Lange Denkpausen gibt es deshalb nicht, die Figuren fliegen übers Brett. Der Bericht betont, dass man bei einer Partie vor Ort die Anspannung der Profis direkt sieht, etwa an zittrigen Händen, umgestoßenen Steinen und entgleisenden Gesichtszügen. Im Online-Schach ginge das verloren. Die Weltmeisterschaft wird vom Weltverband jedes Jahr kurz vor Silvester angesetzt. Weitere Details zu den Partien nennt der vorliegende Text nicht.",
+      "whyItMatters": "Das Beispiel zeigt, wie ein Zeitlimit ein Spiel verändert: Intuition und Nerven zählen, wo lange Berechnung nicht möglich ist.",
+      "thinkQuestion": "Was sagt ein Titel in einem Schnellformat über Können aus, verglichen mit einem Titel im klassischen Schach, und woran würden Sie das festmachen?",
+      "source": {
+        "name": "Der Standard Sport",
+        "url": "https://www.derstandard.at/story/3000000356487/carlsen-zum-zehnten-mal-blitzschach-weltmeister-doch-die-elfjaehrige-vize-weltmeisterin-stahl-die-show?ref=rss"
+      }
+    },
+    {
+      "domain": "Wirtschaft",
+      "lang": "de",
+      "headline": "Kering muss offenlegen: 157.000 unverkaufte Luxusartikel entsorgt",
+      "summary": "Der französische Luxuskonzern Kering, Mutterkonzern von Gucci, hat 2025 mehr als 150.000 Handtaschen, Schuhe und andere Artikel entsorgt. Laut seinem Bericht wurden 157.000 Produkte zum Recycling gegeben. Dass die Zahl bekannt ist, liegt an neuen EU-Regeln: Kering musste erstmals offenlegen, wie viel unverkaufte Ausschussware anfällt. Der Warenwert wird auf rund 78 Millionen Euro geschätzt. Hintergrund ist eine Praxis, die der Bericht so beschreibt: Luxusmarken vernichten unverkaufte Stücke, statt Rabatte zu gewähren. Ein Rabatt könnte das Markenbild verwässern, so die übliche Begründung, die der vorliegende Text allerdings nicht ausführt. Offenlegungspflichten wirken also, indem sie Verhalten sichtbar machen, das sonst im Verborgenen bliebe. Ob Kering seine Praxis ändert, steht im Quelltext nicht.",
+      "whyItMatters": "Transparenzpflichten machen wirtschaftliche Praktiken überhaupt erst diskutierbar, hier den Umgang mit Überproduktion.",
+      "thinkQuestion": "Ist das Vernichten unverkaufter Ware schlimmer als Rabatte, die eine Marke entwerten? Wer trägt Ihrer Meinung nach die Verantwortung: Unternehmen, Gesetzgeber oder Käufer?",
+      "source": {
+        "name": "Der Standard Wirtschaft",
+        "url": "https://www.derstandard.at/story/3000000356492/gucci-mutterkonzern-kering-entsorgte-2025-mehr-als-150000-luxusartikel?ref=rss"
+      }
+    },
+    {
+      "domain": "Psychologie",
+      "lang": "en",
+      "headline": "Number games: why two statistics that mean the same thing can seem so different",
+      "summary": "Two numbers can carry exactly the same information and still feel different. In a US study, vaccinated COVID-19 patients were 0.21 times as likely to die within 90 days as unvaccinated ones; put the other way, unvaccinated people were 4.76 times as likely. Most people find the second version more dramatic. Researchers tested this with 348 US adults who rated mirror-image ratios, such as 7.01 and 0.14. Fewer than a third rated them the same, and more than half judged the big ratio as the more extreme difference. The authors suggest that people judge ratios by their distance from 1. Small ratios are fenced in between zero and one, while big ratios grow without limit. In a second experiment, small ratios were spread evenly on a slider, but big ratios got squashed together, as if people used two mental rulers. The authors recommend giving both ratios or the actual group numbers, and flipping a ratio yourself to see whether it still feels as dramatic.",
+      "whyItMatters": "How a comparison is framed can make a modest effect sound alarming or a large one trivial, which matters in health news and politics.",
+      "thinkQuestion": "Think of a statistic that recently convinced you. If you flipped it into its mirror version, would your reaction change, and what does that say about how you judged it?",
+      "source": {
+        "name": "The Conversation Psychology",
+        "url": "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597"
+      }
+    }
+  ],
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Der Rahmungseffekt: Dieselbe Zahl, zwei Eindrücke",
+    "explanation": "Menschen bewerten Informationen nicht nur nach dem Inhalt, sondern auch nach der Darstellung. Zwei mathematisch gleichwertige Aussagen lösen dann unterschiedliche Urteile aus, etwa „0,21-mal so wahrscheinlich“ gegenüber „4,76-mal so wahrscheinlich“. Wer das Format wählt, lenkt die Wirkung, oft unbeabsichtigt. Schutz bietet, dieselbe Aussage bewusst umzudrehen und die Rohzahlen anzusehen.",
+    "example": "Ein Joghurt ist „zu 90 Prozent fettfrei“ und wird dadurch gesünder wahrgenommen als einer mit „10 Prozent Fett“, obwohl beides dasselbe sagt.",
+    "selfCheck": "Habe ich mir die Aussage auch in der umgekehrten Formulierung angesehen, bevor ich sie für wichtig oder harmlos hielt?"
+  },
+  "quiz": [
+    {
+      "question": "Wovon hängt es laut dem Artikel vor allem ab, wie lange ein einzelner Stern durchhält?",
+      "options": [
+        "Von seiner Masse",
+        "Von seiner Entfernung zur Erde",
+        "Von der Farbe seines Lichts allein",
+        "Vom Alter der Galaxie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je weniger Masse ein Stern hat, desto langsamer verbraucht er seinen Wasserstoff und desto länger leuchtet er."
+    },
+    {
+      "question": "Wie viel Zeit hat jeder Spieler pro Partie bei der Blitzschach-WM?",
+      "options": [
+        "Zehn Minuten",
+        "Fünf Minuten",
+        "Drei Minuten plus zwei Sekunden pro Zug",
+        "Eine Minute pro Zug"
+      ],
+      "correctIndex": 2,
+      "explanation": "Laut Bericht gibt es drei Minuten pro Spieler und zwei Sekunden Zugbonus."
+    },
+    {
+      "question": "Warum wurde bekannt, wie viele Artikel Kering 2025 entsorgte?",
+      "options": [
+        "Ein Whistleblower hat es verraten",
+        "Neue EU-Regeln verlangen die Offenlegung",
+        "Ein Gericht hat es angeordnet",
+        "Der Konzern wollte Rabatte ankündigen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aufgrund einer EU-Richtlinie musste Kering erstmals offenlegen, wie viel Ausschussware vernichtet wird."
+    },
+    {
+      "question": "Warum wirken große Verhältniszahlen wie 4,76 dramatischer als ihr Spiegelbild 0,21?",
+      "options": [
+        "Sie sind mathematisch größer",
+        "Sie wurden in anderen Studien erhoben",
+        "Menschen messen den Abstand von 1, und große Zahlen haben keine Obergrenze",
+        "Kleine Zahlen sind immer ungenauer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kleine Verhältnisse liegen zwischen 0 und 1, große wachsen unbegrenzt, daher erscheinen sie weiter von 1 entfernt."
+    }
+  ]
+}
