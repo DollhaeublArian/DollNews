@@ -8,6 +8,8 @@ export interface IndexEntry {
   headlines: string[];
   thinking: string;
   urls: string[];
+  /** Medium des Bausteins „Fürs Leben“; fehlt in Ausgaben ohne ihn. */
+  lifeSource?: string;
 }
 
 const PER_DAY = 4;

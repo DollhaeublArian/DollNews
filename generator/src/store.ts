@@ -14,6 +14,7 @@ const workPath = `${workDir}candidates.json`;
 export interface Work {
   date: string;
   lists: { domain: Domain; lang: "de" | "en"; candidates: Candidate[] }[];
+  life: Candidate[];
 }
 
 export function readIndex(): IndexEntry[] {

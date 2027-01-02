@@ -2,7 +2,7 @@
 // Aufruf: npm run candidates [-- YYYY-MM-DD]; ohne Datum: heute in Wien.
 import { existsSync } from "node:fs";
 import { pickLists } from "./pick.ts";
-import { loadCandidates } from "./sources.ts";
+import { loadCandidates, loadLifeCandidates } from "./sources.ts";
 import { contentDir, readIndex, writeWork } from "./store.ts";
 
 const date = process.argv[2] ?? new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
@@ -12,9 +12,12 @@ if (existsSync(`${contentDir}editions/${date}.json`)) {
 }
 
 const index = readIndex();
-const candidates = await loadCandidates(date, new Set(index.flatMap((entry) => entry.urls)));
+const usedUrls = new Set(index.flatMap((entry) => entry.urls));
+const candidates = await loadCandidates(date, usedUrls);
 const lists = pickLists(index, candidates, date);
-writeWork({ date, lists });
+const recentLifeSources = new Set(index.slice(0, 3).flatMap((entry) => entry.lifeSource ?? []));
+const life = await loadLifeCandidates(candidates.length, usedUrls, recentLifeSources);
+writeWork({ date, lists, life });
 
 console.log(`# Ausgabe ${date}\n`);
 for (const { domain, lang, candidates } of lists) {
@@ -22,6 +25,8 @@ for (const { domain, lang, candidates } of lists) {
   for (const c of candidates) console.log(`[${c.id}] ${c.title} (${c.source})\n    ${c.teaser}`);
   console.log();
 }
+console.log("## Fürs Leben (Wunschartikel zuerst)");
+console.log(life.map((c) => `[${c.id}] ${c.title} (${c.source})`).join("\n") + "\n");
 console.log("## Zuletzt erschienene Überschriften (keine ähnlichen Themen wählen)");
 console.log(index.slice(0, 30).flatMap((entry) => entry.headlines).join("\n") || "(noch keine)");
 console.log("\n## Bereits verwendete Themen für „Kritisches Denken“ (nicht wiederholen)");

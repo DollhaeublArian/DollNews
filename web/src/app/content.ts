@@ -15,10 +15,20 @@ export interface QuizQuestion {
   explanation: string;
 }
 
+export interface Life {
+  headline: string;
+  idea: string;
+  tryIt: string;
+  caveat: string;
+  source: { name: string; title: string; url: string };
+}
+
 export interface Edition {
   date: string;
   title: string;
   articles: Article[];
+  /** Fehlt in Ausgaben vor 2027. */
+  life?: Life;
   criticalThinking: { type: string; title: string; explanation: string; example: string; selfCheck: string };
   quiz: QuizQuestion[];
 }

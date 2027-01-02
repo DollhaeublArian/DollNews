@@ -17,6 +17,10 @@ const Draft = z.strictObject({
       thinkQuestion: text,
     }),
   ),
+  // Darf fehlen, wenn kein Substack erreichbar war.
+  life: z
+    .strictObject({ candidateId: z.number().int(), headline: text, idea: text, tryIt: text, caveat: text })
+    .optional(),
   criticalThinking: z.strictObject({
     type: z.enum(["Denkfehler", "Stimmt das wirklich?"]),
     title: text,
@@ -39,7 +43,7 @@ const Draft = z.strictObject({
 const draftPath = process.argv[2];
 if (!draftPath) throw new Error("Aufruf: npm run publish -- <entwurf.json>");
 const draft = Draft.parse(JSON.parse(readFileSync(draftPath, "utf8")));
-const { date, lists } = readWork();
+const { date, lists, life: lifeCandidates } = readWork();
 
 // Genau ein Beitrag je Gebiet, und nur aus der Kandidatenliste dieses Gebiets:
 // so stimmen Sprache und Quellen-URL, ohne dass der Entwurf sie selbst angibt.
@@ -56,7 +60,21 @@ const articles = lists.map(({ domain, candidates }) => {
 if (draft.articles.length !== lists.length) throw new Error(`Genau ${lists.length} Beiträge erwartet`);
 if (new Set(articles.map((a) => a.source.url)).size !== articles.length) throw new Error("Jeder Beitrag braucht eine eigene Quelle");
 
-const edition = { date, title: draft.title, articles, criticalThinking: draft.criticalThinking, quiz: draft.quiz };
+function buildLife() {
+  if (!draft.life) {
+    if (lifeCandidates.length) throw new Error("Fürs Leben: Baustein fehlt, obwohl es Kandidaten gibt");
+    return undefined;
+  }
+  const { candidateId, ...content } = draft.life;
+  const candidate = lifeCandidates.find((c) => c.id === candidateId);
+  if (!candidate) throw new Error(`Fürs Leben: Kandidat ${candidateId} steht nicht in der Liste`);
+  const words = content.idea.split(/\s+/).length;
+  if (words < 50 || words > 150) throw new Error(`Fürs Leben: Kerngedanke hat ${words} Wörter (erlaubt 50 bis 150)`);
+  return { ...content, source: { name: candidate.source, title: candidate.title, url: candidate.url } };
+}
+const life = buildLife();
+
+const edition = { date, title: draft.title, articles, life, criticalThinking: draft.criticalThinking, quiz: draft.quiz };
 mkdirSync(`${contentDir}editions`, { recursive: true });
 writeFileSync(`${contentDir}editions/${date}.json`, JSON.stringify(edition, null, 2) + "\n");
 
@@ -67,7 +85,8 @@ index.unshift({
   domains: lists.map((list) => list.domain),
   headlines: articles.map((a) => a.headline),
   thinking: edition.criticalThinking.title,
-  urls: articles.map((a) => a.source.url),
+  urls: [...articles.map((a) => a.source.url), ...(life ? [life.source.url] : [])],
+  lifeSource: life?.source.name,
 });
 writeIndex(index);
 console.log(`Geschrieben: web/public/content/editions/${date}.json`);

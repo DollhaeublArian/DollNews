@@ -66,8 +66,30 @@ const FEEDS: Feed[] = [
   { name: "Our World in Data", url: "https://ourworldindata.org/atom.xml", lang: "en", domains: ["Wirtschaft", "Politik & Gesellschaft", "Medizin", "Geografie"] },
 ];
 
+// Substacks für „Fürs Leben“, am 2027-01-02 mit echtem GET geprüft (200, Volltext im Feed).
+const LIFE_FEEDS: Feed[] = [
+  { name: "Profound Ideas", url: "https://ideas.profoundideas.com/feed", lang: "en", domains: [] },
+  { name: "Useful Fictions", url: "https://usefulfictions.substack.com/feed", lang: "en", domains: [] },
+  { name: "The Science of Better", url: "https://charlesduhigg.substack.com/feed", lang: "en", domains: [] },
+  { name: "Experimental History", url: "https://www.experimental-history.com/feed", lang: "en", domains: [] },
+  { name: "Escaping Flatland", url: "https://www.henrikkarlsson.xyz/feed", lang: "en", domains: [] },
+  { name: "Dan Koe", url: "https://letters.thedankoe.com/feed", lang: "en", domains: [] },
+];
+
+/** Wunschartikel, die in keinem Feed (mehr) stehen. Kommen zuerst dran. */
+const LIFE_WISHES = [
+  { title: "I Wrote Down My Dream Life. Six Months Later I Was Living It.", url: "https://naomibabybu.substack.com/p/i-wrote-down-my-dream-life-six-months", source: "naomibabybu" },
+  { title: "11 tools for unrotting your mind", url: "https://ideas.profoundideas.com/p/9-tools-for-unrotting-your-mind", source: "Profound Ideas" },
+];
+
 const ITEMS_PER_FEED = 8;
 const MAX_TEXT = 12_000;
+// Die Texte sind zeitlos, daher der ganze Feed statt nur der neuesten Einträge.
+const LIFE_ITEMS_PER_FEED = 20;
+/** Essays sind länger als Meldungen; gekürzt fehlt oft der Schluss. */
+export const LIFE_MAX_TEXT = 40_000;
+/** Kürzere Feed-Texte sind Ankündigungen oder enden an der Bezahlschranke. */
+const LIFE_MIN_TEXT = 4_000;
 // Wikimedia verlangt einen User-Agent mit Kontaktmöglichkeit, sonst drosselt es (429).
 const USER_AGENT = "dollnews-generator/1.0 (+https://news.ariandoll.tech)";
 const ATTEMPTS = 3;
@@ -114,10 +136,10 @@ export function stripHtml(html: string): string {
 
 type Item = Omit<Candidate, "id">;
 
-async function readFeed(feed: Feed): Promise<Item[]> {
+async function readFeed(feed: Feed, maxItems = ITEMS_PER_FEED, maxText = MAX_TEXT): Promise<Item[]> {
   const xml = parser.parse(await get(feed.url));
   const entries: any[] = xml.rss ? list(xml.rss.channel?.item) : list(xml.feed?.entry);
-  return entries.slice(0, ITEMS_PER_FEED).flatMap((entry) => {
+  return entries.slice(0, maxItems).flatMap((entry) => {
     const link =
       typeof entry.link === "string"
         ? entry.link
@@ -125,7 +147,7 @@ async function readFeed(feed: Feed): Promise<Item[]> {
     const title = stripHtml(text(entry.title));
     if (!link || !title) return [];
     const teaser = stripHtml(text(entry.description ?? entry.summary ?? entry.content)).slice(0, 300);
-    const body = stripHtml(text(entry["content:encoded"] ?? entry.content)).slice(0, MAX_TEXT);
+    const body = stripHtml(text(entry["content:encoded"] ?? entry.content)).slice(0, maxText);
     return [{ title, teaser, body, url: link.trim(), source: feed.name, lang: feed.lang, domains: feed.domains }];
   });
 }
@@ -169,13 +191,28 @@ export async function loadCandidates(date: string, usedUrls: Set<string>): Promi
   return items.filter((item) => !usedUrls.has(item.url)).map((item, id) => ({ id, ...item }));
 }
 
+/**
+ * Kandidaten für „Fürs Leben“: offene Wunschartikel zuerst, dann die Feeds.
+ * `recentSources` setzen aus, damit nicht dieselbe Stimme mehrere Tage hintereinander kommt.
+ */
+export async function loadLifeCandidates(firstId: number, usedUrls: Set<string>, recentSources: Set<string>): Promise<Candidate[]> {
+  const feeds = LIFE_FEEDS.filter((feed) => !recentSources.has(feed.name));
+  const results = await Promise.allSettled(feeds.map((feed) => readFeed(feed, LIFE_ITEMS_PER_FEED, LIFE_MAX_TEXT)));
+  const items: Item[] = LIFE_WISHES.map((wish) => ({ ...wish, teaser: "", body: "", lang: "en", domains: [] }));
+  results.forEach((result, i) => {
+    if (result.status === "fulfilled") items.push(...result.value.filter((item) => item.body.length >= LIFE_MIN_TEXT));
+    else console.warn(`Feed übersprungen: ${feeds[i].name} (${result.reason})`);
+  });
+  return items.filter((item) => !usedUrls.has(item.url)).map((item, i) => ({ id: firstId + i, ...item }));
+}
+
 /** Quelltext eines Kandidaten: der längere von Feed-Volltext und den <p>-Absätzen der Artikelseite. */
-export async function loadArticleText(candidate: Candidate): Promise<string> {
+export async function loadArticleText(candidate: Candidate, maxText = MAX_TEXT): Promise<string> {
   const html = await get(candidate.url).catch(() => "");
   const page = [...html.matchAll(/<p[\s>][\s\S]*?<\/p>/gi)]
     .map((match) => stripHtml(match[0]))
     .filter((p) => p.length > 60)
     .join("\n")
-    .slice(0, MAX_TEXT);
+    .slice(0, maxText);
   return page.length > candidate.body.length ? page : candidate.body;
 }

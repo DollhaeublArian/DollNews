@@ -4,7 +4,7 @@ import { formatDate, loadEdition, loadIndex } from './content';
 import { ProgressStore } from './progress';
 import { Quiz } from './quiz';
 
-/** Eine Ausgabe, Schritt für Schritt: Übersicht, Beiträge, Kritisches Denken, Quiz. */
+/** Eine Ausgabe, Schritt für Schritt: Übersicht, Beiträge, Fürs Leben, Kritisches Denken, Quiz. */
 @Component({
   selector: 'app-edition-page',
   imports: [Quiz, RouterLink],
@@ -16,11 +16,14 @@ import { Quiz } from './quiz';
             <p class="date">{{ formatDate(e.date) }}</p>
             <h1>{{ e.title }}</h1>
             <p class="lede">
-              {{ e.articles.length }} Beiträge, ein Denkanstoß, {{ e.quiz.length }} Fragen. Etwa zehn Minuten.
+              {{ e.articles.length }} Beiträge, {{ e.life ? 'ein Impuls fürs Leben, ' : '' }}ein Denkanstoß, {{ e.quiz.length }} Fragen. Etwa zehn Minuten.
             </p>
             <ol class="index">
               @for (a of e.articles; track a.headline; let i = $index) {
                 <li><button type="button" (click)="go(i + 1)">{{ a.domain }}</button></li>
+              }
+              @if (e.life) {
+                <li><button type="button" (click)="go(e.articles.length + 1)">Fürs Leben</button></li>
               }
             </ol>
           </section>
@@ -43,7 +46,20 @@ import { Quiz } from './quiz';
               <a [href]="a.source.url" target="_blank" rel="noopener">{{ a.source.name }}</a>
             </p>
           </article>
-        } @else if (step() === e.articles.length + 1) {
+        } @else if (e.life && step() === e.articles.length + 1) {
+          <section class="step">
+            <p class="domain"><span>Fürs Leben</span></p>
+            <h2>{{ e.life.headline }}</h2>
+            <p class="summary">{{ e.life.idea }}</p>
+            <p class="think"><strong>Heute ausprobieren</strong> {{ e.life.tryIt }}</p>
+            <p class="why"><strong>Kritisch gelesen</strong> {{ e.life.caveat }}</p>
+            <p class="source">
+              Original lesen:
+              <a [href]="e.life.source.url" target="_blank" rel="noopener" lang="en">{{ e.life.source.title }}</a>
+              ({{ e.life.source.name }})
+            </p>
+          </section>
+        } @else if (step() === last() - 1) {
           <section class="step">
             <p class="domain"><span>{{ e.criticalThinking.type }}</span></p>
             <h2>{{ e.criticalThinking.title }}</h2>
@@ -95,7 +111,10 @@ export class EditionPage {
   });
 
   protected readonly step = linkedSignal({ source: this.editionDate, computation: () => 0 });
-  protected readonly last = computed(() => (this.edition.value()?.articles.length ?? 0) + 2);
+  protected readonly last = computed(() => {
+    const edition = this.edition.value();
+    return (edition?.articles.length ?? 0) + (edition?.life ? 1 : 0) + 2;
+  });
   protected readonly steps = computed(() => Array.from({ length: this.last() + 1 }, (_, i) => i));
 
   protected go(step: number): void {
