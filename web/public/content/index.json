@@ -1,5 +1,30 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Solarstrom überholt Kohle, Magnete bremsen anders",
+    "domains": [
+      "Technik",
+      "Biologie",
+      "Physik & Chemie",
+      "Medizin"
+    ],
+    "headlines": [
+      "Solarstrom überholt 2026 erstmals die Kohle, doch der Strompreis steigt",
+      "Mekosuchines: the lost crocodiles that ruled Australasia for 50 million years",
+      "Magnetreibung: Warum mehr Nähe nicht immer mehr Widerstand bedeutet",
+      "Wie Schadstoffe in der Atemluft ein Gräserpollen-Allergen chemisch verändern"
+    ],
+    "thinking": "Rosinenpicken: Nur die passenden Beispiele zählen",
+    "urls": [
+      "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "https://www.scinexx.de/news/physik/magnetexperiment-hat-300-jahre-altes-reibungsgesetz-widerlegt/",
+      "https://wissenschaft.de/artikel/heuschnupfen-wie-luftverschmutzung-pollenallergene-beeinflusst",
+      "https://naomibabybu.substack.com/p/i-wrote-down-my-dream-life-six-months"
+    ],
+    "lifeSource": "naomibabybu"
+  },
+  {
     "date": "2027-01-01",
     "title": "Kälte des Kosmos, Kälte der Zahlen",
     "domains": [

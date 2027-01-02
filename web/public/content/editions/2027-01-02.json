@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-02",
+  "title": "Solarstrom überholt Kohle, Magnete bremsen anders",
+  "articles": [
+    {
+      "domain": "Technik",
+      "lang": "de",
+      "headline": "Solarstrom überholt 2026 erstmals die Kohle, doch der Strompreis steigt",
+      "summary": "Im Jahr 2026 hat die Photovoltaik in Deutschland erstmals in einem Kalenderjahr mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen, wenn auch nur knapp. Laut Fraunhofer ISE kamen Solaranlagen auf rund 102 Terawattstunden, die Kohle auf etwa 101,6. In der Solarzahl steckt auch Strom, den Haushalte und Betriebe direkt selbst verbrauchten, ohne ihn ins Netz einzuspeisen; ins Netz eingespeist wurden 78 Terawattstunden. Stärkster Einzelerzeuger blieb die Windenergie mit rund 144 Terawattstunden. Der Anteil erneuerbarer Energien an der gesamten Last lag bei 60,6 Prozent. Zugleich stieg der durchschnittliche Börsenstrompreis auf 126 Euro pro Megawattstunde, 45,7 Prozent mehr als im Vorjahr. Als Haupttreiber nennt das ISE den Irankonflikt und den Erdgaspreis. Mehr Windkraft hätte laut ISE die Preise gedrückt, denn Windräder erreichen deutlich mehr Volllaststunden als Solaranlagen, sodass jedes fehlende Gigawatt stärker ins Gewicht fällt. Auch Batteriespeicher könnten den Preisunterschied zwischen günstigen Mittagsstunden und teuren Morgen- und Abendstunden verringern.",
+      "whyItMatters": "Der Fall zeigt, dass der Strompreis nicht allein vom Anteil des Ökostroms abhängt: Gaspreis, Ausbautempo bei Wind und Speicher wirken ebenfalls mit.",
+      "thinkQuestion": "Wie kann der Anteil erneuerbarer Energien steigen, während der Strompreis zugleich deutlich steigt, und welche weiteren Angaben bräuchten Sie, um das zu beurteilen?",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+    },
+    {
+      "domain": "Biologie",
+      "lang": "en",
+      "headline": "Mekosuchines: the lost crocodiles that ruled Australasia for 50 million years",
+      "summary": "Today's saltwater crocodiles are only the survivors of a much stranger past. For more than 50 million years, a group called mekosuchines were the apex predators of Australasia. They came in many forms: giant semi-aquatic ambush hunters, small \"dwarf\" species on islands such as New Caledonia, and some with blade-like serrated teeth that probably hunted on land. A review of 129,000 years of scattered, fragmentary remains from more than 20 sites points to two different stories. On the Australian mainland, mekosuchines are known only from fossils, mostly older than 40,000 years, with no trace in archaeological sites or rock art. They disappeared around the same time as other megafauna, possibly after a long period of coexistence with humans, but the exact cause remains a mystery. On the islands of New Caledonia, Vanuatu and Fiji, some species survived far longer. The small, land-living crocodilians there vanish from the record within a few centuries of human settlement, and their bones appear together with human artifacts. Human involvement, direct or indirect, seems likely, though definitive proof is missing.",
+      "whyItMatters": "The story shows how extinctions are reconstructed from scattered fragments, and why the past can inform the protection of today's apex predators.",
+      "thinkQuestion": "The authors call human involvement likely but not proven. What additional evidence would convince you, and how would you weigh it against other possible causes?",
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+      }
+    },
+    {
+      "domain": "Physik & Chemie",
+      "lang": "de",
+      "headline": "Magnetreibung: Warum mehr Nähe nicht immer mehr Widerstand bedeutet",
+      "summary": "Seit Guillaume Amontons 1699 gilt eine Faustregel der Reibung: Die Reibungskraft wächst proportional zu der Kraft, mit der zwei Flächen senkrecht aufeinandergedrückt werden. Bei sich berührenden Oberflächen leuchtet das ein, denn stärkerer Andruck vergrößert meist die tatsächliche Kontaktfläche an den mikroskopisch kleinen Berührungspunkten. Ein Team um Hongri Gu von der Hong Kong University of Science and Technology hat nun geprüft, ob das auch ohne Berührung gilt. Über einer Schicht fester Neodym-Eisen-Bor-Magnete verschoben sie einen Rahmen mit drehbaren Magneten aus derselben Legierung, ohne dass sich die Schichten berührten. Je näher die Schichten kamen, desto stärker zogen sie sich an, doch der Bewegungswiderstand war bei mittlerem Abstand am größten. Dort konkurrieren zwei Ordnungen der drehbaren Magnete miteinander: die Wechselwirkung untereinander und die mit der unteren Schicht. Beim Gleiten richten sich die Magnete immer wieder gemeinsam neu aus. Dieser Wechsel, der von der Vorgeschichte abhängt, heißt Hysterese und kostet Energie. Die Forscher sehen darin einen möglichen Ansatz für kontaktlose Steuerelemente.",
+      "whyItMatters": "Reibung entsteht nicht nur durch Berührung: Auch kollektive Magnetdynamik kann bremsen, und eine bewährte Regel hat Grenzen, sobald ihre Voraussetzungen fehlen.",
+      "thinkQuestion": "Eine Regel hat für viele Materialien funktioniert und gilt hier trotzdem nicht. Woran könnte man erkennen, wo die Grenzen einer bewährten Regel liegen?",
+      "source": {
+        "name": "scinexx",
+        "url": "https://www.scinexx.de/news/physik/magnetexperiment-hat-300-jahre-altes-reibungsgesetz-widerlegt/"
+      }
+    },
+    {
+      "domain": "Medizin",
+      "lang": "de",
+      "headline": "Wie Schadstoffe in der Atemluft ein Gräserpollen-Allergen chemisch verändern",
+      "summary": "Fachleute gehen davon aus, dass hohe Luftverschmutzung Heuschnupfen verschlimmert, doch die genauen Mechanismen waren unklar. Ein Team um Nadine Bothen vom Max-Planck-Institut für Chemie in Mainz hat einen möglichen Prozess untersucht. Schadstoffe wie Ozon, Stickstoffdioxid und Feinstaub stoßen in den Atemwegen Entzündungen an, wodurch der Körper das reaktive Molekül Peroxynitrit bildet. Das Team testete, wie dieses Molekül das Gräserpollen-Allergen Phl p 5a verändert. Es reagiert mit der Aminosäure Tyrosin, die zwölfmal in dem Protein vorkommt, und hängt dort stickstoffhaltige Gruppen an. Alle zwölf Stellen wurden verändert, aber unterschiedlich stark, je nachdem, wie gut sie im gefalteten Protein zugänglich sind. Mehrere stark veränderte Stellen liegen in bekannten Bindungsstellen für Antikörper und T-Zellen. Außerdem vernetzen die Anhängsel Allergene miteinander, sodass größere Komplexe mit mehreren Bindungsstellen für Antikörper entstehen. Das ergibt einen plausiblen Mechanismus. Ob veränderte Allergene tatsächlich stärkere Immunreaktionen auslösen, ist jedoch noch unklar und soll als Nächstes untersucht werden.",
+      "whyItMatters": "Die Studie liefert eine chemische Erklärung, warum Menschen in Gebieten mit starker Luftverschmutzung stärker unter Heuschnupfen leiden könnten, und zeigt zugleich, was noch nicht bewiesen ist.",
+      "thinkQuestion": "Ein Mechanismus kann plausibel klingen und trotzdem nicht erklären, was im Körper tatsächlich passiert. Was müsste man zusätzlich untersuchen, bevor man ihn für gesichert hält?",
+      "source": {
+        "name": "wissenschaft.de",
+        "url": "https://wissenschaft.de/artikel/heuschnupfen-wie-luftverschmutzung-pollenallergene-beeinflusst"
+      }
+    }
+  ],
+  "life": {
+    "headline": "Wer genau aufschreibt, was er will, kann sich nicht mehr hinter Ungefährem verstecken",
+    "idea": "Die Autorin schildert ein Jahr voller Rückschläge: Jobverlust, zerbrochene Freundschaften, Einsamkeit in London. Zum Jahreswechsel schrieb sie in einem Notizbuch sehr detailliert auf, was sie sich wünschte. Ihr Kerngedanke: Vage Wünsche schützen uns, denn wer nie genau benennt, was er will, kann auch nie genau scheitern. Ein präzise notiertes Ziel dagegen verwandelt einen Traum in einen Plan, der Anforderungen stellt. Sie erklärt das auch damit, dass das Gehirn lebhaft Vorgestelltes ähnlich einübt wie Erlebtes, vergleichbar mit dem mentalen Training von Sportlern. Entscheidend seien Genauigkeit, die Gegenwartsform und Ehrlichkeit sich selbst gegenüber. Die Scheu, Wünsche zu benennen, ist für sie im Kern die Scheu, sich selbst Rechenschaft abzulegen.",
+    "tryIt": "Nimm dir 15 Minuten und beschreibe einen einzigen Lebensbereich, etwa die Arbeit, in konkreten Sätzen: Wie sähe ein guter Alltag in einem Jahr aus, mit Ort, Tätigkeiten und Menschen? Markiere danach den Satz, vor dem du am meisten zurückschreckst.",
+    "caveat": "Das ist eine einzelne Erfahrungsgeschichte: Dass das Aufschreiben die späteren Ereignisse bewirkt hat, ist nicht belegt, denn Zufall und eigenes Handeln spielen ebenfalls hinein. Die Aussage zum Gehirn steht ohne Quelle, und wer in einer akuten Krise steckt, sollte Wunschlisten nicht als Ersatz für Hilfe sehen.",
+    "source": {
+      "name": "naomibabybu",
+      "title": "I Wrote Down My Dream Life. Six Months Later I Was Living It.",
+      "url": "https://naomibabybu.substack.com/p/i-wrote-down-my-dream-life-six-months"
+    }
+  },
+  "criticalThinking": {
+    "type": "Denkfehler",
+    "title": "Rosinenpicken: Nur die passenden Beispiele zählen",
+    "explanation": "Beim Rosinenpicken (Cherry Picking) nennt man nur die Fälle, die zur eigenen These passen, und lässt die übrigen weg. Die einzelnen Beispiele können alle stimmen, und das Gesamtbild ist trotzdem schief. Besonders wirkungsvoll ist das bei Erfolgsgeschichten: Sie sind gut erzählbar, während die Fälle, in denen dasselbe Vorgehen nichts brachte, selten erzählt werden. Ein einzelner Bericht, so ehrlich er ist, zeigt deshalb nicht, wie oft eine Methode wirkt.",
+    "example": "Eine Bekannte schwört darauf, jeden Morgen kalt zu duschen, weil sie seitdem nie krank war. Die Freunde, bei denen es nichts änderte oder die damit aufhörten, erwähnt sie nicht.",
+    "selfCheck": "Kenne ich von dieser Methode oder Behauptung nur Erfolgsfälle, und habe ich aktiv nach Fällen gesucht, in denen sie nicht funktioniert hat?"
+  },
+  "quiz": [
+    {
+      "question": "Wie hoch war 2026 der Anteil erneuerbarer Energien an der gesamten Last in Deutschland, wenn man die Eigenerzeugung mitrechnet?",
+      "options": [
+        "57,1 Prozent",
+        "58,8 Prozent",
+        "60,6 Prozent",
+        "65,4 Prozent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mit Eigenerzeugung von Unternehmen und Haushalten lag der Anteil bei 60,6 Prozent; 58,8 Prozent gilt nur für den ins Netz eingespeisten Strom."
+    },
+    {
+      "question": "Was zeigt der Rückblick auf die kleinen Mekosuchines von Neukaledonien und Vanuatu?",
+      "options": [
+        "Sie verschwanden aus dem Fundbild innerhalb weniger Jahrhunderte nach der Ankunft des Menschen",
+        "Sie überlebten bis heute in abgelegenen Flüssen",
+        "Sie wurden in der Felskunst häufig dargestellt",
+        "Sie starben lange vor dem Menschen aus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die bekannten Funde der Inselarten enden wenige Jahrhunderte nach der Besiedlung, teils zusammen mit menschlichen Hinterlassenschaften."
+    },
+    {
+      "question": "Bei welchem Abstand der Magnetschichten war die magnetische Reibung im Experiment am größten?",
+      "options": [
+        "Bei sehr kleinem Abstand",
+        "Bei sehr großem Abstand",
+        "Bei direkter Berührung",
+        "Bei mittlerem Abstand"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bei mittlerem Abstand konkurrieren zwei Ordnungen der drehbaren Magnete, das führt zu Hysterese und Energieverlust."
+    },
+    {
+      "question": "Welches reaktive Molekül, das bei Luftverschmutzung in den Atemwegen entsteht, verändert das Gräserpollen-Allergen Phl p 5a?",
+      "options": [
+        "Histamin",
+        "Peroxynitrit",
+        "Stickstoffdioxid",
+        "Tyrosin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peroxynitrit nitriert die Aminosäure Tyrosin im Allergen; Tyrosin selbst ist nur die Angriffsstelle."
+    }
+  ]
+}
